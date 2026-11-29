@@ -1,17 +1,17 @@
 symbol_group_name,vmsize,filesize
 dmGameSystem,829176,1001188
 dmScript,694343,197293
-dmGraphics,339159,399114
+dmGraphics,340147,400370
 _mbedtls_* (library),230926,259021
-dmRender,201889,248067
-std,189339,216589
+dmRender,201897,248075
+std,189329,216579
 dmGameObject,184602,223895
 dmGui,155361,182277
 (anonymous namespace),138727,194200
 basist,123709,119881
 dmCrash,119344,15449
 dmHashTable<>,86971,98360
-[section .text],80834,80834
+[section .text],80810,80810
 _pfb,65536,65569
 dmParticle,61804,70166
 dmResource,59049,71900
@@ -24,9 +24,9 @@ btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27882,28974
-dmEngine,27541,31457
+dmEngine,27636,31552
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25306,30884
+_GLOBAL_* (library),25322,30900
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -158,6 +158,7 @@ _GlyphBank_* (library),4482,7064
 btMiniSDF,4476,4636
 DecodeGlyf(),4444,4520
 btGImpactMeshShape,4421,6705
+init_gl,4391,4423
 b2GridShape,4337,5706
 b2EPCollider,4325,4510
 _hdr_* (library),4303,4570
@@ -166,7 +167,6 @@ dmResourceProviderZip,4224,5062
 _luaopen_* (library),4166,4655
 sincos_lookup0,4143,4182
 sincos_lookup1,4135,4174
-init_gl,4126,4158
 _mul_* (library),4120,4173
 btHashMap<>,4111,4477
 vwin2048,4096,4129
@@ -380,9 +380,9 @@ b2ContactManager,1479,1826
 dmThread,1478,1997
 _CollisionShape_* (library),1470,1982
 _Model_* (library),1467,2128
+dmNativeOpenWindow,1464,1507
 GetObjectPosition(),1457,1553
 FontColrGetGlyphBox(),1452,1545
-dmNativeOpenWindow,1434,1477
 DebugDrawcallback,1432,1959
 tremolo_mergesort,1424,1466
 btNullPairCache,1422,3089
@@ -949,6 +949,7 @@ _auth_* (library),349,388
 dmNativeAndroidPlatformAfterFlushEvents,348,412
 BoundsPaint(),348,408
 gc_mark,348,380
+make_current,347,384
 cpparser,346,379
 socket_accept,345,383
 tcp_create,345,380
@@ -1091,7 +1092,6 @@ _Resize_* (library),264,379
 reader_func,261,297
 ParseFloat(),260,319
 _onCreate_* (library),260,95
-make_current,259,296
 oggpack_read,259,296
 b2CollideCircles(),258,354
 TextLayoutRelease(),258,317
@@ -2010,6 +2010,7 @@ priority,30,63
 _tls12_* (library),26,141
 _ZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24,230
 g_SoundManager,24,39
+[LOAD #3 [RW]],24,0
 [section .rela.plt],24,24
 _CONTEXT_* (library),21,117
 _to_* (library),20,87
@@ -2300,7 +2301,6 @@ vkFreeMemory,8,37
 vkMapMemory,8,36
 TAG_UL,8,35
 vkCmdDraw,8,34
-[LOAD #3 [RW]],8,0
 _vertically_* (library),4,66
 _unpremultiply_* (library),4,64
 gGjkEpaPenetrationTolerance,4,56
@@ -2348,12 +2348,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9901589
-[section .debug_loc],0,8358374
-[section .debug_line],0,3738291
-[section .debug_str],0,2823549
-[section .debug_ranges],0,1491248
-[section .debug_abbrev],0,606388
+[section .debug_info],0,9902524
+[section .debug_loc],0,8359740
+[section .debug_line],0,3738962
+[section .debug_str],0,2824120
+[section .debug_ranges],0,1491616
+[section .debug_abbrev],0,606466
 [section .symtab],0,28824
 [section .strtab],0,19099
 [ELF Headers],0,2304
@@ -2361,4 +2361,4 @@ disableCcd,1,35
 [section .comment],0,348
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,6
+[Unmapped],0,5
