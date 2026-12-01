@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
 dmScript,659366,175666
-dmGameSystem,653723,894655
+dmGameSystem,653723,878771
 [section .rodata],437943,437943
 dmGraphics,248456,325032
-_mbedtls_* (library),181483,225286
+_mbedtls_* (library),181483,225310
 std,162148,199336
-dmRender,151249,209583
+dmRender,151253,209611
 dmGameObject,139262,191756
 dmGui,133432,171888
 (anonymous namespace),131132,202834
 dmCrash,117186,15386
 basist,107744,108216
 _pfb,65536,66560
-dmHashTable<>,58896,74344
+dmHashTable<>,58896,74320
 dmPhysics,46160,68073
 dmResource,44732,61287
 dmParticle,40481,51485
@@ -257,7 +257,7 @@ init_gl,2184,2264
 _sig_* (library),2176,2361
 b2Contact,2145,2262
 btGeometryUtil,2140,2418
-_stream_* (library),2114,3012
+_stream_* (library),2114,2988
 _file_* (library),2084,2394
 dmNativeAndroidDispatchInput,2080,2181
 b2MouseJoint,2068,3781
@@ -271,7 +271,7 @@ res_inverse,1968,2028
 _gc_* (library),1968,2611
 expr_table,1956,2015
 PaintColor(),1952,2035
-_cipher_* (library),1940,2189
+_cipher_* (library),1940,2165
 serialize_put,1920,1982
 _entry_* (library),1896,2517
 _vorbis_* (library),1892,2100
@@ -310,7 +310,7 @@ btSphereShape,1692,2666
 _lsp_* (library),1676,1768
 bcwrite_proto,1676,1738
 _TextureImage_* (library),1676,2465
-JNIAndroidSetCommandLine,1672,1800
+JNIAndroidSetCommandLine,1672,1769
 _global_* (library),1672,2024
 _VertexAttribute_* (library),1670,3162
 btTriangleShapeEx,1652,1988
@@ -908,13 +908,13 @@ gc_finalize,340,400
 TextLayoutGetDecorationGeometry(),336,452
 TextLayoutGetLineOriginX(),336,427
 IsScheduleBusy(),336,423
-[section .text],336,336
 _MorphWeightTrack_* (library),336,537
 b2Timer,336,588
 _CHARSET_* (library),332,429
 _check_* (library),332,398
 _select_* (library),332,396
 _sw_* (library),332,391
+[section .text],332,332
 btSingleSweepCallback,332,592
 _gather_* (library),328,424
 auxiliar_tostring,328,418
@@ -1131,7 +1131,7 @@ ParseFloat(),228,311
 ExtensionRegisterDesc,228,298
 onContentRectChanged,228,297
 expr_toanyreg,228,290
-_setkey_* (library),226,572
+_setkey_* (library),226,596
 FontGenAddGlyphByIndex(),224,323
 _pkcs_* (library),224,289
 process_cmd,224,284
@@ -1489,6 +1489,7 @@ _Components_* (library),104,647
 FontCollectionGetNamedStyleDecoration(),104,212
 dmNativeOSGetJoystickDeviceId,104,206
 TextLayoutRefreshObjectStyles(),104,199
+dmNativeGetMousePos,104,196
 StringEquals(),104,190
 dmLZ4,104,190
 dmEngineDestroy(),104,186
@@ -1497,7 +1498,6 @@ WindowCreateParamsInitialize,104,181
 FontDestroyTTF(),104,178
 inet_optfamily.optname,104,175
 meth_shutdown.methods,104,174
-dmNativeGetMousePos,104,172
 unwindstack,104,164
 profile_state,104,62
 Particle_GetVertexBufferSize,101,202
@@ -1575,7 +1575,6 @@ Particle_DestroyInstance,85,158
 FontVectorSlugData,84,212
 FontColrPaintGlyph(),84,190
 FontOutlineBoundsGet(),84,189
-dmNativeGetMouseWheel,84,178
 floor0_memosize,84,172
 FontGetPathHash(),84,158
 dmNativeSetCursorVisible,84,157
@@ -1586,6 +1585,7 @@ HttpSetChunkedTransfer,84,155
 FontGetPath(),84,154
 FontGetType(),84,154
 HttpSetReportProgress,84,154
+dmNativeGetMouseWheel,84,154
 dmNativeIconifyWindow,84,154
 DataStoreBlobDestroy,84,153
 HttpSetIgnoreCache,84,151
@@ -1665,9 +1665,10 @@ secp521r1_n,72,132
 secp521r1_p,72,132
 dmProfiler,72,240
 dmMemProfile,72,229
+ResourceTypeTileMap,68,16020
+dmNativeGetAndroidCmdName,68,173
 dmNativeAndroidPlatformAcquireAuxContext,68,157
 dmNativeAndroidPlatformQueryAuxContext,68,155
-dmNativeGetAndroidCmdName,68,142
 ResourceTypeAnimationSet,68,141
 ComponentTypeParticleFX,68,140
 dmNativeOSSetWindowSize,68,140
@@ -1677,7 +1678,6 @@ ResourceTypeParticleFX,68,139
 dmNativeOSCloseWindow,68,138
 dmNativeOSSwapBuffers,68,138
 ComponentTypeTileMap,68,137
-ResourceTypeTileMap,68,136
 ScriptLibParticleFX,68,136
 socket_hoststrerror,68,136
 ComponentTypeLight,68,135
@@ -2086,7 +2086,7 @@ _init_* (library),13,170
 ApplySpatialGradientFallback(),12,161
 _input_* (library),12,197
 b2_version,12,71
-stbi__process_marker(),11,153
+stbi__process_marker(),11,177
 g_AndroidCommandLineProgramName,11,91
 _depth_* (library),9,86
 _dso_* (library),8,117
@@ -2353,15 +2353,15 @@ g_AppResumed,1,61
 disableCcd,1,59
 [section .debug_info],0,9614092
 [section .debug_loc],0,8943772
-[section .debug_line],0,3755513
+[section .debug_line],0,3755516
 [section .debug_ranges],0,3086608
-[section .debug_str],0,2819118
+[section .debug_str],0,2819126
 [section .debug_abbrev],0,608841
-[section .symtab],0,105456
+[section .symtab],0,105432
 [section .strtab],0,19202
 [ELF Headers],0,2304
 [section .shstrtab],0,389
 [section .comment],0,348
 [section .debug_frame],0,120
 [section .debug_aranges],0,48
-[Unmapped],0,5
+[Unmapped],0,2
