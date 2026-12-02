@@ -1,49 +1,48 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,829176,1001188
+dmGameSystem,829170,1001182
 dmScript,694343,197293
-dmGraphics,340147,400370
+dmGraphics,341990,402430
 _mbedtls_* (library),230926,259021
 dmRender,201902,248080
-std,187416,214666
+std,187411,214661
 dmGameObject,184602,223895
 dmGui,155361,182277
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
+dmSound,103562,110391
 dmHashTable<>,86971,98360
-[section .text],80098,80098
-_pfb,65536,65569
+[section .text],80221,80221
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58312,75130
 _cf_* (library),43505,50750
 dmRig,39667,45066
-dmSound,35384,41168
 btCollisionWorld,30610,38976
 btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27882,28974
-dmEngine,27636,31552
+dmEngine,27806,31744
 _lua_* (library),26938,30557
 _GLOBAL_* (library),25322,30900
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
-_libnogg_* (library),22356,23685
+_libnogg_* (library),22372,23701
 dmObjectPool<>,22354,25194
 dmDDF,22287,28646
 _psa_* (library),20345,23725
 btGeneric6DofSpring2Constraint,19878,23089
 btQuantizedBvh,19223,21193
 btHingeConstraint,18969,20564
-dmHID,17255,22832
+dmHID,17260,22837
 _strfmt_* (library),16520,17130
 __cxxabiv1,16071,23960
 btIDebugDraw,15765,17218
 btGImpactCollisionAlgorithm,15245,18066
 _luaL_* (library),14998,16843
-dmSoundCodec,14938,17969
+dmSoundCodec,14952,17983
 dmJson,14531,15328
 btGeneric6DofConstraint,14081,16475
 btSliderConstraint,13344,14682
@@ -110,15 +109,15 @@ b2RevoluteJoint,6519,8072
 btCompoundCollisionAlgorithm,6506,8206
 btPolyhedralConvexShape,6438,7222
 dmLiveUpdate,6327,7744
+_ShaderDesc_* (library),6264,8688
 dmResourceMounts,6257,7906
-_ShaderDesc_* (library),6120,8544
 _tls13_* (library),6108,6723
 _cconv_* (library),5973,6252
 FontSDFGenerate(),5946,6045
 [section .gnu.hash],5924,5924
 btDbvtBroadphase,5882,7418
 [section .dynstr],5863,5863
-dmDeviceOpenSL,5770,6647
+dmDeviceOpenSL,5763,6640
 GenerateDistanceField(),5743,5855
 InterpretCharString(),5701,5796
 btGImpactMeshShapePart,5604,8462
@@ -157,7 +156,7 @@ _GlyphBank_* (library),4482,7064
 btMiniSDF,4476,4636
 DecodeGlyf(),4444,4520
 btGImpactMeshShape,4421,6705
-init_gl,4391,4423
+init_gl,4407,4439
 b2GridShape,4337,5706
 b2EPCollider,4325,4510
 _hdr_* (library),4303,4570
@@ -328,9 +327,9 @@ FontCacheEffect(),1724,1807
 dmResourceProviderFile,1719,2371
 _clib_* (library),1713,1867
 ConvertGlyphBitmap(),1705,1793
-[section .bss],1696,0
 dmImage,1690,1937
 gc_onestep,1689,1724
+[section .bss],1681,0
 _TextureImage_* (library),1676,2249
 _VertexAttribute_* (library),1670,2778
 btSphereShape,1666,2376
@@ -522,13 +521,13 @@ dmURI,880,992
 _traverse_* (library),879,1005
 dmHashRelease32,876,916
 dmHashRelease64,876,916
+CreateGLSurfaceForWindow,871,920
 b2CollideEdgeAndCircle(),870,984
 PutDone(),868,942
 PushCommand(),865,1079
 capsuleCapsuleDistance(),864,955
 jc,859,974
 b2CollidePolygonAndCircle(),857,977
-CreateGLSurfaceForWindow,857,906
 dmHashBuffer64,849,888
 ResourceChunkCacheEvictMemory(),848,928
 engine_main(),846,890
@@ -616,6 +615,7 @@ _toreg_* (library),669,713
 FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
 poly1305_process,662,703
+[LOAD #1 [RX]],662,662
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
@@ -625,7 +625,6 @@ FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
 RemoveTable(),648,725
 AppendOutline(),647,725
-[LOAD #1 [RX]],646,646
 DataStoreCreate,635,736
 b2GridAndPolygonContact,634,1027
 b2GridAndCircleContact,634,1022
@@ -1040,6 +1039,7 @@ aes_info,272,305
 ffi_pairs,269,303
 debug_framepc,268,306
 JNIGetMethodID,267,306
+SimdGetVersion,266,305
 auxiliar_newclass,265,307
 meth_setsockname,265,306
 udp_create,265,300
@@ -1386,6 +1386,7 @@ g_OTFResourceTypeDesc,128,51
 g_TTFResourceTypeDesc,128,51
 ResourceTypeContextGetContextByHash(),127,214
 FontVectorPaintHasGlyph(),127,186
+SimdGetVersionName,127,170
 _mad3sizes_* (library),126,181
 dmNativeGetJoystickButtons,126,177
 dmNativeGetJoystickHats,126,174
@@ -1492,6 +1493,7 @@ _ZTIDu,95,126
 Particle_GetVertexBufferSize,94,147
 dmNativeReleaseAndroidWindow,94,147
 dmNativeOSGetDisplayDensity,94,146
+SimdGetLaneCount,93,134
 global_skip,93,129
 JNICheckAndClearException,92,142
 ContextRegistryDestroy,92,139
@@ -2289,17 +2291,17 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9955673
-[section .debug_loc],0,8423360
-[section .debug_line],0,3771333
-[section .debug_str],0,2832911
-[section .debug_ranges],0,1501088
-[section .debug_abbrev],0,610737
-[section .symtab],0,28800
-[section .strtab],0,19071
+[section .debug_info],0,9961921
+[section .debug_loc],0,8424498
+[section .debug_line],0,3775731
+[section .debug_str],0,2834554
+[section .debug_ranges],0,1500832
+[section .debug_abbrev],0,612095
+[section .symtab],0,28872
+[section .strtab],0,19115
 [ELF Headers],0,2304
 [section .shstrtab],0,389
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,17
+[Unmapped],0,15
