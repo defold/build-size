@@ -1,8 +1,8 @@
 symbol_group_name,vmsize,filesize
 dmScript,658314,168962
 dmGameSystem,637171,843483
-[section .rodata],416898,416898
-dmGraphics,281064,373059
+[section .rodata],417338,417338
+dmGraphics,284374,378215
 _mbedtls_* (library),176054,214464
 dmRender,146437,198353
 dmGameObject,140438,188860
@@ -10,8 +10,8 @@ dmGui,118552,154350
 dmCrash,112182,11767
 basist,112036,110276
 std,108786,157808
-[section .rel.dyn],80344,80344
-[section .ARM.exidx],68720,68720
+[section .rel.dyn],80360,80360
+[section .ARM.exidx],68800,68800
 _pfb,65536,65561
 dmHashTable<>,58964,73474
 dmResource,45280,60239
@@ -27,7 +27,7 @@ dmInput,21781,23353
 dmEngine,21326,26623
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
-[section .ARM.extab],20628,20628
+[section .ARM.extab],20604,20604
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
 btConeTwistConstraint,17844,20122
@@ -97,7 +97,7 @@ CreateEffect(),5900,6246
 dmConnectionPool,5856,7459
 btAlignedObjectArray<>,5640,7691
 _debug_* (library),5632,6454
-dmPlatform,5560,16427
+dmPlatform,5564,16507
 _meta_* (library),5444,6291
 dmBuffer,5432,7597
 lex_scan,5336,5521
@@ -245,8 +245,9 @@ b2Distance(),1956,2106
 fs_finish,1952,2010
 btTriangleMeshShape,1940,3627
 strscan_dec,1928,1988
-[section .bss],1920,0
+[section .bss],1918,0
 _strscan_* (library),1904,2065
+_ShaderDesc_* (library),1904,4072
 btDefaultCollisionConfiguration,1900,2803
 FontPackGlyphVertices(),1880,2036
 _vorbis_* (library),1880,2040
@@ -256,7 +257,6 @@ btGImpactMeshShape,1876,4448
 _cipher_* (library),1872,2017
 _jpeg_* (library),1867,2247
 btCollisionObject,1860,2986
-_ShaderDesc_* (library),1856,4024
 btGjkEpaSolver2,1844,2135
 _file_* (library),1836,2114
 b2FrictionJoint,1832,3023
@@ -1728,6 +1728,7 @@ FontGenGetBasePadding(),32,107
 TextLayoutGetObjectCount(),32,106
 TextLayoutGetGlyphCount(),32,105
 dmNativeGetJoystickParam,32,105
+dmNativeAndroidEndFrame,32,104
 FontFreeGlyphOutline(),32,103
 ResourceTypeReset(),32,101
 GlyphBankGetResourceSize(),32,100
@@ -2361,13 +2362,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,8971811
-[section .debug_loc],0,4995291
-[section .debug_line],0,3822462
-[section .debug_str],0,2810647
-[section .debug_ranges],0,1573568
-[section .debug_abbrev],0,616587
-[section .debug_frame],0,404100
+[section .debug_info],0,8975037
+[section .debug_loc],0,4999737
+[section .debug_line],0,3824772
+[section .debug_str],0,2812616
+[section .debug_ranges],0,1574488
+[section .debug_abbrev],0,616705
+[section .debug_frame],0,404452
 [section .symtab],0,47664
 [section .strtab],0,20580
 [ELF Headers],0,1440
@@ -2375,4 +2376,4 @@ disableCcd,1,27
 [section .comment],0,348
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,12
+[Unmapped],0,11

@@ -1,8 +1,8 @@
 symbol_group_name,vmsize,filesize
 dmScript,658314,168962
 dmGameSystem,637279,843773
-[section .rodata],419024,419024
-dmGraphics,283652,375976
+[section .rodata],419056,419056
+dmGraphics,286022,379841
 _mbedtls_* (library),176054,214464
 dmRender,150361,204055
 dmGameObject,140438,188790
@@ -12,7 +12,7 @@ basist,112036,110283
 std,108786,157808
 dmSound,102124,112170
 [section .rel.dyn],80608,80608
-[section .ARM.exidx],68680,68680
+[section .ARM.exidx],68744,68744
 dmHashTable<>,58964,73474
 dmResource,45328,60479
 (anonymous namespace),45236,103912
@@ -26,7 +26,7 @@ dmInput,21781,23353
 dmEngine,21546,26953
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
-[section .ARM.extab],20740,20740
+[section .ARM.extab],20728,20728
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
 btConeTwistConstraint,17844,20122
@@ -95,7 +95,7 @@ dmConnectionPool,5856,7459
 [section .dynstr],5696,5696
 btAlignedObjectArray<>,5640,7691
 _debug_* (library),5632,6454
-dmPlatform,5560,16427
+dmPlatform,5564,16507
 _meta_* (library),5444,6291
 dmBuffer,5432,7597
 lex_scan,5336,5521
@@ -234,9 +234,9 @@ b2Distance(),1956,2106
 fs_finish,1952,2010
 btTriangleMeshShape,1940,3627
 strscan_dec,1928,1988
-[section .bss],1905,0
 _strscan_* (library),1904,2065
 _ShaderDesc_* (library),1904,4072
+[section .bss],1903,0
 btDefaultCollisionConfiguration,1900,2803
 _stream_* (library),1896,2270
 FontPackGlyphVertices(),1880,2036
@@ -270,9 +270,9 @@ _neon_* (library),1672,1757
 bcwrite_proto,1636,1682
 _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
-[section .text],1631,1631
 btUniversalConstraint,1628,1945
 ConvertGlyphBitmap(),1624,1784
+[section .text],1611,1611
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
 FontResolveGlyphLayerRenderData(),1600,1804
@@ -657,9 +657,9 @@ ProcessOneJob(),380,467
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
-[LOAD #1 [RX]],370,370
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
+[LOAD #1 [RX]],366,366
 _SpriteDesc_* (library),365,943
 PointCurveDistanceSquaredFromRoots(),364,476
 _cur_* (library),364,429
@@ -1682,6 +1682,7 @@ FontGenGetBasePadding(),32,107
 TextLayoutGetObjectCount(),32,106
 TextLayoutGetGlyphCount(),32,105
 dmNativeGetJoystickParam,32,105
+dmNativeAndroidEndFrame,32,104
 FontFreeGlyphOutline(),32,103
 ResourceTypeReset(),32,101
 GlyphBankGetResourceSize(),32,100
@@ -2317,13 +2318,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9061828
-[section .debug_loc],0,5073341
-[section .debug_line],0,3871901
-[section .debug_str],0,2829167
-[section .debug_ranges],0,1593144
-[section .debug_abbrev],0,623957
-[section .debug_frame],0,409168
+[section .debug_info],0,9064453
+[section .debug_loc],0,5076801
+[section .debug_line],0,3873695
+[section .debug_str],0,2830794
+[section .debug_ranges],0,1594008
+[section .debug_abbrev],0,624075
+[section .debug_frame],0,409468
 [section .symtab],0,43168
 [section .strtab],0,19262
 [ELF Headers],0,1440
@@ -2331,4 +2332,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,2
+[Unmapped],0,5

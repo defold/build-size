@@ -1,10 +1,10 @@
 symbol_group_name,vmsize,filesize
 dmGameSystem,829170,1001182
 dmScript,694343,197293
-dmGraphics,341990,402430
+dmGraphics,345167,406873
 _mbedtls_* (library),230926,259021
 dmRender,201902,248080
-std,187411,214661
+std,187415,214665
 dmGameObject,184602,223895
 dmGui,155361,182277
 (anonymous namespace),138727,194200
@@ -12,7 +12,7 @@ basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
 dmHashTable<>,86971,98360
-[section .text],80221,80221
+[section .text],80302,80302
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58312,75130
@@ -25,7 +25,7 @@ btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27882,28974
 dmEngine,27806,31744
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25322,30900
+_GLOBAL_* (library),25330,30908
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -73,7 +73,7 @@ btAxisSweep3Internal<>,9342,11344
 RefreshObjectStyles(),8951,9014
 _tinfl_* (library),8837,9173
 btAlignedObjectArray<>,8806,10697
-dmPlatform,8730,19321
+dmPlatform,8767,19426
 _T_* (library),8704,15204
 parse_chunk,8681,8717
 _err_* (library),8675,9618
@@ -315,8 +315,8 @@ Layout<>(),1806,1877
 btDoSimplex3(),1781,1845
 btSphereSphereCollisionAlgorithm,1774,3113
 _Mesh_* (library),1764,2072
-_com_* (library),1757,2516
 RefreshDecorations(),1753,1814
+_com_* (library),1749,2508
 basisu,1745,2183
 b2BlockAllocator,1738,1612
 _Matrix4_* (library),1736,2695
@@ -329,7 +329,7 @@ _clib_* (library),1713,1867
 ConvertGlyphBitmap(),1705,1793
 dmImage,1690,1937
 gc_onestep,1689,1724
-[section .bss],1681,0
+[section .bss],1679,0
 _TextureImage_* (library),1676,2249
 _VertexAttribute_* (library),1670,2778
 btSphereShape,1666,2376
@@ -1715,6 +1715,7 @@ secp384r1_n,48,84
 secp384r1_p,48,84
 io_init,48,80
 HttpResponseGetBytesTotal,47,97
+dmNativeAndroidEndFrame,47,95
 MarkupCreateStyleFragment(),46,127
 buffer_isempty,46,85
 gcm_incr,46,79
@@ -1956,7 +1957,6 @@ priority,30,63
 _tls12_* (library),26,141
 _ZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24,230
 g_SoundManager,24,39
-[LOAD #3 [RW]],24,0
 [section .rela.plt],24,24
 _CONTEXT_* (library),21,117
 _to_* (library),20,87
@@ -2244,6 +2244,7 @@ vkFreeMemory,8,37
 vkMapMemory,8,36
 TAG_UL,8,35
 vkCmdDraw,8,34
+[LOAD #3 [RW]],8,0
 _vertically_* (library),4,66
 _unpremultiply_* (library),4,64
 gGjkEpaPenetrationTolerance,4,56
@@ -2291,12 +2292,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9961921
-[section .debug_loc],0,8424498
-[section .debug_line],0,3775731
-[section .debug_str],0,2834554
-[section .debug_ranges],0,1500832
-[section .debug_abbrev],0,612095
+[section .debug_info],0,9965084
+[section .debug_loc],0,8430772
+[section .debug_line],0,3777937
+[section .debug_str],0,2836197
+[section .debug_ranges],0,1501424
+[section .debug_abbrev],0,612210
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2304,4 +2305,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,15
+[Unmapped],0,14

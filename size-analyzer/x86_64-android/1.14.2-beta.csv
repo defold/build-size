@@ -1,17 +1,17 @@
 symbol_group_name,vmsize,filesize
 dmGameSystem,828988,1000858
 dmScript,694343,197293
-dmGraphics,338395,398130
+dmGraphics,342981,404292
 _mbedtls_* (library),230926,259021
 dmRender,196459,241131
-std,189343,216593
+std,189338,216588
 dmGameObject,184602,223895
 dmGui,155361,182277
 (anonymous namespace),138727,194200
 basist,123709,119881
 dmCrash,119344,15449
 dmHashTable<>,86971,98360
-[section .text],80683,80683
+[section .text],80726,80726
 _pfb,65536,65569
 dmParticle,61804,70166
 dmResource,58948,71634
@@ -75,7 +75,7 @@ btAxisSweep3Internal<>,9342,11344
 RefreshObjectStyles(),8951,9014
 _tinfl_* (library),8837,9173
 btAlignedObjectArray<>,8806,10697
-dmPlatform,8730,19321
+dmPlatform,8767,19426
 _T_* (library),8704,15204
 parse_chunk,8681,8717
 _err_* (library),8675,9618
@@ -111,7 +111,7 @@ b2RevoluteJoint,6519,8072
 btCompoundCollisionAlgorithm,6506,8206
 [section .gnu.hash],6504,6504
 btPolyhedralConvexShape,6438,7222
-_ShaderDesc_* (library),6120,8544
+_ShaderDesc_* (library),6264,8688
 _tls13_* (library),6108,6723
 dmResourceMounts,6053,7584
 dmLiveUpdate,5985,7402
@@ -165,8 +165,8 @@ btOptimizedBvh,4298,5563
 dmResourceProviderZip,4224,5062
 _luaopen_* (library),4166,4655
 sincos_lookup0,4143,4182
+init_gl,4142,4174
 sincos_lookup1,4135,4174
-init_gl,4126,4158
 _mul_* (library),4120,4173
 btHashMap<>,4111,4477
 vwin2048,4096,4129
@@ -330,8 +330,8 @@ Layout<>(),1806,1877
 btDoSimplex3(),1781,1845
 btSphereSphereCollisionAlgorithm,1774,3113
 _Mesh_* (library),1764,2072
-_com_* (library),1757,2516
 RefreshDecorations(),1753,1814
+_com_* (library),1749,2508
 basisu,1745,2183
 b2BlockAllocator,1738,1612
 _Matrix4_* (library),1736,2695
@@ -344,7 +344,7 @@ _clib_* (library),1713,1867
 ConvertGlyphBitmap(),1705,1793
 dmImage,1690,1937
 gc_onestep,1689,1724
-[section .bss],1684,0
+[section .bss],1682,0
 _TextureImage_* (library),1676,2249
 _VertexAttribute_* (library),1670,2778
 btSphereShape,1666,2376
@@ -544,13 +544,13 @@ floor1_inverse2,879,919
 _traverse_* (library),879,1005
 dmHashRelease32,876,916
 dmHashRelease64,876,916
+CreateGLSurfaceForWindow,871,920
 b2CollideEdgeAndCircle(),870,984
 PutDone(),868,942
 PushCommand(),865,1079
 capsuleCapsuleDistance(),864,955
 jc,859,974
 b2CollidePolygonAndCircle(),857,977
-CreateGLSurfaceForWindow,857,906
 dmHashBuffer64,849,888
 ResourceChunkCacheEvictMemory(),848,928
 engine_main(),846,890
@@ -640,11 +640,11 @@ FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
 poly1305_process,662,703
 _prng_* (library),662,779
+[LOAD #1 [RX]],661,661
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
 _Value_* (library),654,884
 touchById,653,687
-[LOAD #1 [RX]],653,653
 FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
 RemoveTable(),648,725
@@ -1768,6 +1768,7 @@ secp384r1_n,48,84
 secp384r1_p,48,84
 io_init,48,80
 HttpResponseGetBytesTotal,47,97
+dmNativeAndroidEndFrame,47,95
 MarkupCreateStyleFragment(),46,127
 buffer_isempty,46,85
 gcm_incr,46,79
@@ -2010,6 +2011,7 @@ priority,30,63
 _tls12_* (library),26,141
 _ZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24,230
 g_SoundManager,24,39
+[LOAD #3 [RW]],24,0
 [section .rela.plt],24,24
 _CONTEXT_* (library),21,117
 _to_* (library),20,87
@@ -2300,7 +2302,6 @@ vkFreeMemory,8,37
 vkMapMemory,8,36
 TAG_UL,8,35
 vkCmdDraw,8,34
-[LOAD #3 [RW]],8,0
 _vertically_* (library),4,66
 _unpremultiply_* (library),4,64
 gGjkEpaPenetrationTolerance,4,56
@@ -2348,12 +2349,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9891397
-[section .debug_loc],0,8348431
-[section .debug_line],0,3732244
-[section .debug_str],0,2819125
-[section .debug_ranges],0,1489760
-[section .debug_abbrev],0,605526
+[section .debug_info],0,9895132
+[section .debug_loc],0,8353858
+[section .debug_line],0,3734799
+[section .debug_str],0,2821110
+[section .debug_ranges],0,1490240
+[section .debug_abbrev],0,605641
 [section .symtab],0,28800
 [section .strtab],0,19071
 [ELF Headers],0,2304
@@ -2361,4 +2362,4 @@ disableCcd,1,35
 [section .comment],0,348
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,5
+[Unmapped],0,6
