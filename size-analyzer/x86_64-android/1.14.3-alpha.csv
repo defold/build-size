@@ -5,14 +5,14 @@ dmGraphics,345167,406873
 _mbedtls_* (library),230926,259021
 dmRender,201902,248080
 std,187415,214665
-dmGameObject,184602,223895
+dmGameObject,184654,223949
 dmGui,155361,182277
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
 dmHashTable<>,86971,98360
-[section .text],80302,80302
+[section .text],80337,80337
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58312,75130
@@ -25,7 +25,7 @@ btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27882,28974
 dmEngine,27806,31744
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25330,30908
+_GLOBAL_* (library),25322,30900
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -49,9 +49,9 @@ btSliderConstraint,13344,14682
 btRigidBody,12896,14907
 gjkepa2_impl,12593,13871
 _lib_* (library),12155,14416
-dmHttpClient,12011,14264
+dmHttpClient,12030,14283
 dmNativeJoy,11520,36
-dmHttpService,11418,13342
+dmHttpService,11403,13327
 _internal_* (library),11202,11421
 dmEasing,11151,11319
 b2World,10876,11863
@@ -127,7 +127,7 @@ _NodeDesc_* (library),5383,8229
 btVoronoiSimplexSolver,5360,6161
 FontVectorPaintAddGlyph(),5350,5436
 CreateEffect(),5215,5313
-dmMessage,5195,6758
+dmMessage,5199,6762
 _ff_* (library),5137,7421
 [section .got.plt],5112,5112
 _expr_* (library),5076,5270
@@ -145,8 +145,8 @@ expr_binop,4714,4749
 _do_* (library),4711,4772
 _process_* (library),4691,4825
 btBoxShape,4688,6167
+dmLog,4655,5375
 btGeneric6DofSpringConstraint,4654,5943
-dmLog,4645,5365
 btConvexPolyhedron,4593,5124
 TextLayoutLegacyCreateInternal(),4582,4714
 b2Island,4562,4950
@@ -384,7 +384,6 @@ btTriangleRaycastCallback,1342,1617
 parse_residues,1334,1373
 dmMutex,1334,1660
 ctype_preptype,1332,1371
-LogInternal,1331,1367
 addInputEvents,1324,1363
 [section .rodata],1324,1324
 _luaJIT_* (library),1324,1570
@@ -394,6 +393,7 @@ b2EdgeShape,1318,1920
 _RenderTargetDesc_* (library),1316,2138
 optset,1312,1367
 expr_primary,1312,1349
+LogInternal,1310,1346
 dmCrypt,1309,1487
 AddCurve(),1304,1385
 b2Joint,1280,1685
@@ -615,10 +615,10 @@ _toreg_* (library),669,713
 FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
 poly1305_process,662,703
-[LOAD #1 [RX]],662,662
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
+[LOAD #1 [RX]],654,654
 _Value_* (library),654,884
 touchById,653,687
 FindCurveCrossingX(),649,716
@@ -775,11 +775,11 @@ PointCurveDistanceSquaredFromRoots(),466,570
 _callback_* (library),466,507
 CreateGLSurface,466,506
 _mem_* (library),465,578
-DataStoreDestroy,463,504
 codebook_decode,461,501
 meth_sendto,461,497
 b2StackAllocator,461,772
 ConfigFileGetFloat,460,503
+DataStoreDestroy,459,500
 GetSubroutine(),458,544
 BoundsGlyph(),457,501
 fscope_end,457,492
@@ -1365,7 +1365,7 @@ ComponentTypeParticleFX1250,128,52
 ComponentTypeScript65,128,46
 ComponentTypeSound601,128,46
 ComponentTypeTileMap1065,128,49
-LiveUpdateExt312,128,41
+LiveUpdateExt311,128,41
 ResourceTypeAnim35,128,43
 ResourceTypeAnimationSet103,128,52
 ResourceTypeCollection387,128,50
@@ -2292,12 +2292,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9965084
-[section .debug_loc],0,8430772
-[section .debug_line],0,3777937
-[section .debug_str],0,2836197
-[section .debug_ranges],0,1501424
-[section .debug_abbrev],0,612210
+[section .debug_info],0,9966414
+[section .debug_loc],0,8431641
+[section .debug_line],0,3778033
+[section .debug_str],0,2836271
+[section .debug_ranges],0,1501632
+[section .debug_abbrev],0,612225
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2305,4 +2305,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,14
+[Unmapped],0,12

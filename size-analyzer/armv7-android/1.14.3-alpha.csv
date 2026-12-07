@@ -5,14 +5,14 @@ dmGameSystem,637279,843773
 dmGraphics,286022,379841
 _mbedtls_* (library),176054,214464
 dmRender,150361,204055
-dmGameObject,140438,188790
+dmGameObject,140466,188820
 dmGui,118552,154350
 dmCrash,112182,11767
 basist,112036,110283
 std,108786,157808
 dmSound,102124,112170
 [section .rel.dyn],80608,80608
-[section .ARM.exidx],68744,68744
+[section .ARM.exidx],68736,68736
 dmHashTable<>,58964,73474
 dmResource,45328,60479
 (anonymous namespace),45236,103912
@@ -49,8 +49,8 @@ dmEasing,11108,11316
 btHingeConstraint,11088,13127
 btGImpactCollisionAlgorithm,10328,13393
 [section .hash],10152,10152
-dmHttpService,9840,12124
-dmHttpClient,9836,12641
+dmHttpClient,9840,12645
+dmHttpService,9836,12120
 gjkepa2_impl,9796,11375
 dmSoundCodec,9766,13377
 btGeneric6DofConstraint,9376,12035
@@ -124,14 +124,14 @@ dmDeviceOpenSL,4212,5313
 btPersistentManifold,4200,5171
 _process_* (library),4124,4306
 btConvexConcaveCollisionAlgorithm,4116,6508
-dmMessage,4104,6067
+dmMessage,4112,6075
 btHashedOverlappingPairCache,4084,7743
 b2GearJoint,4080,5076
 _Unwind_* (library),4036,4911
 FontVectorPaintAddGlyph(),4024,4198
 b2RevoluteJoint,3992,5769
 btPolyhedralConvexShape,3984,4944
-dmLog,3901,4837
+dmLog,3897,4833
 btCompoundShape,3868,5418
 btCompoundCollisionAlgorithm,3844,5640
 _ff_* (library),3800,6524
@@ -272,10 +272,10 @@ _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
 btUniversalConstraint,1628,1945
 ConvertGlyphBitmap(),1624,1784
-[section .text],1611,1611
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
 FontResolveGlyphLayerRenderData(),1600,1804
+[section .text],1595,1595
 btCompoundCompoundLeafCallback,1592,1827
 _bcread_* (library),1584,1632
 btConvexTriangleCallback,1580,2108
@@ -338,7 +338,6 @@ _plane_* (library),1164,1376
 global_select,1160,1222
 JobSystemUpdate,1160,1264
 _SceneDesc_* (library),1159,3471
-LogInternal,1156,1216
 dmImage,1156,1483
 _lex_* (library),1156,1527
 b2ChainShape,1156,2290
@@ -346,6 +345,7 @@ FontOutlineMakeYMonotonic(),1152,1308
 parse_residues,1144,1207
 _calc_* (library),1144,1566
 FontTrueTypeCreate(),1136,1197
+LogInternal,1136,1196
 FontVectorSlugAddFontGlyph(),1132,1267
 _clib_* (library),1124,1326
 cp_declarator,1116,1162
@@ -654,12 +654,12 @@ _lookup_* (library),384,444
 ciphersuite_definitions,384,424
 secp256r1_T,384,412
 ProcessOneJob(),380,467
+[LOAD #1 [RX]],374,374
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
-[LOAD #1 [RX]],366,366
 _SpriteDesc_* (library),365,943
 PointCurveDistanceSquaredFromRoots(),364,476
 _cur_* (library),364,429
@@ -836,6 +836,7 @@ _Reboot_* (library),248,763
 _zlength_* (library),248,329
 _phase2_* (library),244,426
 onSaveInstanceState,244,312
+DataStoreDestroy,244,309
 hash_mprime,244,288
 _cont_* (library),244,518
 _EmbeddedInstanceDesc_* (library),243,663
@@ -846,7 +847,6 @@ FontCollectionAddFont(),240,337
 b2ClipSegmentToLine(),240,326
 dmNativeAndroidSetInputMethod,240,318
 computeIconifiedState,240,310
-DataStoreDestroy,240,305
 onDestroy,240,298
 make_assoc,240,283
 operator delete(),239,572
@@ -1162,7 +1162,7 @@ ComponentTypeParticleFX1250,128,44
 ComponentTypeScript65,128,38
 ComponentTypeSound601,128,38
 ComponentTypeTileMap1065,128,41
-LiveUpdateExt312,128,33
+LiveUpdateExt311,128,33
 ResourceTypeAnim35,128,35
 ResourceTypeAnimationSet103,128,44
 ResourceTypeCollection387,128,42
@@ -2318,13 +2318,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9064453
-[section .debug_loc],0,5076801
-[section .debug_line],0,3873714
-[section .debug_str],0,2830794
-[section .debug_ranges],0,1594008
-[section .debug_abbrev],0,624075
-[section .debug_frame],0,409468
+[section .debug_info],0,9065500
+[section .debug_loc],0,5077352
+[section .debug_line],0,3873755
+[section .debug_str],0,2830868
+[section .debug_ranges],0,1594096
+[section .debug_abbrev],0,624090
+[section .debug_frame],0,409476
 [section .symtab],0,43168
 [section .strtab],0,19262
 [ELF Headers],0,1440
@@ -2332,4 +2332,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,6
+[Unmapped],0,4
