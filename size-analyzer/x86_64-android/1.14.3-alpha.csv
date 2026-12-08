@@ -12,7 +12,7 @@ basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
 dmHashTable<>,86971,98360
-[section .text],80337,80337
+[section .text],80342,80342
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58312,75130
@@ -23,7 +23,7 @@ btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27882,28974
-dmEngine,27806,31744
+dmEngine,27819,31757
 _lua_* (library),26938,30557
 _GLOBAL_* (library),25322,30900
 btDiscreteDynamicsWorld,25213,29104
@@ -223,8 +223,8 @@ btCollisionObject,2958,3948
 parse_floors,2953,2990
 _except_* (library),2948,2948
 HitTestLayoutClusters(),2943,3035
+dmExtension,2928,4084
 FontTextCurveCreate(),2901,3000
-dmExtension,2900,4055
 _ccall_* (library),2896,2979
 btGeometryUtil,2893,3123
 _flush_* (library),2880,2972
@@ -1504,9 +1504,9 @@ ContextRegistrySet,90,133
 _ru124_* (library),90,131
 DecryptXTeaCTR,89,128
 FontVectorSlugData,88,192
+ExtensionAppParamsInitialize,88,141
 Particle_CreateInstance,88,136
 dmLZ4,87,149
-ExtensionAppParamsInitialize,87,140
 dmNativeOSCloseWindow,87,133
 btAllocDefault(),87,132
 CrashExt,87,120
@@ -1521,6 +1521,7 @@ Particle_ReloadInstance,85,133
 ScriptHttp,85,120
 global_create6,84,147
 global_create,84,146
+ExtensionParamsInitialize,84,134
 Particle_RenderEmitter,84,131
 Particle_ResetInstance,84,131
 Particle_StartInstance,84,131
@@ -1528,7 +1529,6 @@ dmNativeGetWindowSize,84,130
 ScriptBullet3DExt,84,126
 ScriptMaterialExt,84,126
 dmNativeSetWindowSizeCallback,83,137
-ExtensionParamsInitialize,83,133
 Particle_StopInstance,83,129
 ScriptComputeExt,83,124
 ScriptLibTileMap,83,124
@@ -1957,6 +1957,7 @@ priority,30,63
 _tls12_* (library),26,141
 _ZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24,230
 g_SoundManager,24,39
+[LOAD #3 [RW]],24,0
 [section .rela.plt],24,24
 _CONTEXT_* (library),21,117
 _to_* (library),20,87
@@ -2244,7 +2245,6 @@ vkFreeMemory,8,37
 vkMapMemory,8,36
 TAG_UL,8,35
 vkCmdDraw,8,34
-[LOAD #3 [RW]],8,0
 _vertically_* (library),4,66
 _unpremultiply_* (library),4,64
 gGjkEpaPenetrationTolerance,4,56
@@ -2292,10 +2292,10 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9966414
-[section .debug_loc],0,8431641
-[section .debug_line],0,3778033
-[section .debug_str],0,2836271
+[section .debug_info],0,9966461
+[section .debug_loc],0,8431692
+[section .debug_line],0,3778083
+[section .debug_str],0,2836304
 [section .debug_ranges],0,1501632
 [section .debug_abbrev],0,612225
 [section .symtab],0,28872
@@ -2305,4 +2305,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,12
+[Unmapped],0,14
