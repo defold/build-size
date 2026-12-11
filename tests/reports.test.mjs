@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadReports, analyzerLink, detailKey, coverage} from '../js/reports.js';
-import {evidenceHTML} from '../js/ui.js';
+import {evidenceHTML, unavailable} from '../js/ui.js';
 import {parseCSV, compareVersions, dataset, compareEntries, filterChanges, groupChanges, summarize} from '../size-analyzer/js/csv-parser.js';
 
 globalThis.fetch = async url => new Response(await readFile(url));
@@ -31,18 +31,61 @@ test('one-to-one moves, presence at zero, and inclusive thresholds', () => {
     assert.equal(filterChanges(rows,{type:'unchanged'}).length,0);
 });
 
-test('preserves component and refuses missing analysis', async () => {
+test('WASM code and data explain the binary change independently of the bundle', async () => {
     assert.equal(detailKey('editor','x86_64-win32'),'editor-win32');
     const engine = db.get('engine','wasm-web','1.12.3','1.12.4');
     const bundle = db.get('bundle','wasm-web','1.12.3','1.12.4');
     assert.equal(engine.difference,-265513);
     assert.equal(bundle.difference,-114721);
     assert.notEqual(analyzerLink(engine,'1.12.3','1.12.4'),analyzerLink(bundle,'1.12.3','1.12.4'));
-    assert.equal(db.source(engine.id,'1.12.4'),null);
+    const result = await db.analyze(engine,'1.12.3','1.12.4');
+    assert.deepEqual(result.metrics,['filesize']);
+    assert.deepEqual(db.levels(engine,'1.12.3','1.12.4'),{summary:'Sections'});
+    assert.equal(result.rows.find(r=>r.name==='Code').difference,-224233);
+    assert.equal(result.rows.find(r=>r.name==='Data').difference,-40210);
+    assert.equal(summarize(result.rows).difference,engine.difference);
+    assert.deepEqual(db.evidence(engine,'1.12.3','1.12.4',result.rows),[]);
     assert.equal(db.source(bundle.id,'1.12.4'),null);
     assert.equal(db.size('engine','arm64-macos','1.2.38'),null);
     assert.match(db.compareLink('1.12.3','1.12.4'),/0ad9c86.*\.\.\.402218d/);
-    await assert.rejects(db.analyze(engine,'1.12.3','1.12.4'), /No breakdown/);
+    await assert.rejects(db.analyze(bundle,'1.12.3','1.12.4'), /No breakdown/);
+});
+
+test('Linux and Windows offer the most detailed shared level and reconcile with the release file', async () => {
+    const versions = ['1.12.3','1.12.4'];
+    for (const [platform, expected] of [['x86_64-linux','groups'],['x86_64-win32','objects'],['x86-win32','objects']]) {
+        const row = db.get('engine',platform,...versions);
+        const result = await db.analyze(row,...versions);
+        assert.equal(result.level,expected);
+        assert.equal(coverage(row,result.active,0),'Release binary');
+        const sections = await db.analyze(row,...versions,'filesize','summary');
+        assert.ok(sections.rows.some(r=>r.name==='.text'));
+        for (const data of [result,sections]) {
+            const totals = summarize(data.rows);
+            assert.equal(totals.size1,row.size1);
+            assert.equal(totals.size2,row.size2);
+        }
+    }
+    const linux = db.get('engine','x86_64-linux','1.9.0','1.12.4');
+    assert.deepEqual(db.levels(linux,'1.9.0','1.12.4'),{summary:'Sections'});
+});
+
+test('missing or stale release detail falls back to actual release steps and compare links', async t => {
+    t.mock.method(globalThis,'fetch',async url => {
+        const bytes = await readFile(url);
+        if (!url.pathname.endsWith('/analysis_index.json')) return new Response(bytes);
+        const index = JSON.parse(bytes);
+        index.platforms['wasm-web'].versions.find(r=>r.version==='1.12.4').size++;
+        return Response.json(index);
+    });
+    const reports = await loadReports();
+    const row = reports.get('engine','wasm-web','1.12.2','1.12.4');
+    assert.equal(reports.source(row.id,'1.12.4'),null);
+    const html = unavailable(reports,row,'1.12.2','1.12.4');
+    assert.match(html,/Largest changes in this range/);
+    assert.match(html,/from=1.12.2&to=1.12.3/);
+    assert.ok(html.includes(reports.compareLink('1.12.3','1.12.4')));
+    assert.match(unavailable(reports,row,'1.12.3','1.12.4'),/Latest available breakdown/);
 });
 
 test('Bob 1.12.4 groups platform binaries and reconciles compressed entries to JAR bytes', async () => {

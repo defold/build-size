@@ -1,4 +1,4 @@
-import {components, formats} from './reports.js';
+import {analyzerLink, components, formats} from './reports.js';
 
 export const $ = id => document.getElementById(id);
 export const escapeText = value => String(value).replace(/[&<>"']/g, c =>
@@ -105,12 +105,34 @@ export function evidenceHTML(matches) {
     return render(matches[0]) + (matches.length > 1 ? `<details><summary class="more">${matches.length-1} more ${matches.length===2?'match':'matches'}</summary>${matches.slice(1).map(render).join('')}</details>` : '');
 }
 
-export function unavailable(db, row, from, to, level = 'summary') {
-    const missing = [from,to].filter(v => !db.source(row.id,v,level)).map(db.label);
+function releaseSteps(db, row, from, to, exact) {
+    const history = db.versions.slice(0,db.versions.indexOf(to)+1);
+    const versions = history.slice(history.indexOf(from)).filter(v => db.size('engine',row.platform,v));
+    const link = (a,b) => analyzerLink(row,db.ref(a),db.ref(b),{exact:exact || '0'});
+    if (versions.length <= 2) {
+        const [a,b] = history.filter(v => db.source(row.id,v)).slice(-2);
+        if (!b) return '';
+        return `<div class="release-steps"><a href="${link(a,b)}">Latest available breakdown · ${escapeText(db.label(a))} → ${escapeText(db.label(b))} ${icon('arrow')}</a></div>`;
+    }
+    const steps = versions.slice(1).map((b,i) => {
+        const a = versions[i];
+        return {a,b,difference:db.get('engine',row.platform,a,b).difference};
+    }).sort((a,b) => Math.abs(b.difference)-Math.abs(a.difference)).slice(0,3);
+    return `<div class="release-steps"><h3>Largest changes in this range</h3>${steps.map(({a,b,difference}) => {
+        const action = db.source(row.id,a) && db.source(row.id,b)
+            ? `<a href="${link(a,b)}">Analyze ${icon('arrow',14)}</a>` : outside(db.compareLink(a,b),'Commits');
+        return `<div><span>${escapeText(db.label(a))} → ${escapeText(db.label(b))}</span>${delta(difference,exact)}${action}</div>`;
+    }).join('')}</div>`;
+}
+
+export function unavailable(db, row, from, to, exact = false) {
+    const missing = [from,to].filter(v => !db.source(row.id,v)).map(db.label);
     if (!missing.length) return '';
-    const what = {engine: 'Symbol breakdown', bundle: 'Bundle contents', editor: 'Editor contents', bob: 'JAR contents'}[row.component];
-    return `<div class="empty">${icon('info',20)}<div><strong>${what} unavailable</strong>
-        <p>No detailed data for ${escapeText(row.name)} in ${escapeText(missing.join(' or '))}.</p></div></div>`;
+    const what = {engine: 'Binary breakdown', bundle: 'Bundle contents', editor: 'Editor contents', bob: 'JAR contents'}[row.component];
+    const heading = row.component === 'engine' && row.difference != null ? 'Release totals only' : what + ' unavailable';
+    return `<div class="empty">${icon('info',20)}<div><strong>${heading}</strong>
+        <p>No detailed data for ${escapeText(row.name)} in ${escapeText(missing.join(' or '))}.</p></div></div>
+        ${row.component === 'engine' ? releaseSteps(db,row,from,to,exact) : ''}`;
 }
 
 export function metricTitle(row, active) {

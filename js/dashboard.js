@@ -117,7 +117,7 @@ async function showDetail() {
         <div class="before-after">${bytes(row.size1,false,exact)} ${icon('arrow')} ${bytes(row.size2,false,exact)}</div>
         <div class="divider"></div>
         <div id="contributors"></div><div id="evidence"></div>`;
-    const missing = unavailable(db,row,from,to);
+    const missing = unavailable(db,row,from,to,exact);
     if (missing) {
         const related = row.component === 'bundle' ? 'engine' : 'bundle';
         const peer = db.get(related,row.platform,from,to);
@@ -129,16 +129,17 @@ async function showDetail() {
     }
     $('contributors').innerHTML = '<div class="muted">Loading contributors…</div>';
     try {
-        const {rows:entries,active} = await db.analyze(row,from,to);
+        const {rows:entries,active,level} = await db.analyze(row,from,to);
         if (token !== request) return;
         const hideDebug = row.component === 'engine' && row.platform.includes('android');
         const groups = groupChanges(filterChanges(entries,{hideDebug}));
         const total = summarize(groups).difference;
         const residual = coverage(row,active,total);
-        $('contributors').innerHTML = `<div class="amount"><h3>Top contributors</h3><span class="muted">${metricTitle(row,active)}</span></div>
+        const scope = row.releaseBinary ? db.levels(row,from,to)[level] : metricTitle(row,active);
+        $('contributors').innerHTML = `<div class="amount"><h3>Top contributors</h3><span class="muted">${scope}</span></div>
             ${hideDebug ? '<div class="muted">Debug sections hidden</div>' : ''}
             ${contributionList(groups,total,residual,exact)}`;
-        $('evidence').innerHTML = evidenceHTML(db.evidence(row,from,to,groups));
+        $('evidence').innerHTML = evidenceHTML(db.evidence(row,from,to,groups,level));
     } catch (error) {
         if (token === request) {
             $('contributors').innerHTML = `<div class="empty">${esc(error.message)}</div>`;

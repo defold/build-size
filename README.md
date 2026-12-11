@@ -53,7 +53,7 @@ NOTE: In both of the deprecated graphs above the measurements show the size of t
 
 ## Generate reports
 
-The [collection workflow](.github/workflows/check_size.yaml) runs on pushes and nightly at 02:00 UTC. It uses Python 3.10, Matplotlib, Java 25, Bloaty and Git. Running it locally downloads build artifacts, builds the empty project and updates the reports.
+The [collection workflow](.github/workflows/check_size.yaml) runs on pushes and nightly at 02:00 UTC. It uses Python 3.10, Matplotlib, Java 25, Bloaty, LLVM and Git. Running it locally downloads build artifacts, builds the empty project and updates the reports. Windows object attribution uses `llvm-pdbutil` on PATH. Windows sections remain available without it.
 
     python3 check_size.py
     python3 analyze_builds.py

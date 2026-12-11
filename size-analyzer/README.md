@@ -13,7 +13,8 @@ The top measurement comes from the component report. The contributor totals use 
 
 | Component | Reported measurement | Contributor scope |
 | --- | --- | --- |
-| Engine | Release binary from Bob or archive | Bloaty file or virtual memory sizes from the separately analyzed binary. The binary can contain symbols and debug information absent from the shipped file. |
+| Engine on Apple platforms and Android | Release binary from Bob or archive | Bloaty file or virtual memory sizes from the separately analyzed binary. The binary can contain symbols and debug information absent from the shipped file. |
+| Engine on Linux, Windows and WASM | Release binary | Sections of the shipped file. Matching debug data also enables Linux symbol groups and Windows object file totals. Each breakdown must sum to the reported byte count. |
 | Bundle | AAB, IPA, app directory or generated ZIP | Exact directory entries or compressed and uncompressed archive entries from the build that produced the measurement. |
 | Bob | Complete JAR download | Each ZIP entry. The difference between the JAR and summed compressed entries includes archive structure and other bytes outside entries. |
 | Editor | DMG or ZIP download | Extracted files plus grouped main JAR contents and JDK. Compression applies inside the JAR. The disk image and outer archive are separate measurements. |
@@ -27,7 +28,8 @@ New and removed entries are based on presence. A possible move requires a unique
 - Build configuration shows SDK and compiler defaults from Defold's source tree and changes to selected optimization flags in the shared build script. Flags can apply to other targets. The exact invocation requires the original build logs.
 - The [nightly indexer](../collect_changes.py) reads non-merge commits with a PR number in the subject and tracks build defaults from 1.9.0 onward. If the index or a matching measurement is unavailable, the dashboard omits the suggestion. **Compare commits** still opens the exact GitHub range.
 - [The analysis index](analysis_index.json) determines availability for each artifact and SHA. A detail view needs data for both endpoints. Historical measurements without a matching bundle manifest, symbol table or editor archive remain visible as totals.
-- New native analyses retain symbol groups, section sizes and per-symbol source attribution where Bloaty can decode the debug information. The level selector only offers datasets available for both builds. A missing compilation unit is labeled **Source unavailable**.
+- The [release binary collector](../release_details.py) checks the build SHA and byte count. It uses Linux debug files with a matching build ID. On Windows it checks the PDB identifier and age and counts only file-backed contributions. Objects with the same basename are combined. Unattributed bytes include padding and section data outside the PDB contributions. WebAssembly shows sections such as Code and Data. Function numbers can change across builds, so the analyzer avoids comparing them as names.
+- The level selector offers only datasets available for both builds. Apple and Android analyses retain per-symbol source attribution when Bloaty can decode it. If an engine binary is missing, the overview highlights the largest measured steps in the selected range and links to available breakdowns or commits.
 - When a channel advances, the collector copies the outgoing prerelease measurement and matching details into `history.json` and `history/<sha>/`. Existing history cannot recover builds that were overwritten before collection began.
 
 ## Files

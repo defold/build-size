@@ -129,18 +129,26 @@ export async function loadReports() {
         return n > 0 ? n : null;
     }
     function get(component, platform, from, to) {
-        return measurement(component, platform, size(component, platform, from), size(component, platform, to));
+        const row = measurement(component, platform, size(component, platform, from), size(component, platform, to));
+        row.releaseBinary = component === 'engine' && [from,to].every(v => record(row.id,v)?.summary === 'sections');
+        return row;
     }
     function all(from, to) {
         return Object.keys(components).flatMap(c => availablePlatforms(c).map(p => get(c, p, from, to)));
     }
-    function source(id, version, level = 'summary') {
+    function record(id, version) {
         const release = releasesByVersion.get(version);
         if (!release) return null;
+        const item = version.includes('+') ? release.details[id] : details[id]?.versions.find(r => (r.version || r) === version);
+        if (!item || (item.sha1 && item.sha1 !== release.sha1)) return null;
+        if (item.summary === 'sections' && item.size !== size('engine',id,version)) return null;
+        return item;
+    }
+    function source(id, version, level = 'summary') {
+        const item = record(id,version);
+        if (!item || (level !== 'summary' && !item.levels?.includes(level))) return null;
         const archived = version.includes('+');
-        const record = archived ? release.details[id] : details[id]?.versions.find(r => (r.version || r) === version);
-        if (!record || (record.sha1 && record.sha1 !== release.sha1)) return null;
-        if (level !== 'summary' && !record.levels?.includes(level)) return null;
+        const release = releasesByVersion.get(version);
         const suffix = level === 'summary' ? '.csv' : '.' + level + '.csv';
         const prefix = archived ? `history/${release.sha1}/${id}` : `${id}/${version}`;
         return `size-analyzer/${prefix}${suffix}?rev=${release.sha1}`;
@@ -150,15 +158,24 @@ export async function loadReports() {
         if (!path) throw Error(`No breakdown available for ${label(v)}`);
         return loadDataset(path);
     }
-    async function analyze(row, from, to, metric, level = 'summary') {
+    function levels(row, from, to) {
+        const choices = row.releaseBinary
+            ? {groups:'Symbol groups', objects:'Object files', summary:'Sections'}
+            : {summary:'Symbol groups', sections:'Sections', symbols:'Functions by source'};
+        return Object.fromEntries(Object.entries(choices).filter(([key]) =>
+            source(row.id,from,key) && source(row.id,to,key)));
+    }
+    async function analyze(row, from, to, metric, level) {
+        level ||= Object.keys(levels(row,from,to))[0] || 'summary';
         const [a, b] = await Promise.all([data(row.id, from, level), data(row.id, to, level)]);
         const metrics = ['filesize', 'vmsize', 'compressed', 'uncompressed'].filter(m =>
             a.metrics.includes(m) && b.metrics.includes(m));
         if (!metrics.length) throw Error('These versions have no comparable metrics.');
         const active = metrics.includes(metric) ? metric : metrics[0];
-        return {metrics, active, rows: compareEntries(a, b, active)};
+        return {metrics, active, level, rows: compareEntries(a, b, active)};
     }
-    function evidence(row, from, to, entries = []) {
+    function evidence(row, from, to, entries = [], level = 'summary') {
+        if (level === 'sections' || (row.releaseBinary && level === 'summary')) return [];
         const names = contributorNames(row.component, entries);
         if (!names.size) return [];
         const matches = new Map();
@@ -206,12 +223,12 @@ export async function loadReports() {
             url: github + '/blob/' + sha(to) + '/build_tools/waf_dynamo.py'};
     }
     return {versions, defaults, label, sha, ref, resolve, compareLink, availablePlatforms, size, get, all,
-        source, data, analyze, evidence, toolchain};
+        source, data, levels, analyze, evidence, toolchain};
 }
 
 // A difference between separate measurements is only meaningful for the same archive.
 export function coverage(row, metric, total) {
-    if (row.component === 'engine') return 'Unstripped binary';
+    if (row.component === 'engine') return row.releaseBinary ? 'Release binary' : 'Unstripped binary';
     if (row.component === 'editor') return 'Extracted editor · grouped contents';
     if (metric === 'uncompressed') return 'Expanded contents';
     if (metric === 'filesize') return 'App directory';

@@ -28,10 +28,10 @@ jobs:
           python -m pip install -U pip
           python -m pip install -U matplotlib
 
-      - name: Install bloaty (for analyze_builds.py)
+      - name: Install Bloaty and LLVM for binary analysis
         run: |
-          # Install bloaty using Homebrew (macOS)
-          brew install bloaty
+          brew install bloaty llvm
+          echo "$(brew --prefix llvm)/bin" >> "$GITHUB_PATH"
 
       - name: Check size
         run: |

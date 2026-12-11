@@ -14,7 +14,7 @@ def save_csv(path, columns, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix(".tmp")
     with temp.open("w", newline="", encoding="utf-8") as output:
-        writer = csv.writer(output)
+        writer = csv.writer(output, lineterminator="\n")
         writer.writerow(columns)
         writer.writerows(rows)
     temp.replace(path)

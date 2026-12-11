@@ -132,6 +132,11 @@ footer { margin-top: 18px; text-align: center }
 .nested .more { margin-left: var(--gutter) }
 .filename .mobile-entry { display: none }
 .related-link { padding: 8px 15px }
+.release-steps { margin-top: 16px; max-width: 580px; font-size: 13px }
+.release-steps > div { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line) }
+.release-steps > div > span:first-child { flex: 1; overflow-wrap: anywhere }
+.release-steps a { font-weight: 550 }
+.release-steps > div > a { white-space: nowrap }
 .build-settings { color: var(--muted); font-size: 13px; overflow-wrap: anywhere; margin-top: 6px }
 .build-settings summary { color: var(--blue) }
 .build-settings p { margin-top: 3px }

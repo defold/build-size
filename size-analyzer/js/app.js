@@ -6,7 +6,6 @@ import {filterChanges, groupChanges, summarize} from './csv-parser.js';
 
 header(true);
 const state = Object.fromEntries(new URLSearchParams(location.search));
-const levels = {summary: 'Symbol groups', sections: 'Sections', symbols: 'Functions by source'};
 const pageSize = 20;
 let db, row, entries, displayed, request = 0, page = 0, stopTimeline;
 const expanded = new Set();
@@ -21,7 +20,7 @@ function save() {
 function artifact(groups = []) {
     const {from,to,exact} = state;
     const desc = components[row.component] + ' · ' + artifactName(row.component,row.platform);
-    const matches = db.evidence(row,from,to,groups);
+    const matches = db.evidence(row,from,to,groups,state.level);
     const config = db.toolchain(row,from,to);
     const build = config ? `<details class="build-settings"><summary>Build configuration</summary>
         <p>${esc(config.summary.join(' · '))}</p>
@@ -56,14 +55,14 @@ async function load(resetPage = true) {
     if (resetPage) page = 0;
     artifact();
     $('breakdown').hidden = true;
-    const available = Object.keys(levels).filter(level =>
-        db.source(row.id,from,level) && db.source(row.id,to,level));
-    state.level = available.includes(state.level) ? state.level : 'summary';
+    const levels = db.levels(row,from,to);
+    const available = Object.keys(levels);
+    state.level = available.includes(state.level) ? state.level : available[0];
     options($('level'),available,state.level,k=>levels[k]);
     $('level').hidden = available.length < 2;
     // Keep reload and Copy link in sync even while the two CSVs are in flight.
     save();
-    const message = unavailable(db,row,from,to);
+    const message = unavailable(db,row,from,to,state.exact);
     if (message) {
         const alt = component === 'engine' ? 'bundle' : 'engine';
         const peer = db.get(alt,platform,from,to);
@@ -89,9 +88,16 @@ async function load(resetPage = true) {
         const summary = summarize(entries);
         const info = coverage(row,state.metric,summary.difference);
         const context = typeof info === 'number' ? 'Outside compressed entries ' + bytes(info,true,state.exact) : info;
-        $('scope').textContent = component==='engine'
-            ? context + ' · ' + levels[state.level] + ' · Separate from the release binary above'
-            : component==='editor' ? context : typeof info==='number' ? metricTitle(row,state.metric)+' · '+context : context;
+        if (row.releaseBinary) {
+            const detail = state.level === 'objects' ? 'PDB contributions by object file' :
+                state.level === 'groups' ? 'Symbol groups from the matching debug file' :
+                platform === 'wasm-web' ? 'WebAssembly sections · Function names unavailable' : 'Binary sections';
+            $('scope').textContent = 'Release binary · ' + detail;
+        } else {
+            $('scope').textContent = component==='engine'
+                ? context + ' · ' + levels[state.level] + ' · Separate from the release binary above'
+                : component==='editor' ? context : typeof info==='number' ? metricTitle(row,state.metric)+' · '+context : context;
+        }
         render(resetPage);
     } catch (error) {
         if (token === request) {
@@ -229,13 +235,14 @@ async function init() {
     platformOptions();
     setVersions(db,state,()=>load());
     $('component').onchange = () => {
+        state.level = '';
         state.component = $('component').value;
         if (!db.availablePlatforms(state.component).includes(state.platform)) state.platform = '';
         platformOptions();
         resetFilters();
         load();
     };
-    $('platform').onchange = () => { state.platform = $('platform').value; load(); };
+    $('platform').onchange = () => { state.platform = $('platform').value; state.level = ''; load(); };
     $('exact').onchange = () => { state.exact = $('exact').checked ? '1' : ''; load(false); };
     $('hide-debug').onchange = () => { state.debug = $('hide-debug').checked ? '' : 'show'; render(); };
     $('metric').onclick = e => { if (e.target.dataset.metric) {state.metric=e.target.dataset.metric; load();} };

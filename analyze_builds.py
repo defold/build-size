@@ -12,6 +12,7 @@ import argparse
 from pathlib import Path
 from collections import defaultdict
 from report_details import LEVELS, binary_details, bundle_index
+from release_details import release_index
 
 def parse_version(version_str):
     """Parse version string into tuple for comparison"""
@@ -1170,6 +1171,7 @@ def main():
 
     # Never label stale analyses as belonging to a new SHA after a failed download.
     all_platforms_versions.update(bundle_index(version_to_sha1))
+    all_platforms_versions.update(release_index(filtered_releases, existing_index.get("platforms", {}), apply_symbol_grouping))
     index = {"platforms": {
         key: {"versions": sorted(records, key=lambda record: parse_version(record["version"]))}
         for key, records in all_platforms_versions.items()
