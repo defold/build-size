@@ -1,21 +1,21 @@
 symbol_group_name,vmsize,filesize
 dmScript,658314,168962
-dmGameSystem,637171,843483
-[section .rodata],417338,417338
-dmGraphics,284374,378215
+dmGameSystem,637331,843643
+[section .rodata],417322,417322
+dmGraphics,284238,378468
 _mbedtls_* (library),176054,214464
 dmRender,146437,198353
 dmGameObject,140438,188860
 dmGui,118552,154350
 dmCrash,112182,11767
-basist,112036,110276
+basist,112036,110311
 std,108786,157808
 [section .rel.dyn],80360,80360
-[section .ARM.exidx],68800,68800
+[section .ARM.exidx],68824,68824
 _pfb,65536,65561
 dmHashTable<>,58964,73474
 dmResource,45280,60239
-(anonymous namespace),45236,103912
+(anonymous namespace),45236,103842
 dmParticle,43225,53450
 dmPhysics,41236,60502
 _cf_* (library),33060,42889
@@ -81,7 +81,7 @@ b2DynamicTree,6732,8115
 _ctype_* (library),6684,7654
 btGjkPairDetector,6588,7752
 btConvexConvexAlgorithm,6544,8944
-[section .text],6527,6527
+[section .text],6519,6519
 [section .rel.plt],6448,6448
 _alloc_* (library),6432,6780
 dmSys,6422,8929
@@ -681,7 +681,6 @@ secp256r1_T,384,412
 ProcessOneJob(),380,467
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
-[LOAD #1 [RX]],369,369
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
 _SpriteDesc_* (library),365,943
@@ -689,6 +688,7 @@ PointCurveDistanceSquaredFromRoots(),364,476
 _cur_* (library),364,429
 strscan_bin,364,408
 _JNIEnv,364,967
+[LOAD #1 [RX]],361,361
 Engine,360,534
 TextLayoutSetObjectStyle(),360,452
 IsScheduleBusy(),360,447
@@ -1813,6 +1813,7 @@ socket_open,24,68
 gcm_incr,24,65
 zip_open,24,65
 package_global,24,55
+[LOAD #3 [RW]],23,0
 _CONTEXT_* (library),21,101
 dmNativeIsMouseLeftButtonFromTouch,20,103
 _reset_* (library),20,102
@@ -2091,7 +2092,6 @@ TAG_SIZE,8,29
 TAG_WAVE,8,29
 TAG_UL,8,27
 [section .fini_array],8,8
-[LOAD #3 [RW]],7,0
 btInternalTriangleIndexCallback,4,134
 TextLayoutCreateMarkup(),4,123
 btTriangleCallback,4,108
@@ -2362,13 +2362,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,8975037
-[section .debug_loc],0,4999737
-[section .debug_line],0,3824772
-[section .debug_str],0,2812616
-[section .debug_ranges],0,1574488
-[section .debug_abbrev],0,616705
-[section .debug_frame],0,404452
+[section .debug_info],0,8977305
+[section .debug_loc],0,5000090
+[section .debug_line],0,3825040
+[section .debug_str],0,2812840
+[section .debug_ranges],0,1574744
+[section .debug_abbrev],0,616931
+[section .debug_frame],0,404508
 [section .symtab],0,47664
 [section .strtab],0,20580
 [ELF Headers],0,1440
@@ -2376,4 +2376,4 @@ disableCcd,1,27
 [section .comment],0,348
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,11
+[Unmapped],0,10

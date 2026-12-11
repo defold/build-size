@@ -1,32 +1,32 @@
 symbol_group_name,vmsize,filesize
 dmScript,657474,167261
-dmGameSystem,636747,843241
-[section .rodata],419024,419024
-dmGraphics,286022,380415
+dmGameSystem,637499,843406
+[section .rodata],418832,418832
+dmGraphics,285886,380626
 _mbedtls_* (library),176054,214464
 dmRender,150361,204055
-dmGameObject,140758,189368
+dmGameObject,141026,189731
 dmGui,115804,151379
 dmCrash,112182,11767
-basist,112036,110234
+basist,112036,110255
 std,108786,157808
 dmSound,102124,112170
 [section .rel.dyn],80560,80560
-[section .ARM.exidx],68752,68752
+[section .ARM.exidx],68776,68776
 dmHashTable<>,58964,73474
 dmResource,45328,60479
-(anonymous namespace),45236,103814
+(anonymous namespace),45236,103793
 dmParticle,43225,53450
-dmPhysics,41236,60516
+dmPhysics,41248,60585
 _cf_* (library),33060,42889
 btConvexHullInternal,32348,34121
 dmRig,28844,35315
-_GLOBAL_* (library),27316,35414
+_GLOBAL_* (library),27316,35400
 dmInput,21785,23357
 dmEngine,21558,26965
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
-[section .ARM.extab],20728,20728
+[section .ARM.extab],20740,20740
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
 btConeTwistConstraint,17844,20122
@@ -238,9 +238,9 @@ _strscan_* (library),1904,2065
 _ShaderDesc_* (library),1904,4072
 btDefaultCollisionConfiguration,1900,2803
 _stream_* (library),1896,2270
-[section .bss],1891,0
 FontPackGlyphVertices(),1880,2036
 _scalar_* (library),1880,2283
+[section .bss],1879,0
 _ccallback_* (library),1876,2153
 btGImpactMeshShape,1876,4448
 _cipher_* (library),1872,2017
@@ -274,8 +274,8 @@ btUniversalConstraint,1628,1945
 ConvertGlyphBitmap(),1624,1784
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
+[section .text],1607,1607
 FontResolveGlyphLayerRenderData(),1600,1804
-[section .text],1595,1595
 btCompoundCompoundLeafCallback,1592,1827
 _bcread_* (library),1584,1632
 btConvexTriangleCallback,1580,2108
@@ -655,7 +655,6 @@ _lookup_* (library),384,444
 ciphersuite_definitions,384,424
 secp256r1_T,384,412
 ProcessOneJob(),380,467
-[LOAD #1 [RX]],374,374
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
@@ -676,6 +675,7 @@ gola_resolve,360,405
 dmNativeParseGLVersion,356,427
 collect_fd,356,415
 fscope_end,356,399
+[LOAD #1 [RX]],354,354
 unwind_phase2(),352,475
 dmNativeAndroidInitializeJoystickAxes,352,438
 btSingleContactCallback,352,570
@@ -2318,13 +2318,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9064855
-[section .debug_loc],0,5077331
-[section .debug_line],0,3872803
-[section .debug_str],0,2831030
-[section .debug_ranges],0,1594208
-[section .debug_abbrev],0,624267
-[section .debug_frame],0,409484
+[section .debug_info],0,9068961
+[section .debug_loc],0,5078365
+[section .debug_line],0,3873638
+[section .debug_str],0,2831569
+[section .debug_ranges],0,1594824
+[section .debug_abbrev],0,624566
+[section .debug_frame],0,409568
 [section .symtab],0,43168
 [section .strtab],0,19262
 [ELF Headers],0,1440
@@ -2332,4 +2332,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,3
+[Unmapped],0,4
