@@ -161,7 +161,7 @@ export async function loadReports() {
     function levels(row, from, to) {
         const choices = row.releaseBinary
             ? {groups:'Symbol groups', objects:'Object files', summary:'Sections'}
-            : {summary:'Symbol groups', sections:'Sections', symbols:'Functions by source'};
+            : {summary:'Symbol groups', sections:'Sections', symbols:'Symbols'};
         return Object.fromEntries(Object.entries(choices).filter(([key]) =>
             source(row.id,from,key) && source(row.id,to,key)));
     }

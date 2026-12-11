@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,828471,999800
+dmGameSystem,828665,999994
 dmScript,693431,195472
-dmGraphics,345055,406944
+dmGraphics,345958,407787
 _mbedtls_* (library),230926,259021
 dmRender,201902,248080
-std,187417,214667
-dmGameObject,185480,225076
+std,187396,214646
+dmGameObject,185482,225078
 dmGui,152647,179473
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
-dmHashTable<>,86971,98360
-[section .text],80352,80352
+dmHashTable<>,89027,100688
+[section .text],80345,80345
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58355,75229
@@ -23,9 +23,9 @@ btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27956,29048
-dmEngine,27819,31757
+dmEngine,27825,31763
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25314,30892
+_GLOBAL_* (library),25322,30900
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -36,13 +36,13 @@ _psa_* (library),20345,23725
 btGeneric6DofSpring2Constraint,19878,23089
 btQuantizedBvh,19223,21193
 btHingeConstraint,18969,20564
-dmHID,17358,22935
+dmHID,17390,22967
 _strfmt_* (library),16520,17130
 __cxxabiv1,16071,23960
 btIDebugDraw,15765,17218
 btGImpactCollisionAlgorithm,15245,18066
 _luaL_* (library),14998,16843
-dmSoundCodec,14952,17983
+dmSoundCodec,14975,18006
 dmJson,14531,15328
 btGeneric6DofConstraint,14081,16475
 btSliderConstraint,13344,14682
@@ -59,7 +59,7 @@ dmHttpCache,10598,12114
 FontCreateLayoutVertices(),10445,10570
 btGjkPairDetector,10299,11239
 [section .dynsym],10200,10200
-[section .plt],10192,10192
+[section .plt],10176,10176
 dmArray<>,9976,12589
 btConvexConvexAlgorithm,9966,12166
 btDbvt,9831,11360
@@ -71,9 +71,9 @@ _compress_* (library),9512,9603
 btPolyhedralContactClipping,9359,10076
 btAxisSweep3Internal<>,9342,11344
 RefreshObjectStyles(),8951,9014
+dmPlatform,8851,19604
 _tinfl_* (library),8837,9173
 btAlignedObjectArray<>,8806,10697
-dmPlatform,8767,19426
 _T_* (library),8704,15204
 parse_chunk,8681,8717
 _err_* (library),8675,9618
@@ -129,7 +129,7 @@ FontVectorPaintAddGlyph(),5350,5436
 CreateEffect(),5215,5313
 dmMessage,5199,6762
 _ff_* (library),5137,7421
-[section .got.plt],5112,5112
+[section .got.plt],5104,5104
 _expr_* (library),5076,5270
 lex_scan,5065,5098
 b2Body,4985,5872
@@ -221,7 +221,7 @@ dmNativeAndroidDispatchInput,3011,3064
 FontApplySpatialGradient(),2984,3163
 btCollisionObject,2958,3948
 parse_floors,2953,2990
-_except_* (library),2948,2948
+[section .gcc_except_table],2948,2948
 HitTestLayoutClusters(),2943,3035
 dmExtension,2928,4084
 FontTextCurveCreate(),2901,3000
@@ -342,9 +342,9 @@ TextLayoutAdoptResolvedMarkup(),1591,1701
 cpcparser,1586,1620
 b2ChainShape,1581,2563
 parse_body,1580,1615
-[section .data],1576,1576
 btBoxBoxCollisionAlgorithm,1576,2843
 dmVMath,1574,1704
+[section .data],1568,1568
 dmZlib,1563,1700
 _state_* (library),1563,1861
 secp256r1_T,1560,1596
@@ -1957,13 +1957,12 @@ priority,30,63
 _tls12_* (library),26,141
 _ZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24,230
 g_SoundManager,24,39
-[LOAD #3 [RW]],24,0
 [section .rela.plt],24,24
 _CONTEXT_* (library),21,117
 _to_* (library),20,87
 reltable.hookf,20,59
 _supported_* (library),20,45
-_frame_* (library),20,20
+[section .eh_frame_hdr],20,20
 stbi__compute_huffman_codes(),19,108
 rmtp_GuiDynamicTexturesSizeMb(),16,128
 rmtp_CollisionObjectBullet3D(),16,126
@@ -2022,6 +2021,7 @@ TAG_LINK,16,61
 _RADIUS_* (library),16,96
 _PIVOT_* (library),16,94
 _vec3_* (library),16,45
+[LOAD #3 [RW]],16,0
 [section .fini_array],16,16
 _init_* (library),13,122
 ApplySpatialGradientFallback(),12,137
@@ -2292,12 +2292,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9970275
-[section .debug_loc],0,8431159
-[section .debug_line],0,3777835
-[section .debug_str],0,2837138
-[section .debug_ranges],0,1502096
-[section .debug_abbrev],0,612671
+[section .debug_info],0,9975144
+[section .debug_loc],0,8434837
+[section .debug_line],0,3779452
+[section .debug_str],0,2839358
+[section .debug_ranges],0,1503472
+[section .debug_abbrev],0,612811
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2305,4 +2305,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,14
+[Unmapped],0,8

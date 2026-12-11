@@ -1,20 +1,20 @@
 symbol_group_name,vmsize,filesize
 dmScript,657474,167261
-dmGameSystem,637499,843406
-[section .rodata],418832,418832
-dmGraphics,285886,380626
+dmGameSystem,637623,843530
+[section .rodata],419536,419536
+dmGraphics,286902,381382
 _mbedtls_* (library),176054,214464
 dmRender,150361,204055
-dmGameObject,141026,189731
+dmGameObject,141026,189735
 dmGui,115804,151379
 dmCrash,112182,11767
 basist,112036,110255
 std,108786,157808
 dmSound,102124,112170
 [section .rel.dyn],80560,80560
-[section .ARM.exidx],68776,68776
-dmHashTable<>,58964,73474
-dmResource,45328,60479
+[section .ARM.exidx],68800,68800
+dmHashTable<>,60464,75366
+dmResource,45328,60477
 (anonymous namespace),45236,103793
 dmParticle,43225,53450
 dmPhysics,41248,60585
@@ -23,7 +23,7 @@ btConvexHullInternal,32348,34121
 dmRig,28844,35315
 _GLOBAL_* (library),27316,35400
 dmInput,21785,23357
-dmEngine,21558,26965
+dmEngine,21562,27013
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
 [section .ARM.extab],20740,20740
@@ -40,11 +40,11 @@ _libnogg_* (library),14768,16617
 dmJson,14417,15486
 dmObjectPool<>,13984,17664
 btGeneric6DofSpring2Constraint,13048,16979
-dmHID,12832,19381
+dmHID,12860,19409
 btIDebugDraw,11900,13745
 _luaL_* (library),11573,13978
-[section .plt],11520,11520
 dmNativeJoy,11520,28
+[section .plt],11504,11504
 dmEasing,11108,11316
 btHingeConstraint,11088,13127
 btGImpactCollisionAlgorithm,10328,13393
@@ -88,14 +88,14 @@ btDbvt,6160,7865
 btPolyhedralContactClipping,6108,6969
 _tab_* (library),6068,6835
 _lib_* (library),6050,8231
-dmArray<>,5904,9442
+dmArray<>,5904,9428
 CreateEffect(),5900,6246
 dmConnectionPool,5856,7459
-[section .rel.plt],5744,5744
+[section .rel.plt],5736,5736
 [section .dynstr],5696,5696
 btAlignedObjectArray<>,5640,7691
 _debug_* (library),5632,6454
-dmPlatform,5564,16507
+dmPlatform,5584,16629
 _meta_* (library),5444,6291
 dmBuffer,5432,7597
 lex_scan,5336,5521
@@ -176,7 +176,7 @@ _flush_* (library),2908,3064
 b2Fixture,2904,3812
 TextLayoutHitTestObject(),2896,3076
 _err_* (library),2888,4285
-[section .got.plt],2884,2884
+[section .got.plt],2880,2880
 btConvexHullComputer,2868,2975
 b2PulleyJoint,2820,4062
 btBoxShape,2820,4555
@@ -274,7 +274,7 @@ btUniversalConstraint,1628,1945
 ConvertGlyphBitmap(),1624,1784
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
-[section .text],1607,1607
+[section .text],1603,1603
 FontResolveGlyphLayerRenderData(),1600,1804
 btCompoundCompoundLeafCallback,1592,1827
 _bcread_* (library),1584,1632
@@ -658,6 +658,7 @@ ProcessOneJob(),380,467
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
+[LOAD #1 [RX]],370,370
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
 _SpriteDesc_* (library),365,943
@@ -675,7 +676,6 @@ gola_resolve,360,405
 dmNativeParseGLVersion,356,427
 collect_fd,356,415
 fscope_end,356,399
-[LOAD #1 [RX]],354,354
 unwind_phase2(),352,475
 dmNativeAndroidInitializeJoystickAxes,352,438
 btSingleContactCallback,352,570
@@ -1718,7 +1718,6 @@ _ZTIDi,31,54
 _ZTIDn,31,54
 _ZTIDs,31,54
 _ZTIDu,31,54
-[LOAD #3 [RW]],31,0
 _ZTSPKDh,30,55
 _ZTSPKDi,30,55
 _ZTSPKDn,30,55
@@ -1838,6 +1837,7 @@ TAG_LINK,16,45
 _RADIUS_* (library),16,80
 _PIVOT_* (library),16,78
 _vec3_* (library),16,37
+[LOAD #3 [RW]],15,0
 _row_* (library),13,111
 btOverlappingPairCache,12,156
 ApplySpatialGradientFallback(),12,129
@@ -2318,18 +2318,18 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9068961
-[section .debug_loc],0,5078365
-[section .debug_line],0,3873638
-[section .debug_str],0,2831569
-[section .debug_ranges],0,1594824
-[section .debug_abbrev],0,624566
-[section .debug_frame],0,409568
-[section .symtab],0,43168
+[section .debug_info],0,9073490
+[section .debug_loc],0,5080900
+[section .debug_line],0,3875290
+[section .debug_str],0,2833804
+[section .debug_ranges],0,1595648
+[section .debug_abbrev],0,624720
+[section .debug_frame],0,409736
+[section .symtab],0,43136
 [section .strtab],0,19262
 [ELF Headers],0,1440
 [section .shstrtab],0,383
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,4
+[Unmapped],0,9

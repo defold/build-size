@@ -8,9 +8,11 @@ import urllib.request
 import datetime
 import itertools
 import json
+import platform as host_platform
 import shutil
 import csv
 import zipfile
+from pathlib import Path
 from report_details import archive_channels, measure_bundle
 from collections import OrderedDict
 
@@ -24,6 +26,7 @@ MIN_PLATFORM_BASE_VERSIONS = {
 }
 UNSUPPORTED_PLATFORM_BASE_VERSIONS = {
     "js-web": (1, 13, 0),
+    "x86-win32": (1, 14, 0),
 }
 WEB_BUNDLE_PLATFORM_RENAMED_VERSION = (1, 13, 0)
 
@@ -149,26 +152,26 @@ def get_channel_from_version(version):
 def build_bob_urls(sha1, filename, channel):
     if channel in ("alpha", "beta"):
         return [
-            f"http://d.defold.com/archive/{channel}/{sha1}/bob/{filename}",
-            f"http://d.defold.com/archive/{channel}/{sha1}/{channel}/bob/{filename}",
-            f"http://d.defold.com/archive/{sha1}/bob/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/bob/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/{channel}/bob/{filename}",
+            f"https://d.defold.com/archive/{sha1}/bob/{filename}",
         ]
     return [
-        f"http://d.defold.com/archive/stable/{sha1}/bob/{filename}",
-        f"http://d.defold.com/archive/{sha1}/bob/{filename}",
+        f"https://d.defold.com/archive/stable/{sha1}/bob/{filename}",
+        f"https://d.defold.com/archive/{sha1}/bob/{filename}",
     ]
 
 def build_editor_urls(sha1, filename, channel):
     if channel in ("alpha", "beta"):
         return [
-            f"http://d.defold.com/archive/{channel}/{sha1}/{channel}/editor2/{filename}",
-            f"http://d.defold.com/archive/{channel}/{sha1}/editor2/{filename}",
-            f"http://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/{channel}/editor2/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/editor2/{filename}",
+            f"https://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
         ]
     return [
-        f"http://d.defold.com/archive/stable/{sha1}/stable/editor2/{filename}",
-        f"http://d.defold.com/archive/{sha1}/stable/editor2/{filename}",
-        f"http://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
+        f"https://d.defold.com/archive/stable/{sha1}/stable/editor2/{filename}",
+        f"https://d.defold.com/archive/{sha1}/stable/editor2/{filename}",
+        f"https://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
     ]
 
 def build_engine_filenames(platform, filename, channel):
@@ -186,8 +189,8 @@ def build_engine_urls(sha1, platform, filename, channel):
     filenames = build_engine_filenames(platform, filename, channel)
     bases = []
     if channel in ("alpha", "beta"):
-        bases.append(f"http://d.defold.com/archive/{channel}/{sha1}")
-    bases.append(f"http://d.defold.com/archive/{sha1}")
+        bases.append(f"https://d.defold.com/archive/{channel}/{sha1}")
+    bases.append(f"https://d.defold.com/archive/{sha1}")
     urls = []
     for base in bases:
         for engine_filename in filenames:
@@ -213,7 +216,7 @@ def download_bob(sha1, version=None):
     return bob_path
 
 def get_size_from_url(sha1, path):
-    url = "http://d.defold.com/archive/" + sha1 + "/" + path
+    url = "https://d.defold.com/archive/" + sha1 + "/" + path
     return get_size_from_urls([url])
 
 def get_size_from_urls(urls):
@@ -287,6 +290,21 @@ def measure_zipped_bundle(path, platform, version, sha1):
         return measure_bundle(tmp.name, platform, version, sha1)
 
 
+def run_bob_bundle(args, platform):
+    # The standalone strip bundled with Bob can fail on macOS while Bob still
+    # exits successfully. Let Xcode locate strip and its supporting libraries.
+    if (sys.platform != "darwin" or not platform.endswith(("-ios", "-macos"))
+            or os.environ.get("DM_BOB_ROOTFOLDER") or not shutil.which("xcrun")):
+        subprocess.check_call(args, cwd="empty_project")
+        return
+    with tempfile.TemporaryDirectory() as root:
+        strip = Path(root) / f"{host_platform.machine()}-macos" / "strip"
+        strip.parent.mkdir()
+        strip.write_text('#!/bin/sh\nexec /usr/bin/xcrun strip "$@"\n')
+        strip.chmod(0o755)
+        subprocess.check_call(args, cwd="empty_project", env={**os.environ, "DM_BOB_ROOTFOLDER": root})
+
+
 def get_bundle_size_from_bob(sha1, platform, _, version=None):
     print("Gettings size of bundle for platform {} with sha1 {} using Bob".format(platform, sha1))
     if os.path.exists("bundle_output"):
@@ -319,7 +337,7 @@ def get_bundle_size_from_bob(sha1, platform, _, version=None):
         args.append("--bundle-output=../bundle_output")
         args.extend(["clean", "build", "bundle"])
 
-        subprocess.check_call(args,cwd="empty_project")
+        run_bob_bundle(args, platform)
 
         if platform in ("armv7-android", "arm64-android", "x86_64-android"):
             return measure_bundle("bundle_output/unnamed/unnamed.aab", platform, version, sha1)
@@ -337,7 +355,7 @@ def get_bundle_size_from_bob(sha1, platform, _, version=None):
 
 
 def get_latest_release(channel):
-    url = "http://d.defold.com/{}/info.json".format(channel)
+    url = "https://d.defold.com/{}/info.json".format(channel)
     response = urllib.request.urlopen(url)
     if response.getcode() == 200:
         data = json.loads(response.read())

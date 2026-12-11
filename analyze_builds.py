@@ -10,6 +10,7 @@ import zipfile
 import csv
 import argparse
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from collections import defaultdict
 from report_details import LEVELS, binary_details, bundle_index
 from release_details import release_index
@@ -48,33 +49,33 @@ def get_channel_from_version(version):
 def build_bob_urls(sha1, channel):
     if channel in ("alpha", "beta"):
         return [
-            f"http://d.defold.com/archive/{channel}/{sha1}/bob/bob.jar",
-            f"http://d.defold.com/archive/{channel}/{sha1}/{channel}/bob/bob.jar",
-            f"http://d.defold.com/archive/{sha1}/bob/bob.jar",
+            f"https://d.defold.com/archive/{channel}/{sha1}/bob/bob.jar",
+            f"https://d.defold.com/archive/{channel}/{sha1}/{channel}/bob/bob.jar",
+            f"https://d.defold.com/archive/{sha1}/bob/bob.jar",
         ]
     return [
-        f"http://d.defold.com/archive/stable/{sha1}/bob/bob.jar",
-        f"http://d.defold.com/archive/{sha1}/bob/bob.jar",
+        f"https://d.defold.com/archive/stable/{sha1}/bob/bob.jar",
+        f"https://d.defold.com/archive/{sha1}/bob/bob.jar",
     ]
 
 def build_editor_urls(sha1, channel, filename):
     if channel in ("alpha", "beta"):
         return [
-            f"http://d.defold.com/archive/{channel}/{sha1}/{channel}/editor2/{filename}",
-            f"http://d.defold.com/archive/{channel}/{sha1}/editor2/{filename}",
-            f"http://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/{channel}/editor2/{filename}",
+            f"https://d.defold.com/archive/{channel}/{sha1}/editor2/{filename}",
+            f"https://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
         ]
     return [
-        f"http://d.defold.com/archive/stable/{sha1}/stable/editor2/{filename}",
-        f"http://d.defold.com/archive/{sha1}/stable/editor2/{filename}",
-        f"http://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
+        f"https://d.defold.com/archive/stable/{sha1}/stable/editor2/{filename}",
+        f"https://d.defold.com/archive/{sha1}/stable/editor2/{filename}",
+        f"https://d.defold.com/archive/{sha1}/editor-alpha/editor2/{filename}",
     ]
 
 def build_engine_urls(sha1, channel, platform, filename):
     bases = []
     if channel in ("alpha", "beta"):
-        bases.append(f"http://d.defold.com/archive/{channel}/{sha1}")
-    bases.append(f"http://d.defold.com/archive/{sha1}")
+        bases.append(f"https://d.defold.com/archive/{channel}/{sha1}")
+    bases.append(f"https://d.defold.com/archive/{sha1}")
     urls = []
     for base in bases:
         urls.append(f"{base}/engine/{platform}/{filename}")
@@ -83,8 +84,8 @@ def build_engine_urls(sha1, channel, platform, filename):
 def build_engine_dsym_urls(sha1, channel, platform, filename):
     bases = []
     if channel in ("alpha", "beta"):
-        bases.append(f"http://d.defold.com/archive/{channel}/{sha1}")
-    bases.append(f"http://d.defold.com/archive/{sha1}")
+        bases.append(f"https://d.defold.com/archive/{channel}/{sha1}")
+    bases.append(f"https://d.defold.com/archive/{sha1}")
     urls = []
     for base in bases:
         urls.append(f"{base}/engine/{platform}/{filename}.dSYM.zip")
@@ -107,22 +108,6 @@ def download_with_fallback(urls, output_path):
             print(f"Error downloading {url}: {e}")
             return False
     return False
-
-def download_file(sha1, path, filename, output_path):
-    """Download file from Defold archive (engine binary or bob.jar)"""
-    url = f"http://d.defold.com/archive/{sha1}/{path}/{filename}"
-    print(f"Downloading {filename} from {url}")
-    
-    try:
-        urllib.request.urlretrieve(url, output_path)
-        print(f"Downloaded to {output_path}")
-        return True
-    except urllib.error.HTTPError as e:
-        print(f"Error downloading {url}: {e.code} {e.reason}")
-        return False
-    except Exception as e:
-        print(f"Error downloading {url}: {e}")
-        return False
 
 def download_engine(sha1, version, platform, filename, output_path):
     """Download engine binary from Defold archive"""
@@ -147,6 +132,30 @@ def download_editor(sha1, version, platform, filename, output_path):
     channel = get_channel_from_version(version)
     urls = build_editor_urls(sha1, channel, filename)
     return download_with_fallback(urls, output_path)
+
+def analyze_apple_engine(sha1, version, platform, filename, csv_path):
+    """Use a matching dSYM if published, otherwise read the Mach-O symbol table."""
+    with TemporaryDirectory() as temp:
+        binary = Path(temp) / filename
+        if not download_engine(sha1, version, platform, filename, str(binary)):
+            return False
+        dsym = binary.with_suffix(".dSYM.zip")
+        if download_engine_dsym(sha1, version, platform, filename, str(dsym)):
+            try:
+                with zipfile.ZipFile(dsym) as archive:
+                    suffix = f"{filename}.dSYM/Contents/Resources/DWARF/{filename}"
+                    member = next((name for name in archive.namelist() if name.endswith(suffix)), None)
+                    if member:
+                        dwarf = binary.with_suffix(".dwarf")
+                        with archive.open(member) as source, dwarf.open("wb") as target:
+                            shutil.copyfileobj(source, target)
+                        if run_bloaty_analysis(str(binary), str(csv_path), platform, str(dwarf)):
+                            return True
+            except zipfile.BadZipFile as error:
+                print(f"Invalid dSYM archive for {version}: {error}")
+        print(f"Analyzing {platform} {version} using embedded symbols")
+        return run_bloaty_analysis(str(binary), str(csv_path), platform)
+
 
 def apply_symbol_grouping(symbol_name):
     """
@@ -578,66 +587,14 @@ def run_test_mode(test_platform, releases):
     
     size_data_dir = Path("size-analyzer")
     
-    if test_platform == "ios":
-        # Test arm64-ios platform
-        platform = "arm64-ios"
-        filename = "dmengine_release"
-        platform_dir = size_data_dir / platform
-        platform_dir.mkdir(parents=True, exist_ok=True)
-        
-        csv_path = platform_dir / f"{version}.csv"
-        binary_filename = f"dmengine_release_{version}"
-        dsym_filename = f"dmengine_release_{version}.dSYM.zip"
-        binary_path = platform_dir / binary_filename
-        dsym_zip_path = platform_dir / dsym_filename
-        dsym_extract_dir = platform_dir / f"dsym_{version}"
-        
-        cleanup_paths = []
-        
-        try:
-            # Download binary
-            if not download_engine(sha1, version, platform, filename, str(binary_path)):
-                print(f"Failed to download binary for {version}")
-                return
-            cleanup_paths.append(binary_path)
-            
-            # Download dSYM
-            if not download_engine_dsym(sha1, version, platform, filename, str(dsym_zip_path)):
-                print(f"Failed to download dSYM for {version}")
-                return
-            cleanup_paths.append(dsym_zip_path)
-            
-            # Extract dSYM
-            with zipfile.ZipFile(str(dsym_zip_path), 'r') as zf:
-                zf.extractall(str(dsym_extract_dir))
-            cleanup_paths.append(dsym_extract_dir)
-            
-            # Find DWARF file
-            dwarf_file = dsym_extract_dir / "src" / f"{filename}.dSYM" / "Contents" / "Resources" / "DWARF" / filename
-            
-            if not dwarf_file.exists():
-                print(f"DWARF file not found in dSYM")
-                return
-            
-            # Run analysis
-            if run_bloaty_analysis(str(binary_path), str(csv_path), platform, str(dwarf_file)):
-                print(f"✅ iOS test completed successfully: {csv_path}")
-            else:
-                print("❌ iOS test failed")
-                
-        finally:
-            # Clean up
-            for path in cleanup_paths:
-                if path.exists():
-                    try:
-                        if path.is_dir():
-                            shutil.rmtree(path)
-                        else:
-                            path.unlink()
-                        print(f"Cleaned up: {path}")
-                    except Exception as e:
-                        print(f"Warning: Failed to clean up {path}: {e}")
-                        
+    if test_platform in ("ios", "macos"):
+        platform = f"arm64-{test_platform}"
+        csv_path = size_data_dir / platform / f"{version}.csv"
+        if analyze_apple_engine(sha1, version, platform, "dmengine_release", csv_path):
+            print(f"Analysis saved to {csv_path}")
+        else:
+            print(f"Failed to analyze {platform} {version}")
+
     elif test_platform == "android":
         # Test arm64-android platform
         platform = "arm64-android"
@@ -754,65 +711,6 @@ def run_test_mode(test_platform, releases):
                     except Exception as e:
                         print(f"Warning: Failed to clean up {path}: {e}")
                         
-    elif test_platform == "macos":
-        # Test arm64-macos platform
-        platform = "arm64-macos"
-        filename = "dmengine_release"
-        platform_dir = size_data_dir / platform
-        platform_dir.mkdir(parents=True, exist_ok=True)
-        
-        csv_path = platform_dir / f"{version}.csv"
-        binary_filename = f"dmengine_release_{version}"
-        dsym_filename = f"dmengine_release_{version}.dSYM.zip"
-        binary_path = platform_dir / binary_filename
-        dsym_zip_path = platform_dir / dsym_filename
-        dsym_extract_dir = platform_dir / f"dsym_{version}"
-        
-        cleanup_paths = []
-        
-        try:
-            # Download binary
-            if not download_engine(sha1, version, platform, filename, str(binary_path)):
-                print(f"Failed to download binary for {version}")
-                return
-            cleanup_paths.append(binary_path)
-            
-            # Download dSYM
-            if not download_file(sha1, f"engine/{platform}", f"{filename}.dSYM.zip", str(dsym_zip_path)):
-                print(f"Failed to download dSYM for {version}")
-                return
-            cleanup_paths.append(dsym_zip_path)
-            
-            # Extract dSYM
-            with zipfile.ZipFile(str(dsym_zip_path), 'r') as zf:
-                zf.extractall(str(dsym_extract_dir))
-            cleanup_paths.append(dsym_extract_dir)
-            
-            # Find DWARF file
-            dwarf_file = dsym_extract_dir / "src" / f"{filename}.dSYM" / "Contents" / "Resources" / "DWARF" / filename
-            
-            if not dwarf_file.exists():
-                print(f"DWARF file not found in dSYM")
-                return
-            
-            # Run analysis
-            if run_bloaty_analysis(str(binary_path), str(csv_path), platform, str(dwarf_file)):
-                print(f"✅ macOS test completed successfully: {csv_path}")
-            else:
-                print("❌ macOS test failed")
-                
-        finally:
-            # Clean up
-            for path in cleanup_paths:
-                if path.exists():
-                    try:
-                        if path.is_dir():
-                            shutil.rmtree(path)
-                        else:
-                            path.unlink()
-                        print(f"Cleaned up: {path}")
-                    except Exception as e:
-                        print(f"Warning: Failed to clean up {path}: {e}")
     else:
         print(f"Unknown test platform: {test_platform}")
         print("Available platforms: ios, android, bob, editor, macos")
@@ -985,69 +883,9 @@ def main():
             else:
                 # Handle native binary analysis
                 if platform in ["arm64-ios", "arm64_sim-ios", "x86_64-macos", "arm64-macos"]:
-                    # Apple platforms - need binary and dSYM file
-                    binary_filename = f"dmengine_release_{version}"
-                    dsym_filename = f"dmengine_release_{version}.dSYM.zip"
-                    binary_path = platform_dir / binary_filename
-                    dsym_zip_path = platform_dir / dsym_filename
-                    dsym_extract_dir = platform_dir / f"dsym_{version}"
-                    
-                    # Keep track of all files/directories to clean up
-                    cleanup_paths = []
-                    
-                    try:
-                        # Download main binary
-                        if not download_engine(sha1, version, platform, filename, str(binary_path)):
-                            print(f"Failed to download binary for {version}, skipping...")
-                            continue
-                        cleanup_paths.append(binary_path)
-                        
-                        # Download dSYM file
-                        if not download_engine_dsym(sha1, version, platform, filename, str(dsym_zip_path)):
-                            print(f"Failed to download dSYM for {version}, skipping...")
-                            continue
-                        cleanup_paths.append(dsym_zip_path)
-                        
-                        # Extract dSYM file
-                        try:
-                            with zipfile.ZipFile(str(dsym_zip_path), 'r') as zf:
-                                zf.extractall(str(dsym_extract_dir))
-                            cleanup_paths.append(dsym_extract_dir)
-                            
-                            # Find the DWARF file inside the dSYM bundle
-                            dwarf_file = dsym_extract_dir / "src" / f"{filename}.dSYM" / "Contents" / "Resources" / "DWARF" / filename
-                            
-                            if not dwarf_file.exists():
-                                print(f"DWARF file not found in dSYM for {version}, skipping...")
-                                continue
-                            
-                            # Run bloaty analysis with dSYM debug file
-                            if not run_bloaty_analysis(str(binary_path), str(csv_path), platform, str(dwarf_file)):
-                                print(f"Failed to analyze {version}, skipping...")
-                                continue
-                            
-                            print(f"Successfully analyzed {version} for {platform}")
-                            
-                        except zipfile.BadZipFile:
-                            print(f"Invalid ZIP file for dSYM {version}, skipping...")
-                            continue
-                        except Exception as e:
-                            print(f"Failed to extract dSYM for {version}: {e}")
-                            continue
-                            
-                    finally:
-                        # Always clean up all downloaded/extracted files
-                        for path in cleanup_paths:
-                            if path.exists():
-                                try:
-                                    if path.is_dir():
-                                        shutil.rmtree(path)
-                                        print(f"Cleaned up directory: {path}")
-                                    else:
-                                        path.unlink()
-                                        print(f"Cleaned up file: {path}")
-                                except Exception as e:
-                                    print(f"Warning: Failed to clean up {path}: {e}")
+                    if not analyze_apple_engine(sha1, version, platform, filename, csv_path):
+                        print(f"Failed to analyze {platform} {version}, skipping...")
+                        continue
                 else:
                     # Handle other platforms (Android, etc.)
                     binary_filename = f"dmengine_release_{version}.so"

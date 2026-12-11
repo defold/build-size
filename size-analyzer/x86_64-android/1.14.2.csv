@@ -229,7 +229,7 @@ _str_* (library),3027,3329
 dmNativeAndroidDispatchInput,3011,3064
 FontApplySpatialGradient(),2984,3163
 btCollisionObject,2958,3948
-_except_* (library),2948,2948
+[section .gcc_except_table],2948,2948
 HitTestLayoutClusters(),2943,3035
 FontTextCurveCreate(),2901,3000
 dmExtension,2900,4055
@@ -2017,7 +2017,7 @@ _CONTEXT_* (library),21,117
 _to_* (library),20,87
 reltable.hookf,20,59
 _supported_* (library),20,45
-_frame_* (library),20,20
+[section .eh_frame_hdr],20,20
 stbi__compute_huffman_codes(),19,108
 bitrev,16,145
 rmtp_GuiDynamicTexturesSizeMb(),16,128
@@ -2351,7 +2351,7 @@ g_AppResumed,1,37
 disableCcd,1,35
 [section .debug_info],0,9897496
 [section .debug_loc],0,8354446
-[section .debug_line],0,3735034
+[section .debug_line],0,3735016
 [section .debug_str],0,2821334
 [section .debug_ranges],0,1490400
 [section .debug_abbrev],0,605850
@@ -2362,4 +2362,4 @@ disableCcd,1,35
 [section .comment],0,348
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,11
+[Unmapped],0,13

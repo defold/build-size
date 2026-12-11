@@ -78,7 +78,12 @@ async function load(resetPage = true) {
         state.metric = result.active;
         $('metric').innerHTML = result.metrics.map(m => `<button data-metric="${m}" aria-pressed="${m===state.metric}">${formats[m]}</button>`).join('');
         const grouping = {group:'Grouped',entry:'Individual entries'};
-        if (state.level==='symbols') grouping.path = 'Source files';
+        const symbols = state.level === 'symbols';
+        const hasSource = symbols && entries.some(e => {
+            const unit = e.name.split(' ▸ ')[1];
+            return unit && unit !== 'Source unavailable';
+        });
+        if (hasSource) grouping.path = 'Source files';
         else if (component !== 'engine') grouping.path = 'Directories';
         if (!Object.hasOwn(grouping,state.group)) state.group = 'group';
         options($('group'),Object.keys(grouping),state.group,g=>grouping[g]);
@@ -95,7 +100,7 @@ async function load(resetPage = true) {
             $('scope').textContent = 'Release binary · ' + detail;
         } else {
             $('scope').textContent = component==='engine'
-                ? context + ' · ' + levels[state.level] + ' · Separate from the release binary above'
+                ? context + ' · ' + levels[state.level] + (symbols && !hasSource ? ' · Source files unavailable' : '') + ' · Separate from the release binary above'
                 : component==='editor' ? context : typeof info==='number' ? metricTitle(row,state.metric)+' · '+context : context;
         }
         render(resetPage);

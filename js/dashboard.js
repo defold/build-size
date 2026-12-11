@@ -23,6 +23,15 @@ function pills(id, items, selected, change) {
     };
 }
 
+function measurementGap(row) {
+    const measured = v => db.size(row.component,row.platform,v) != null;
+    const first = db.versions.findIndex(measured);
+    const last = db.versions.findLastIndex(measured);
+    if (first > db.versions.indexOf(state.to)) return 'first measured in ' + db.label(db.versions[first]);
+    if (last >= 0 && last < db.versions.indexOf(state.from)) return 'last measured in ' + db.label(db.versions[last]);
+    return 'missing ' + [!row.size1 && state.from,!row.size2 && state.to].filter(Boolean).map(db.label).join(', ');
+}
+
 function update(reset = false) {
     const all = db.all(state.from,state.to).filter(r => state.filter === 'all' || r.component === state.filter);
     const missing = all.filter(r => r.difference === null);
@@ -42,7 +51,7 @@ function update(reset = false) {
     }
     $('gaps').hidden = !missing.length || !rows.length;
     $('gaps').innerHTML = `<summary>${missing.length} unavailable · ${[...new Set(missing.map(r=>components[r.component]))].join(', ')}</summary>` +
-        missing.map(r => `<div>${esc(r.name)} · ${components[r.component]} — missing ${esc([!r.size1 && state.from,!r.size2 && state.to].filter(Boolean).map(db.label).join(', '))}</div>`).join('');
+        missing.map(r => `<div>${esc(r.name)} · ${components[r.component]} — ${esc(measurementGap(r))}</div>`).join('');
     drawList();
     showDetail();
     save();

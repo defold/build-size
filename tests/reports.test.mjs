@@ -146,20 +146,38 @@ test('PR matches need a measured contributor, the same component and a matching 
     assert.equal(without.get('engine','x86_64-macos',...versions).difference,row.difference);
 });
 
-test('Android separates file bytes, debug sections, VM and reported binary', async t => {
-    const versions = ['1.12.4',db.resolve('1.13.0-alpha+a94b9b75b7')];
-    if (!versions[1]) {
-        return t.skip('The reference alpha is unavailable');
-    }
-    assert.equal(db.ref(versions[1]),'1.13.0-alpha+a94b9b75b7');
+test('Android separates file bytes, debug sections, VM and reported binary', async () => {
+    const versions = ['1.12.4','1.13.0'];
     const row = db.get('engine','arm64-android',...versions);
     const file = await db.analyze(row,...versions);
     const vm = await db.analyze(row,...versions,'vmsize');
-    assert.equal(row.difference,-214624);
+    assert.equal(row.difference,-44720);
     assert.equal(file.active,'filesize');
-    assert.equal(summarize(file.rows).difference,601008);
+    assert.equal(summarize(file.rows).difference,1750624);
     const hidden = filterChanges(file.rows,{hideDebug:true});
-    assert.equal(summarize(hidden).difference,-300961);
+    assert.equal(summarize(hidden).difference,-114917);
     assert.ok(!hidden.some(r=>r.name.includes('[section .debug_')));
-    assert.equal(summarize(vm.rows).difference,-214640);
+    assert.equal(summarize(vm.rows).difference,-61992);
+});
+
+test('defaults use stable versions and moving channels have shareable build references', () => {
+    assert.deepEqual(db.defaults,db.versions.filter(v=>!v.includes('-')).slice(-2));
+    for (const v of db.versions.filter(v=>/-(alpha|beta)(\+|$)/.test(v))) {
+        assert.ok(db.ref(v).endsWith('+'+db.sha(v).slice(0,10)));
+        assert.equal(db.resolve(db.ref(v)),v);
+    }
+});
+
+test('Android x86_64 and iOS Simulator are selectable and have native breakdowns', async () => {
+    const versions = ['1.14.0','1.14.1'];
+    for (const platform of ['x86_64-android','arm64_sim-ios']) {
+        for (const component of ['engine','bundle']) {
+            assert.ok(db.availablePlatforms(component).includes(platform));
+            assert.equal(db.size(component,platform,'1.13.1'),null);
+            assert.ok(db.size(component,platform,'1.13.2')>0);
+        }
+        const row = db.get('engine',platform,...versions);
+        const result = await db.analyze(row,...versions);
+        assert.ok(result.rows.some(r=>r.name==='dmScript'));
+    }
 });

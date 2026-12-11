@@ -53,13 +53,15 @@ NOTE: In both of the deprecated graphs above the measurements show the size of t
 
 ## Generate reports
 
-The [collection workflow](.github/workflows/check_size.yaml) runs on pushes and nightly at 02:00 UTC. It uses Python 3.10, Matplotlib, Java 25, Bloaty, LLVM and Git. Running it locally downloads build artifacts, builds the empty project and updates the reports. Windows object attribution uses `llvm-pdbutil` on PATH. Windows sections remain available without it.
+The [collection workflow](.github/workflows/check_size.yaml) runs on pushes, on demand and nightly at 02:00 UTC. It uses Python 3.10, Matplotlib, Java 25, Bloaty, LLVM and Git. Running it locally downloads build artifacts, builds the empty project and updates the reports. Windows object attribution uses `llvm-pdbutil` on PATH. Windows sections remain available without it.
 
     python3 check_size.py
     python3 analyze_builds.py
     python3 collect_changes.py
 
 The first command updates stable and prerelease channels, size reports, graphs and the contents of newly measured bundles. The second generates detailed CSVs and indexes measurements by version and commit.
+
+On macOS, Apple bundles use Xcode's `xcrun strip` in a temporary Bob tools directory. An existing `DM_BOB_ROOTFOLDER` takes precedence.
 
 The third reads Defold's Git history and build scripts for new or changed commit ranges, including archived channel snapshots. It reuses the saved index on unchanged nights. For new ranges it makes a temporary clone without checking out the source tree. You can also pass an existing Defold checkout as the first argument.
 

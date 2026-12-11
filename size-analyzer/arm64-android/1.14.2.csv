@@ -173,7 +173,7 @@ _key_* (library),3245,3939
 _sync_* (library),3241,3866
 btOptimizedBvh,3208,4761
 _buf_* (library),3200,4240
-_except_* (library),3164,3164
+[section .gcc_except_table],3164,3164
 _Emitter_* (library),3163,5196
 _mul_* (library),3156,3257
 _dsp_* (library),3140,3760
@@ -2020,7 +2020,7 @@ _CONTEXT_* (library),21,165
 _to_* (library),20,111
 reltable.hookf,20,83
 _supported_* (library),20,69
-_frame_* (library),20,20
+[section .eh_frame_hdr],20,20
 stbi__compute_huffman_codes(),19,132
 rmtp_GuiDynamicTexturesSizeMb(),16,190
 rmtp_GuiActiveAnimations(),16,180

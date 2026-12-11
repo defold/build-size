@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 from zipfile import ZipFile, ZIP_DEFLATED
 
+import analyze_builds
 import check_size
 import collect_changes
 import report_details
@@ -20,6 +21,66 @@ class TestReports(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.addCleanup(os.chdir, Path.cwd())
         os.chdir(tmp.name)
+
+    def test_platform_lifetimes_include_prereleases(self):
+        for platform in ("arm64_sim-ios", "x86_64-android"):
+            self.assertFalse(check_size.is_platform_supported_for_version(platform, "1.13.1"))
+            self.assertTrue(check_size.is_platform_supported_for_version(platform, "1.13.2-alpha"))
+        self.assertTrue(check_size.is_platform_supported_for_version("x86-win32", "1.13.2"))
+        self.assertFalse(check_size.is_platform_supported_for_version("x86-win32", "1.14.0-alpha"))
+        self.assertTrue(check_size.is_platform_supported_for_version("x86_64-win32", "1.14.0"))
+
+    @patch.dict(os.environ, {}, clear=True)
+    @patch("check_size.sys.platform", "darwin")
+    @patch("check_size.shutil.which", return_value="/usr/bin/xcrun")
+    @patch("check_size.subprocess.check_call")
+    def test_strip_uses_temporary_apple_tools_and_respects_bob_environment(self, run, which):
+        roots = []
+
+        def verify_tool(args, cwd, env):
+            root = Path(env["DM_BOB_ROOTFOLDER"])
+            roots.append(root)
+            tool = root / (check_size.host_platform.machine() + "-macos") / "strip"
+            self.assertTrue(os.access(tool, os.X_OK))
+            self.assertIn('xcrun strip "$@"', tool.read_text())
+
+        run.side_effect = verify_tool
+        check_size.run_bob_bundle(["java"], "arm64_sim-ios")
+        self.assertFalse(roots[0].exists())
+        run.side_effect = None
+        check_size.run_bob_bundle(["java"], "arm64-android")
+        run.assert_called_with(["java"], cwd="empty_project")
+        os.environ["DM_BOB_ROOTFOLDER"] = "custom"
+        check_size.run_bob_bundle(["java"], "arm64-macos")
+        run.assert_called_with(["java"], cwd="empty_project")
+
+    @patch("analyze_builds.run_bloaty_analysis")
+    @patch("analyze_builds.download_engine_dsym")
+    @patch("analyze_builds.download_engine", return_value=True)
+    def test_apple_uses_debug_file_or_embedded_symbols(self, engine, dsym, bloaty):
+        args = ("abc", "1.14.2", "arm64_sim-ios", "dmengine_release", Path("result.csv"))
+        dsym.return_value = False
+        bloaty.return_value = True
+        self.assertTrue(analyze_builds.analyze_apple_engine(*args))
+        self.assertEqual(bloaty.call_args.args[1:], ("result.csv", "arm64_sim-ios"))
+
+        def archive(*args):
+            with ZipFile(args[-1], "w") as data:
+                data.writestr("src/dmengine_release.dSYM/Contents/Resources/DWARF/dmengine_release", b"debug")
+            return True
+
+        dsym.side_effect = archive
+        def check_debug(binary, output, platform, debug):
+            self.assertEqual(Path(debug).read_bytes(), b"debug")
+            return True
+        bloaty.side_effect = check_debug
+        self.assertTrue(analyze_builds.analyze_apple_engine(*args))
+        self.assertFalse(Path(bloaty.call_args.args[3]).exists())
+        bloaty.side_effect = [False, True]
+        self.assertTrue(analyze_builds.analyze_apple_engine(*args))
+        self.assertEqual(len(bloaty.call_args.args), 3)
+        engine.return_value = False
+        self.assertFalse(analyze_builds.analyze_apple_engine(*args))
 
     def test_bundle_archive_and_directory(self):
         version = "1.12.4"

@@ -23,7 +23,8 @@ New and removed entries are based on presence. A possible move requires a unique
 
 ## Evidence and coverage
 
-- Android x86_64 and the ARM64 iOS Simulator are tracked from 1.13.2, including prerelease builds.
+- Android x86_64 and the ARM64 iOS Simulator are tracked from 1.13.2, including prerelease builds. Windows x86 (32-bit) support ended with 1.14.0.
+- When Apple builds lack a separate dSYM, the analyzer reads embedded symbols from the unstripped binary. File attribution requires debug information. The source file grouping appears only when the comparison contains source paths.
 - **Matched by name** links a contributor to a file changed by a PR in the same component and commit range. The dashboard checks up to five leading changes and shows up to three matches. For new and removed files it checks the direction of the Git change. Short library prefixes also have to appear in the PR title. A match is a lead to investigate. It cannot establish how many bytes the PR contributed.
 - Build configuration shows SDK and compiler defaults from Defold's source tree and changes to selected optimization flags in the shared build script. Flags can apply to other targets. The exact invocation requires the original build logs.
 - The [nightly indexer](../collect_changes.py) reads non-merge commits with a PR number in the subject and tracks build defaults from 1.9.0 onward. If the index or a matching measurement is unavailable, the dashboard omits the suggestion. **Compare commits** still opens the exact GitHub range.
