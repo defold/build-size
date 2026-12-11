@@ -1,93 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Defold Component Size Dashboard</title>
-    <link rel="stylesheet" href="size-analyzer/css/style.css">
-    <link rel="stylesheet" href="css/dashboard.css">
-    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Release comparison · Defold Build Size</title>
+  <link rel="icon" type="image/svg+xml" href="defold.svg">
+  <link rel="stylesheet" href="size-analyzer/css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script type="module" src="js/dashboard.js"></script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Defold Component Size Dashboard</h1>
-            <p>Track the size evolution of Defold components across versions and platforms</p>
-        </header>
-
-        <!-- Bundle Size Chart -->
-        <section class="chart-section">
-            <div class="chart-header">
-                <h2>Bundle Size</h2>
-                <p>Compiled game bundle sizes across platforms</p>
-                <div class="version-control">
-                    <label for="bundle-version-select">Starting with version:</label>
-                    <select id="bundle-version-select">
-                        <option value="">Loading versions...</option>
-                    </select>
-                </div>
-            </div>
-            <div class="chart-container">
-                <div id="bundle-chart"></div>
-            </div>
-        </section>
-
-        <!-- Engine Size Chart -->
-        <section class="chart-section">
-            <div class="chart-header">
-                <h2>Engine Size</h2>
-                <p>Engine binary sizes across platforms</p>
-                <div class="version-control">
-                    <label for="engine-version-select">Starting with version:</label>
-                    <select id="engine-version-select">
-                        <option value="">Loading versions...</option>
-                    </select>
-                </div>
-            </div>
-            <div class="chart-container">
-                <div id="engine-chart"></div>
-            </div>
-        </section>
-
-        <!-- Editor Size Chart -->
-        <section class="chart-section">
-            <div class="chart-header">
-                <h2>Editor Size</h2>
-                <p>Editor application sizes across desktop platforms</p>
-                <div class="version-control">
-                    <label for="editor-version-select">Starting with version:</label>
-                    <select id="editor-version-select">
-                        <option value="">Loading versions...</option>
-                    </select>
-                </div>
-            </div>
-            <div class="chart-container">
-                <div id="editor-chart"></div>
-            </div>
-        </section>
-
-        <!-- Bob Size Chart -->
-        <section class="chart-section">
-            <div class="chart-header">
-                <h2>Bob.jar Size</h2>
-                <p>Build tool (bob.jar) size evolution</p>
-                <div class="version-control">
-                    <label for="bob-version-select">Starting with version:</label>
-                    <select id="bob-version-select">
-                        <option value="">Loading versions...</option>
-                    </select>
-                </div>
-            </div>
-            <div class="chart-container">
-                <div id="bob-chart"></div>
-            </div>
-        </section>
-
-        <footer>
-            <p><a href="size-analyzer/">→ Advanced Size Analysis Tool</a></p>
-        </footer>
+  <header id="nav"></header>
+  <main class="wrap" id="content">
+    <div class="page-title">
+      <h1>Release comparison</h1>
+      <div class="actions"><span id="commits"></span><button id="copy-link"></button></div>
     </div>
-
-    <script src="js/dashboard.js?v=27"></script>
+    <div class="toolbar">
+      <div class="versions">
+        <label>From<select id="from"></select></label>
+        <span id="direction"></span>
+        <label>To<select id="to"></select></label>
+      </div>
+      <label class="switch"><input id="exact" type="checkbox">Exact bytes</label>
+    </div>
+    <div class="overview">
+      <section class="panel ranking" aria-labelledby="rank-title">
+        <div class="panel-heading"><h2 id="rank-title">Size changes</h2><span id="count" class="muted"></span></div>
+        <div id="filters" class="pills" aria-label="Filter by component"></div>
+        <div class="rank-line columns">
+          <span>Component</span><span class="spark">Trend</span>
+          <button data-sort="difference">Change</button><button data-sort="percent">%</button>
+        </div>
+        <div id="ranked">Loading comparisons…</div>
+        <div class="pager" id="pages" hidden></div>
+        <details id="gaps" hidden></details>
+      </section>
+      <section class="panel detail" id="detail" aria-label="Selected change" aria-live="polite"></section>
+    </div>
+    <section class="panel history">
+      <div class="panel-heading">
+        <h2>Size history</h2>
+        <div class="segmented" id="mode">
+          <button data-mode="size">Size</button>
+          <button data-mode="delta">Change per release</button>
+        </div>
+      </div>
+      <div class="history-controls">
+        <div class="pills" id="history-tabs" aria-label="History component"></div>
+        <label>Starting with<select id="start"></select></label>
+      </div>
+      <div id="legend"></div>
+      <div id="plot" class="plot"></div>
+      <div class="history-foot">
+        <span>Select a point to compare with the previous measurement. Alt-click a legend item to isolate it.</span>
+        <a id="download" download>Download CSV</a>
+      </div>
+    </section>
+    <footer>Sizes use binary units. Missing measurements appear as gaps.</footer>
+  </main>
 </body>
 </html>

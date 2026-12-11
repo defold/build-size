@@ -11,6 +11,7 @@ import csv
 import argparse
 from pathlib import Path
 from collections import defaultdict
+from report_details import LEVELS, binary_details, bundle_index
 
 def parse_version(version_str):
     """Parse version string into tuple for comparison"""
@@ -152,6 +153,10 @@ def apply_symbol_grouping(symbol_name):
     Returns tuple: (group_name, is_grouped)
     """
     
+    # Keep section names intact, including DWARF names with multiple underscores.
+    if symbol_name.startswith("[section "):
+        return symbol_name, False
+
     # Rule 1: C++ namespace - group by string before "::"
     if '::' in symbol_name:
         namespace = symbol_name.split('::')[0]
@@ -261,7 +266,7 @@ def run_bloaty_analysis(binary_path, output_csv_path, platform, debug_file_path=
             success = compress_symbols_data(temp_csv_path, output_csv_path)
             
             if success:
-                # Clean up temp file
+                binary_details(cmd, temp_csv_path, output_csv_path, apply_symbol_grouping)
                 os.remove(temp_csv_path)
                 print(f"Compressed analysis saved to {output_csv_path}")
                 return True
@@ -890,6 +895,8 @@ def main():
     def cleanup_stale_csvs(directory, allowed_versions):
         for csv_file in directory.glob("*.csv"):
             version = csv_file.stem
+            for level in LEVELS:
+                version = version.removesuffix("." + level)
             if version not in allowed_versions:
                 try:
                     csv_file.unlink()
@@ -897,6 +904,17 @@ def main():
                 except Exception as e:
                     print(f"Warning: Failed to remove stale analysis {csv_file}: {e}")
     
+    def record_versions(key, directory, processed):
+        cleanup_stale_csvs(directory, releases_version_set)
+        versions = []
+        for version in processed:
+            item = {"version": version, "sha1": version_to_sha1[version]}
+            levels = [level for level in LEVELS if (directory / f"{version}.{level}.csv").exists()]
+            if levels:
+                item["levels"] = levels
+            versions.append(item)
+        all_platforms_versions[key] = versions
+
     # Process each platform
     for platform, filename in platforms_config.items():
         print(f"\n=== Processing platform: {platform} ===")
@@ -924,7 +942,7 @@ def main():
             
             if csv_path.exists():
                 existing_sha1 = get_existing_sha1(platform, version)
-                if existing_sha1 and existing_sha1 != sha1:
+                if existing_sha1 != sha1:
                     print(f"Analysis exists but SHA1 changed ({existing_sha1} -> {sha1}), reprocessing...")
                 else:
                     print(f"Analysis already exists: {csv_path}")
@@ -1065,20 +1083,8 @@ def main():
             processed_versions.append(version)
             print(f"Completed processing {version} for {platform}")
         
-        # Get all existing CSV files for this platform to include in index
-        cleanup_stale_csvs(platform_dir, releases_version_set)
-        existing_csvs = list(platform_dir.glob("*.csv"))
-        all_versions = []
-        for csv_file in existing_csvs:
-            version = csv_file.stem
-            if version not in releases_version_set:
-                continue
-            sha1 = version_to_sha1.get(version, "unknown")
-            all_versions.append({"version": version, "sha1": sha1})
-        all_platforms_versions[platform] = all_versions
-        
-        print(f"Finished processing {platform}: {len(all_versions)} versions")
-    
+        record_versions(platform, platform_dir, processed_versions)
+
     # Process editor platforms
     for editor_platform, filename in editor_platforms_config.items():
         print(f"\\n=== Processing editor platform: {editor_platform} ===")
@@ -1102,7 +1108,7 @@ def main():
             
             if csv_path.exists():
                 existing_sha1 = get_existing_sha1(f"editor-{editor_platform}", version)
-                if existing_sha1 and existing_sha1 != sha1:
+                if existing_sha1 != sha1:
                     print(f"Editor analysis exists but SHA1 changed ({existing_sha1} -> {sha1}), reprocessing...")
                 else:
                     print(f"Editor analysis already exists for {version}")
@@ -1160,47 +1166,15 @@ def main():
                         except Exception as e:
                             print(f"Warning: Failed to clean up {path}: {e}")
         
-        # Get all existing CSV files for this editor platform to include in index
-        cleanup_stale_csvs(editor_platform_dir, releases_version_set)
-        existing_csvs = list(editor_platform_dir.glob("*.csv"))
-        editor_versions = []
-        for csv_file in existing_csvs:
-            version = csv_file.stem
-            if version not in releases_version_set:
-                continue
-            sha1 = version_to_sha1.get(version, "unknown")
-            editor_versions.append({"version": version, "sha1": sha1})
-        all_platforms_versions[f"editor-{editor_platform}"] = editor_versions
-        
-        print(f"Finished processing editor-{editor_platform}: {len(editor_versions)} versions")
-    
-    # Update analysis index with all platforms and versions
-    analysis_index_path = size_data_dir / "analysis_index.json"
-    
-    index = {"platforms": {}}
-    
-    # Update all platforms while preserving existing SHA1 values
-    for platform, version_data in all_platforms_versions.items():
-        # Get existing SHA1s for this platform if they exist
-        existing_sha1_map = {}
-        if "platforms" in existing_index and platform in existing_index["platforms"]:
-            for version_info in existing_index["platforms"][platform].get("versions", []):
-                existing_sha1_map[version_info["version"]] = version_info["sha1"]
-        
-        # Update version data with existing SHA1s where available
-        updated_versions = []
-        for version_info in version_data:
-            version = version_info["version"]
-            # Prefer current release SHA1, then existing, then current value
-            sha1 = version_to_sha1.get(version, existing_sha1_map.get(version, version_info["sha1"]))
-            updated_versions.append({"version": version, "sha1": sha1})
-        
-        # Sort by version
-        sorted_versions = sorted(updated_versions, key=lambda x: parse_version(x['version']))
-        index["platforms"][platform] = {
-            "versions": sorted_versions
-        }
-    
+        record_versions(f"editor-{editor_platform}", editor_platform_dir, processed_versions)
+
+    # Never label stale analyses as belonging to a new SHA after a failed download.
+    all_platforms_versions.update(bundle_index(version_to_sha1))
+    index = {"platforms": {
+        key: {"versions": sorted(records, key=lambda record: parse_version(record["version"]))}
+        for key, records in all_platforms_versions.items()
+    }}
+
     # Write updated index
     with open(analysis_index_path, 'w') as f:
         json.dump(index, f, indent=2)

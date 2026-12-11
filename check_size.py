@@ -11,11 +11,7 @@ import json
 import shutil
 import csv
 import zipfile
-import hashlib
-import matplotlib
-matplotlib.use('Agg')
-
-from matplotlib import pyplot
+from report_details import archive_channels, measure_bundle
 from collections import OrderedDict
 
 
@@ -30,8 +26,6 @@ UNSUPPORTED_PLATFORM_BASE_VERSIONS = {
     "js-web": (1, 13, 0),
 }
 WEB_BUNDLE_PLATFORM_RENAMED_VERSION = (1, 13, 0)
-COMMENTS_FILE = "comments.csv"
-COMMENTS_HASH_FILE = "comments.sha256"
 
 
 def parse_version_base(version_str):
@@ -72,62 +66,6 @@ def get_web_bundle_platform(platform, version=None):
             return "wasm-web"
     return "js-web"
 
-
-def read_graph_comments(path=COMMENTS_FILE):
-    if not os.path.exists(path):
-        return []
-
-    with open(path, newline='') as f:
-        reader = csv.DictReader(f)
-        if not reader.fieldnames:
-            return []
-
-        fields = {field.lower(): field for field in reader.fieldnames}
-        version_field = fields.get("version")
-        comment_field = fields.get("comment")
-        if not version_field or not comment_field:
-            return []
-
-        comments = []
-        for row in reader:
-            version = row.get(version_field, "").strip()
-            comment = row.get(comment_field, "").strip()
-            if version and comment:
-                comments.append({"version": version, "comment": comment})
-        return comments
-
-
-def graph_comments_hash(path=COMMENTS_FILE):
-    if not os.path.exists(path):
-        return ""
-
-    digest = hashlib.sha256()
-    with open(path, 'rb') as f:
-        while True:
-            chunk = f.read(65536)
-            if not chunk:
-                break
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
-def graph_comments_changed(path=COMMENTS_FILE, hash_path=COMMENTS_HASH_FILE):
-    current_hash = graph_comments_hash(path)
-    if not os.path.exists(hash_path):
-        return bool(current_hash)
-
-    with open(hash_path, 'r') as f:
-        previous_hash = f.read().strip()
-    return current_hash != previous_hash
-
-
-def write_graph_comments_hash(path=COMMENTS_FILE, hash_path=COMMENTS_HASH_FILE):
-    current_hash = graph_comments_hash(path)
-    if current_hash:
-        with open(hash_path, 'w') as f:
-            f.write(f"{current_hash}\n")
-    elif os.path.exists(hash_path):
-        os.remove(hash_path)
 
 # old list containing architectures we no longer use
 # also a mix of engines and archives (apk vs engine binary)
@@ -339,22 +277,15 @@ def get_engine_size(sha1, platform, filename, version=None):
     size = get_engine_size_from_aws(sha1, platform, filename, version)
     return size
 
-def get_zipped_size(path):
-    tmp = tempfile.NamedTemporaryFile("wb")
-    z = zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED)
-    for root, dirs, files in os.walk(path):
-        for file in files:
-            z.write(os.path.join(root, file))
-            print("write " + os.path.join(root, file))
-    z.close()
-    return os.path.getsize(tmp.name)
+def measure_zipped_bundle(path, platform, version, sha1):
+    with tempfile.NamedTemporaryFile("wb") as tmp:
+        with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as archive:
+            for root, dirs, files in os.walk(path):
+                for filename in files:
+                    archive.write(os.path.join(root, filename))
+        tmp.flush()
+        return measure_bundle(tmp.name, platform, version, sha1)
 
-def get_folder_size(path):
-    size = 0
-    for root, dirs, files in os.walk(path):
-        for file in files:
-            size = size + os.path.getsize(os.path.join(root, file))
-    return size
 
 def get_bundle_size_from_bob(sha1, platform, _, version=None):
     print("Gettings size of bundle for platform {} with sha1 {} using Bob".format(platform, sha1))
@@ -391,17 +322,13 @@ def get_bundle_size_from_bob(sha1, platform, _, version=None):
         subprocess.check_call(args,cwd="empty_project")
 
         if platform in ("armv7-android", "arm64-android", "x86_64-android"):
-            return os.path.getsize("bundle_output/unnamed/unnamed.aab")
+            return measure_bundle("bundle_output/unnamed/unnamed.aab", platform, version, sha1)
         elif platform in ("arm64-ios", "arm64_sim-ios", "x86_64-ios", "arm64-darwin"):
-            return os.path.getsize("bundle_output/unnamed.ipa")
+            return measure_bundle("bundle_output/unnamed.ipa", platform, version, sha1)
         elif platform in ("x86_64-macos", "x86_64-darwin", "arm64-macos"):
-            return get_folder_size("bundle_output/unnamed.app")
-        elif platform in ("x86_64-win32", "x86-win32"):
-            return get_zipped_size("bundle_output")
-        elif platform in ("x86_64-linux",):
-            return get_zipped_size("bundle_output")
-        elif platform in ("wasm-web", "js-web"):
-            return get_zipped_size("bundle_output")
+            return measure_bundle("bundle_output/unnamed.app", platform, version, sha1)
+        elif platform in ("x86_64-win32", "x86-win32", "x86_64-linux", "wasm-web", "js-web"):
+            return measure_zipped_bundle("bundle_output", platform, version, sha1)
         else:
             raise Exception("Unknown platform {}". format(platform))
     except Exception as e:
@@ -635,6 +562,10 @@ def parse_version(version_str):
     return (ints[0], ints[1], ints[2], stage_order)
 
 def create_graph(report_filename, out, from_version=None):
+    import matplotlib
+    matplotlib.use("Agg")
+    from matplotlib import pyplot
+
     print("Creating {}".format(out))
     with open(report_filename, 'r') as f:
         data = list(csv.reader(f))
@@ -657,12 +588,11 @@ def create_graph(report_filename, out, from_version=None):
         versions = [i[0] for i in data[1::]]
         xaxis_version = range(0, len(versions))
 
-        mb = 1024 * 1024
-
         fig, ax = pyplot.subplots(figsize=(20, 10))
-        pyplot.xticks(xaxis_version, versions, rotation=270)
-        max_ysize = 0
-        min_ysize = 10000 * mb
+        # Thin the release labels as the series grows, keeping the latest one.
+        stride = max(1, (len(versions) + 69) // 70)
+        ticks = xaxis_version[::-stride][::-1]
+        ax.set_xticks(ticks, [versions[i] for i in ticks], rotation=270)
         assert(len(markers) >= (len(data[0])-1)) # we need unique markers for each platform
 
         for engine, marker in zip(range(1, len(data[0])), markers):
@@ -670,53 +600,13 @@ def create_graph(report_filename, out, from_version=None):
             if platform in GRAPH_EXCLUDED_PLATFORMS:
                 continue
 
-            # convert from string to int
-            # find the max y size
-            yaxis_size = []
-            for num in list([i[engine] for i in data[1::]]):
-                num = int(num)
-                max_ysize = max(max_ysize, num)
-                min_ysize = min(min_ysize, num)
-                yaxis_size.append(num)
+            sizes = (int(row[engine] or 0) for row in data[1:])
+            yaxis_size = [size / (1024 * 1024) if size > 0 else float("nan") for size in sizes]
             ax.plot(xaxis_version, yaxis_size, label=platform, marker=marker)
 
-        # make sure the plot fills out the area (easier to see nuances)
-        ax.set_ylim(bottom=min_ysize)
-        ax.set_xlim(left=0., right=xaxis_version[-1])
-
-        max_mb = int( (max_ysize+mb/2) // mb )
-        min_mb = int( (min_ysize+mb/2) // mb )
-        step = 1
-        if max_mb - min_mb > 200:
-            step = 10
-        locs = [i * mb for i in range(min_mb, max_mb+1, step)]
-
-        # create horizontal lines, to make it easier to track sizes
-        for y in range(min_mb*mb, max_mb*mb, mb*step):
-            ax.axhline(y, alpha=0.1)
-
-        version_positions = {version: index for index, version in enumerate(versions)}
-        for graph_comment in read_graph_comments():
-            version = graph_comment["version"]
-            if version not in version_positions:
-                continue
-            x = version_positions[version]
-            ax.axvline(x, color='0.45', alpha=0.55, linestyle='--', linewidth=1)
-            ax.annotate(
-                graph_comment["comment"],
-                xy=(x, 0.98),
-                xycoords=('data', 'axes fraction'),
-                xytext=(4, 0),
-                textcoords='offset points',
-                rotation=90,
-                ha='left',
-                va='top',
-                color='0.35',
-                fontsize=8,
-            )
-
-        pyplot.yticks(locs, map(lambda x: "%d mb" % (x // mb), locs))
-        pyplot.ylabel('SIZE')
+        ax.margins(x=0.005)
+        ax.yaxis.grid(alpha=0.2)
+        ax.set_ylabel('SIZE (MiB)')
         pyplot.xlabel('VERSION')
         # add timestamp to top-left corner of graph
         pyplot.annotate(str(datetime.datetime.now()), xy=(0.02, 0.95), xycoords='axes fraction')
@@ -727,19 +617,21 @@ def create_graph(report_filename, out, from_version=None):
         frame.set_facecolor('0.90')
 
         fig.savefig(out, format='png', bbox_extra_artists=(legend,), bbox_inches='tight', pad_inches=1)
+        pyplot.close(fig)
     print("Creating {} - ok".format(out))
 
 
 def update_releases_with_channels(releases, latest_stable, latest_beta, latest_alpha):
-    releases_list = releases['releases']
+    previous = releases["releases"]
+    releases_list = previous
+    previous_shas = {r["version"]: r["sha1"] for r in previous}
     changed = False
     forced_versions = set()
 
     filtered_releases = []
     for release in releases_list:
         version = release.get("version", "")
-        if version.endswith("-alpha") or version.endswith("-beta"):
-            changed = True
+        if version.endswith(("-alpha", "-beta")):
             continue
         filtered_releases.append(release)
     releases_list = filtered_releases
@@ -749,8 +641,9 @@ def update_releases_with_channels(releases, latest_stable, latest_beta, latest_a
         existing = next((r for r in releases_list if r['version'] == version), None)
         if existing is None:
             releases_list.append({"version": version, "sha1": sha1})
-            changed = True
-            forced_versions.add(version)
+            if previous_shas.get(version) != sha1:
+                changed = True
+                forced_versions.add(version)
             return
         if existing.get("sha1") != sha1:
             existing["sha1"] = sha1
@@ -773,76 +666,81 @@ def update_releases_with_channels(releases, latest_stable, latest_beta, latest_a
         upsert_release("{}-alpha".format(alpha_version), latest_alpha["sha1"])
 
     releases['releases'] = releases_list
-    return changed, forced_versions
+    return changed or previous != releases_list, forced_versions
 
 
-# latest_stable = { "version": "1.3.3", "sha1": "287c945fab310c324493e08b191ee1b1538ef973"}
-latest_stable = get_latest_release("stable")
-latest_beta = get_latest_release("beta")
-latest_alpha = get_latest_release("alpha")
+def main():
+    latest_stable = get_latest_release("stable")
+    latest_beta = get_latest_release("beta")
+    latest_alpha = get_latest_release("alpha")
 
-releases = read_releases('releases.json')
+    releases = read_releases('releases.json')
 
-releases_changed, forced_versions = update_releases_with_channels(
-    releases,
-    latest_stable,
-    latest_beta,
-    latest_alpha,
-)
+    previous = list(releases['releases'])
+    releases_changed, forced_versions = update_releases_with_channels(
+        releases,
+        latest_stable,
+        latest_beta,
+        latest_alpha,
+    )
 
-if releases_changed:
-    print("Found updated release info")
+    if releases_changed:
+        archive_channels(previous, releases["releases"])
+        print("Found updated release info")
 
-    # update the releases on disc
-    with open('releases_new.json', 'w') as f:
-        json.dump(releases, f, indent=4, separators=(',', ': '))
-    # if everything went right, move the temp file
-    shutil.move('releases_new.json', 'releases.json')
-
-
-# update reports (if releases are missing from a report file)
-print("Creating reports")
-# create_report("legacy_engine_report.csv", releases['releases'], engines, get_engine_size_from_aws)
-reports_changed = False
-reports_changed |= create_report(
-    "engine_report.csv",
-    releases['releases'],
-    engines,
-    get_engine_size,
-    forced_versions,
-)
-reports_changed |= create_report(
-    "bundle_report.csv",
-    releases['releases'],
-    bundles,
-    get_bundle_size_from_bob,
-    forced_versions,
-)
-reports_changed |= create_report(
-    "bob_report.csv",
-    releases['releases'],
-    bob_files,
-    get_bob_size_from_aws,
-    forced_versions,
-)
-reports_changed |= create_report(
-    "editor_report.csv",
-    releases['releases'],
-    editor_files,
-    get_editor_size_from_aws,
-    forced_versions,
-)
+        # update the releases on disc
+        with open('releases_new.json', 'w') as f:
+            json.dump(releases, f, indent=4, separators=(',', ': '))
+        # if everything went right, move the temp file
+        shutil.move('releases_new.json', 'releases.json')
 
 
-# create graphs based on the different reports
-if reports_changed or graph_comments_changed():
-    print("Creating graphs")
-    # create_graph("legacy_engine_report.csv", out='legacy_engine_size.png')
-    # create_graph("legacy_engine_report.csv", out='legacy_engine_size_stripped.png', from_version='1.2.155') # from 1.2.155, we have stripped versions available for all platforms
-    create_graph("engine_report.csv", out='engine_size.png', from_version='1.2.166')
-    create_graph("bundle_report.csv", out='bundle_size.png', from_version='1.2.166')
-    create_graph("bob_report.csv", out='bob_size.png', from_version='1.2.166')
-    create_graph("editor_report.csv", out='editor_size.png', from_version='1.3.6')
-    write_graph_comments_hash()
-else:
-    print("Reports unchanged - skipping graph generation")
+    # update reports (if releases are missing from a report file)
+    print("Creating reports")
+    # create_report("legacy_engine_report.csv", releases['releases'], engines, get_engine_size_from_aws)
+    reports_changed = False
+    reports_changed |= create_report(
+        "engine_report.csv",
+        releases['releases'],
+        engines,
+        get_engine_size,
+        forced_versions,
+    )
+    reports_changed |= create_report(
+        "bundle_report.csv",
+        releases['releases'],
+        bundles,
+        get_bundle_size_from_bob,
+        forced_versions,
+    )
+    reports_changed |= create_report(
+        "bob_report.csv",
+        releases['releases'],
+        bob_files,
+        get_bob_size_from_aws,
+        forced_versions,
+    )
+    reports_changed |= create_report(
+        "editor_report.csv",
+        releases['releases'],
+        editor_files,
+        get_editor_size_from_aws,
+        forced_versions,
+    )
+
+
+    # create graphs based on the different reports
+    if reports_changed:
+        print("Creating graphs")
+        # create_graph("legacy_engine_report.csv", out='legacy_engine_size.png')
+        # create_graph("legacy_engine_report.csv", out='legacy_engine_size_stripped.png', from_version='1.2.155') # from 1.2.155, we have stripped versions available for all platforms
+        create_graph("engine_report.csv", out='engine_size.png', from_version='1.2.166')
+        create_graph("bundle_report.csv", out='bundle_size.png', from_version='1.2.166')
+        create_graph("bob_report.csv", out='bob_size.png', from_version='1.2.166')
+        create_graph("editor_report.csv", out='editor_size.png', from_version='1.3.6')
+    else:
+        print("Reports unchanged - skipping graph generation")
+
+
+if __name__ == "__main__":
+    main()

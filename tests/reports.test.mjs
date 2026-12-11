@@ -1,0 +1,122 @@
+// Run from the repository root with node --test tests/reports.test.mjs.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {loadReports, analyzerLink, detailKey, coverage} from '../js/reports.js';
+import {evidenceHTML} from '../js/ui.js';
+import {parseCSV, compareVersions, dataset, compareEntries, filterChanges, groupChanges, summarize} from '../size-analyzer/js/csv-parser.js';
+
+globalThis.fetch = async url => new Response(await readFile(url));
+const db = await loadReports();
+const jar = rows => dataset(rows.map(([filename,n])=>({filename, compressed:String(n), uncompressed:String(n*2)})));
+
+test('CSV names, path normalization, quotes and release order', () => {
+    const rows = parseCSV('filename,compressed\r\n"../a,""b""",1\r\n"a,""b""",2\r\n');
+    assert.equal(dataset(rows).entries.get('a,"b"').compressed, 3);
+    assert.deepEqual(['1.12.0','1.9.9','1.12.0-beta','1.12.0-alpha'].sort(compareVersions),
+        ['1.9.9','1.12.0-alpha','1.12.0-beta','1.12.0']);
+    assert.throws(()=>parseCSV('filename,size\nbad'));
+});
+
+test('one-to-one moves, presence at zero, and inclusive thresholds', () => {
+    const before = jar([['old/a',125],['a/b',5],['c/b',5],['stays',8],['lost',0]]);
+    const after = jar([['new/a',125],['d/b',5],['stays',10],['found',0]]);
+    const rows = compareEntries(before,after,'compressed');
+    assert.deepEqual(rows.filter(r=>r.status==='moved').map(r=>r.old),['old/a']);
+    assert.equal(rows.find(r=>r.name==='lost').status,'removed');
+    assert.equal(rows.find(r=>r.name==='found').status,'added');
+    assert.equal(summarize(rows).difference,-3);
+    assert.equal(summarize(groupChanges(rows)).difference,-3);
+    assert.equal(filterChanges(rows,{min:2,max:2})[0].name,'stays');
+    assert.equal(filterChanges(rows,{type:'unchanged'}).length,0);
+});
+
+test('preserves component and refuses missing analysis', async () => {
+    assert.equal(detailKey('editor','x86_64-win32'),'editor-win32');
+    const engine = db.get('engine','wasm-web','1.12.3','1.12.4');
+    const bundle = db.get('bundle','wasm-web','1.12.3','1.12.4');
+    assert.equal(engine.difference,-265513);
+    assert.equal(bundle.difference,-114721);
+    assert.notEqual(analyzerLink(engine,'1.12.3','1.12.4'),analyzerLink(bundle,'1.12.3','1.12.4'));
+    assert.equal(db.source(engine.id,'1.12.4'),null);
+    assert.equal(db.source(bundle.id,'1.12.4'),null);
+    assert.equal(db.size('engine','arm64-macos','1.2.38'),null);
+    assert.match(db.compareLink('1.12.3','1.12.4'),/0ad9c86.*\.\.\.402218d/);
+    await assert.rejects(db.analyze(engine,'1.12.3','1.12.4'), /No breakdown/);
+});
+
+test('Bob 1.12.4 groups platform binaries and reconciles compressed entries to JAR bytes', async () => {
+    const versions = ['1.12.3','1.12.4'];
+    const row = db.get('bob','x86_64-macos',...versions);
+    const {active,rows} = await db.analyze(row,...versions);
+    const groups = groupChanges(filterChanges(rows,{}));
+    assert.equal(active,'compressed');
+    assert.equal(row.difference,11477711);
+    assert.ok(groups[0].members.every(m=>m.status==='added'));
+    assert.equal(groups[0].members.length,5);
+    assert.equal(groups[0].difference,11840435);
+    assert.equal(groups[1].difference,-443917);
+    assert.equal(groups[2].difference,158762);
+    const total = summarize(rows);
+    assert.equal(total.difference, total.growth+total.savings);
+    assert.equal(total.difference, summarize(groups).difference);
+    assert.equal(coverage(row,active,total.difference),1870);
+    const matches = db.evidence(row,...versions,groups);
+    // Only the PR that added the new binary qualifies. Two others edited or removed it.
+    assert.deepEqual(matches.map(m => m.pr),[12023]);
+    assert.equal(matches[0].entry,'gltf_validator');
+    assert.equal(matches[0].file,matches[0].entry);
+    assert.match(evidenceHTML(matches),/Matched by name/);
+    const expanded = await db.analyze(row,...versions,'uncompressed');
+    assert.equal(summarize(expanded.rows).difference,29039310);
+});
+
+test('PR matches need a measured contributor, the same component and a matching commit range', async t => {
+    const versions = ['1.12.3','1.12.4'];
+    const row = db.get('engine','x86_64-macos',...versions);
+    const {rows} = await db.analyze(row,...versions);
+    const groups = groupChanges(filterChanges(rows,{}));
+    const matches = db.evidence(row,...versions,groups);
+    assert.equal(matches[0].entry,'_zip_* (library)');
+    assert.equal(matches[0].file,'zip.c');
+    assert.equal(matches[0].pr,12114);
+    assert.deepEqual(db.evidence(row,...versions,[]),[]);
+    assert.deepEqual(db.evidence(row,...versions,[{name:'gltf_validator',difference:10}]),[]);
+
+    // Changing only the Git index must change the suggestions without changing the report.
+    let index = {[db.sha(versions[1])]:{base:db.sha(versions[0]),prs:[
+        [100,'A different zip update',{engine:[['M','zip.h']]}],
+        [200,'Unrelated mass edit',{engine:[['M','zip.h']]}]
+    ]}};
+    t.mock.method(globalThis,'fetch',async url => {
+        if (url.pathname.endsWith('/changes.json')) return index ? Response.json(index) : new Response(null,{status:404});
+        return new Response(await readFile(url));
+    });
+    const readMatches = async () => (await loadReports()).evidence(row,...versions,groups);
+    assert.deepEqual((await readMatches()).map(m=>m.pr),[100]);
+    index[db.sha(versions[1])].base = db.sha('1.12.2');
+    assert.deepEqual(await readMatches(),[]);
+    index = null;
+    const without = await loadReports();
+    assert.equal(evidenceHTML(without.evidence(row,...versions,groups)),'');
+    assert.equal(without.toolchain(row,...versions),null);
+    assert.equal(without.get('engine','x86_64-macos',...versions).difference,row.difference);
+});
+
+test('Android separates file bytes, debug sections, VM and reported binary', async t => {
+    const versions = ['1.12.4',db.resolve('1.13.0-alpha+a94b9b75b7')];
+    if (!versions[1]) {
+        return t.skip('The reference alpha is unavailable');
+    }
+    assert.equal(db.ref(versions[1]),'1.13.0-alpha+a94b9b75b7');
+    const row = db.get('engine','arm64-android',...versions);
+    const file = await db.analyze(row,...versions);
+    const vm = await db.analyze(row,...versions,'vmsize');
+    assert.equal(row.difference,-214624);
+    assert.equal(file.active,'filesize');
+    assert.equal(summarize(file.rows).difference,601008);
+    const hidden = filterChanges(file.rows,{hideDebug:true});
+    assert.equal(summarize(hidden).difference,-300961);
+    assert.ok(!hidden.some(r=>r.name.includes('[section .debug_')));
+    assert.equal(summarize(vm.rows).difference,-214640);
+});

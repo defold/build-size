@@ -1,10 +1,16 @@
-[![Buils Status](https://github.com/defold/build-size/actions/workflows/check_size.yaml/badge.svg)](https://github.com/defold/build-size/actions/workflows/check_size.yaml)
+[![Build status](https://github.com/defold/build-size/actions/workflows/check_size.yaml/badge.svg)](https://github.com/defold/build-size/actions/workflows/check_size.yaml)
 
-# Defold engine and application bundle size plot
-This project will plot the size of the Defold engine (aka dmengine) as well as the size of a complete Defold game bundle for all supported platforms and versions.
+# Defold build size
 
-**Live Dashboard**: https://defold.com/build-size  
-**Interactive Size Analyzer**: https://defold.com/build-size/size-analyzer/
+[Release comparison](https://defold.com/build-size/) · [Size analyzer](https://defold.com/build-size/size-analyzer/)
+
+## Preview locally
+
+Run `python3 serve.py` from the repository root and open [the dashboard](http://127.0.0.1:8080/).
+Use `--port` to choose another port. The preview needs Python 3.10+ and uses the existing reports.
+It serves only the dashboard and report files on the loopback interface.
+
+The overview starts with the latest two stable versions in the local data. Select a row to inspect the main contributors. Choose **Analyze** for a searchable breakdown. Both pages preserve the comparison in the URL. [How to investigate a change](size-analyzer/README.md) explains the metrics, coverage and source links.
 
 ## Bundle size
 The bundle size is measured as:
@@ -30,7 +36,7 @@ This is the size of the release versions of the Defold editor (including bob.jar
 ![Editor size per platform and version](./editor_size.png)
 
 ## Bob size
-This is the size of a release version of the our command line build interface (bob.jar):
+This is the size of a release version of our command line build interface (bob.jar):
 
 ![bob.jar size per platform and version](./bob_size.png)
 
@@ -45,32 +51,23 @@ History of versions:
 
 NOTE: In both of the deprecated graphs above the measurements show the size of the .apk file for Android and for all other platforms the size of the engine itself.
 
-# Requirements
-If you wish to run this script locally you need to have the following things installed:
+## Generate reports
 
-* Python 3 (developed with 3.10.5)
-* Java 11.0.*
-* [matlibplot](http://matplotlib.org/) (Install with `python3 -m pip install matplotlib`)
-
-# Usage
-Run [check_size.py](check_size.py):
+The [collection workflow](.github/workflows/check_size.yaml) runs on pushes and nightly at 02:00 UTC. It uses Python 3.10, Matplotlib, Java 25, Bloaty and Git. Running it locally downloads build artifacts, builds the empty project and updates the reports.
 
     python3 check_size.py
+    python3 analyze_builds.py
+    python3 collect_changes.py
 
-It will generate these files:
-* [releases.json](releases.json)
-* [engine_report.csv](engine_report.csv)
-* [bundle_report.csv](bundle_report.csv)
-* [bob_report.csv](bob_report.csv)
-* [editor_report.csv](editor_report.csv)
-* [engine_size.png](engine_size.png)
-* [bundle_size.png](bundle_size.png)
-* [bob_size.png](bob_size.png)
-* [editor_size.png](editor_size.png)
+The first command updates stable and prerelease channels, size reports, graphs and the contents of newly measured bundles. The second generates detailed CSVs and indexes measurements by version and commit.
 
+The third reads Defold's Git history and build scripts for new or changed commit ranges, including archived channel snapshots. It reuses the saved index on unchanged nights. For new ranges it makes a temporary clone without checking out the source tree. You can also pass an existing Defold checkout as the first argument.
 
-To include a new version of dmengine in the report you need to [add an entry in the releases list in releases.json](https://github.com/defold/build-size/blob/master/releases.json). The sha1 of the version you wish to add can be seen at [d.defold.com](d.defold.com).
+The dashboard derives PR matches from measured changes and the generated index. If source collection fails, CI can still publish the measurements and retries the missing ranges on the next run. Publication uses the existing `SERVICES_GITHUB_TOKEN` and skips unchanged reports.
 
-To add graph annotations, add rows to [comments.csv](comments.csv) using `VERSION,COMMENT`. Each row is drawn as a vertical gray line with the comment text on the generated graphs and dashboard.
+## Tests
 
-The project will automatically generate new graphs and report files when a file in the project is changed.
+Use Python 3.10+ and Node.js 22.7+ for the offline tests.
+
+    python3 -B -m unittest discover -s tests
+    node --test tests/reports.test.mjs
