@@ -10,6 +10,8 @@ Run `python3 serve.py` from the repository root and open [the dashboard](http://
 Use `--port` to choose another port. The preview needs Python 3.10+ and uses the existing reports.
 It serves only the dashboard and report files on the loopback interface.
 
+CI runs `python3 version_assets.py` on pushes and nightly. It adds a content hash to the URLs of stylesheets, the logo and JavaScript modules on both pages. Run the same command locally to preview a change to these URLs before pushing. Unchanged assets keep their cache keys. The browser revalidates the report indexes and summary CSVs on each visit.
+
 The overview starts with the latest two stable versions in the local data. Select a row to inspect the main contributors. Choose **Analyze** for a searchable breakdown. Both pages preserve the comparison in the URL. [How to investigate a change](size-analyzer/README.md) explains the metrics, coverage and source links.
 
 ## Bundle size

@@ -14,7 +14,9 @@ const github = 'https://github.com/defold/defold';
 const csvCache = new Map();
 
 async function read(path, optional = false) {
-    const response = await fetch(new URL(path, root));
+    const url = new URL(path, root);
+    // Revalidate moving reports. Detail CSVs already identify the exact build.
+    const response = await fetch(url, {cache: url.searchParams.has('rev') ? 'default' : 'no-cache'});
     if (optional && response.status === 404) return null;
     if (!response.ok) throw Error(`Could not load ${path} (${response.status})`);
     return response.text();

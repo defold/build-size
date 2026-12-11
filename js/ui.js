@@ -42,7 +42,7 @@ export const outside = (url, label, cls = '') => `<a class="${cls}" target="_bla
 export function header(analyzer = false) {
     const home = analyzer ? '../' : './';
     $('nav').innerHTML = `<nav class="wrap"><a class="brand" href="${home}" aria-label="Defold build size">
-        <img src="${home}defold.svg" width="32" height="32" alt="">
+        <img src="${document.querySelector('link[rel="icon"]').href}" width="32" height="32" alt="">
         Defold <span>Build Size</span></a>
         <div class="navlinks"><a id="overview-link" href="${home}" ${analyzer ? '' : 'aria-current="page"'}>Overview</a>
         <a id="detail-link" href="${home}size-analyzer/" ${analyzer ? 'aria-current="page"' : ''}>Size analyzer</a></div>

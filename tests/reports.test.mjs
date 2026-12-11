@@ -10,6 +10,22 @@ globalThis.fetch = async url => new Response(await readFile(url));
 const db = await loadReports();
 const jar = rows => dataset(rows.map(([filename,n])=>({filename, compressed:String(n), uncompressed:String(n*2)})));
 
+test('moving reports revalidate while per-build CSVs retain their revision cache', async t => {
+    const requests = [];
+    t.mock.method(globalThis,'fetch',async (url,options) => {
+        requests.push({url,cache:options.cache});
+        return new Response(await readFile(url));
+    });
+    const reports = await loadReports();
+    assert.ok(requests.some(r=>r.url.pathname.endsWith('/analysis_index.json')));
+    assert.ok(requests.some(r=>r.url.pathname.endsWith('/engine_report.csv')));
+    assert.ok(requests.every(r=>r.cache==='no-cache'));
+    await reports.data('wasm-web','1.12.0');
+    const detail = requests.at(-1);
+    assert.equal(detail.url.searchParams.get('rev'),reports.sha('1.12.0'));
+    assert.equal(detail.cache,'default');
+});
+
 test('CSV names, path normalization, quotes and release order', () => {
     const rows = parseCSV('filename,compressed\r\n"../a,""b""",1\r\n"a,""b""",2\r\n');
     assert.equal(dataset(rows).entries.get('a,"b"').compressed, 3);

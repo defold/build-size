@@ -23,6 +23,9 @@ jobs:
           java-version: '25'
           distribution: 'temurin'
 
+      - name: Refresh dashboard asset versions
+        run: python version_assets.py
+
       - name: Install Python dependencies
         run: |
           python -m pip install -U pip
@@ -68,7 +71,7 @@ jobs:
         env:
           SERVICES_GITHUB_TOKEN: ${{ secrets.SERVICES_GITHUB_TOKEN }}
         run: |
-          git add -A -- {bundle,engine,bob,editor}_{size.png,report.csv} releases.json size-analyzer/
+          git add -A -- {bundle,engine,bob,editor}_{size.png,report.csv} releases.json index.html size-analyzer/
           if git diff --cached --quiet; then
             echo "Reports unchanged"
             exit 0
