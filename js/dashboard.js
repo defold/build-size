@@ -200,7 +200,7 @@ function historyPlot() {
     };
     const visible = series.filter(s=>!hidden.has(s.platform));
     stopPlot?.();
-    stopPlot = lineChart($('plot'),versions,visible,{mode:state.mode, exact:state.exact, label:db.label, select:(s,i)=>{
+    stopPlot = lineChart($('plot'),versions,visible,{heightScale:2, mode:state.mode, exact:state.exact, label:db.label, select:(s,i)=>{
         const to = versions[i];
         const from = all.slice(0,start+i).reverse().find(v=>db.size(c,s.platform,v));
         if (from) location.href = analyzerLink(db.get(c,s.platform,from,to),from,to,{exact:state.exact || '0'});

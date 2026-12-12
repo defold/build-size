@@ -23,11 +23,11 @@ export function sparkline(values, difference) {
 const toneClass = n => !n ? '' : n > 0 ? 'up' : 'down';
 
 // Render in CSS pixels, recalculating the tick density when the container resizes.
-export function lineChart(container, versions, series, {mode = 'size', label = v => v, select, exact = false} = {}) {
+export function lineChart(container, versions, series, {mode = 'size', label = v => v, select, exact = false, heightScale = 1} = {}) {
     function draw() {
         const width = container.clientWidth;
         if (!width) return;
-        const height = width < 550 ? 235 : 298;
+        const height = (width < 550 ? 235 : 298) * heightScale;
         const left = width < 550 ? 72 : 98, right = 32, top = 23, bottom = 43;
         const w = width - left - right, h = height - top - bottom;
         const data = series.map(s => ({...s, points: s.values.map((n,i) => {
@@ -49,8 +49,9 @@ export function lineChart(container, versions, series, {mode = 'size', label = v
         const y = n => top + (hi-n)*h/(hi-lo);
         const tick = (n, px, py, anchor) => `<text x="${px}" y="${py}" fill="#68778e" font-size="11" text-anchor="${anchor}">${escapeText(n)}</text>`;
         let svg = '';
-        for (let i=0; i<=4; i++) {
-            const n = Math.round(lo + (hi-lo)*i/4);
+        const ySteps = Math.max(4, Math.round(h / 65));
+        for (let i=0; i<=ySteps; i++) {
+            const n = Math.round(lo + (hi-lo)*i/ySteps);
             svg += `<path d="M${left} ${y(n)}h${w}" stroke="#e5ebf2"/>` + tick(bytes(n,mode==='delta'),left-12,y(n)+4,'end');
         }
         if (mode === 'delta') svg += `<path d="M${left} ${y(0)}h${w}" stroke="#97a6bc"/>`;
