@@ -56,10 +56,15 @@ export function lineChart(container, versions, series, {mode = 'size', label = v
         }
         if (mode === 'delta') svg += `<path d="M${left} ${y(0)}h${w}" stroke="#97a6bc"/>`;
         const steps = Math.min(versions.length-1, Math.max(1,Math.floor(w/87)));
-        const ticks = new Set(Array.from({length:steps+1},(_,i) => Math.round(i*(versions.length-1)/(steps||1))));
-        for (const i of ticks) {
-            const short = versions[i].split('+')[0];
-            svg += tick(short, x(i)+(i===versions.length-1 ? 14 : 0),height-14, i===versions.length-1 ? 'end' : 'middle');
+        const ticks = Array.from({length:steps+1},(_,i) => {
+            const index = Math.round(i*(versions.length-1)/(steps||1));
+            const [version, channel] = versions[index].split('+')[0].split('-');
+            return {px:x(index), version, channel};
+        });
+        const versionY = height - (ticks.some(t => t.channel) ? 22 : 14);
+        for (const {px, version, channel} of ticks) {
+            svg += tick(version, px, versionY, 'middle');
+            if (channel) svg += tick(channel, px, versionY+14, 'middle');
         }
         const points = [];
         data.forEach((s,j) => {
