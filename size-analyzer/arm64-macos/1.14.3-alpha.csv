@@ -1,34 +1,34 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1050980,1036628
-dmGameSystem,766685,764877
-dmScript,671489,147073
-dmGameObject,411602,411586
+[__LINKEDIT],1040499,1038339
+dmGameSystem,766548,764740
+dmScript,675594,151162
+dmGameObject,416938,416922
 _lj_* (library),265868,265868
-"_TEXT,_* (library)",210233,210233
-dmRender,181292,181156
-dmGui,144396,143428
+"_TEXT,_* (library)",210169,210169
+dmRender,181551,181415
+dmGui,152566,151598
 dmGraphics,142187,141267
-dmCrash,117057,12441
+dmCrash,117061,12445
 basist,114828,99973
 MTL,110381,99677
 dmSound,109615,109599
 dmHID,90652,90652
-dmResource,69764,69764
-dmHashTable<>,67326,67326
-_GLOBAL_* (library),59980,59980
+dmResource,69678,69678
+dmHashTable<>,69479,69479
+_GLOBAL_* (library),60040,60040
 dmPhysics,54332,54332
 _dm_* (library),48196,48196
 dmParticle,45698,45698
-dmJson,39517,39517
+dmJson,39562,39562
 _recff_* (library),37211,37211
 dmPlatform,35643,35499
-[__TEXT],34412,34412
 dmRig,33046,33046
 std,32920,32920
-_OUTLINED_* (library),30626,30626
+_OUTLINED_* (library),30768,30768
 _parse_* (library),27027,27027
 btCollisionWorld,26602,26602
 _fold_* (library),25199,25199
+[__TEXT],24963,24963
 btConvexHullInternal,24846,24846
 dmDDF,24562,24498
 _ZNSt3_* (library),23712,23712
@@ -49,7 +49,7 @@ btGeneric6DofSpring2Constraint,16253,16253
 btConeTwistConstraint,16036,16036
 btConvexConvexAlgorithm,15386,15386
 NS,14834,13162
-[__DATA],13940,0
+[__DATA],13924,0
 _tdefl_* (library),13828,13828
 _rec_* (library),13787,13787
 btQuantizedBvh,13577,13577
@@ -71,7 +71,7 @@ _crc_* (library),9279,8255
 _OBJC_* (library),9220,9220
 b2World,9054,9054
 btAxisSweep3Internal<>,8851,8851
-_DATA_* (library),8752,8752
+_DATA_* (library),8768,8768
 _create_* (library),8477,8477
 __MergedGlobals,8424,7776
 dmSocket,8392,8392
@@ -105,7 +105,7 @@ btGjkPairDetector,5658,5658
 dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
-_Register_* (library),5542,5534
+_Register_* (library),5550,5542
 dmLiveUpdate,5536,5496
 dmMessage,5495,5475
 b2ContactSolver,5418,5418
@@ -122,8 +122,8 @@ btConvexPlaneCollisionAlgorithm,4866,4866
 dBoxBox2(),4860,4860
 _ogg_* (library),4851,4851
 btCompoundShape,4791,4791
-_inet_* (library),4789,4789
 _dmParticleDDF_* (library),4783,4671
+_inet_* (library),4781,4781
 FontSDFGenerate(),4752,4752
 btCompoundCompoundCollisionAlgorithm,4696,4696
 b2GearJoint,4576,4576
@@ -208,10 +208,10 @@ b2PolygonShape,2657,2657
 ProcessTrianglesAction,2646,2646
 _narrow_* (library),2635,2635
 _dmHashBuffer32.cold.1,2614,2614
+dmEngineService,2614,2614
 dmResourceArchive,2578,2578
 Paint(),2572,2572
 b2FrictionJoint,2555,2555
-dmEngineService,2551,2551
 FontPackDecorationVertices(),2539,2539
 b2MouseJoint,2425,2425
 FindBernsteinRoots(),2423,2423
@@ -575,6 +575,7 @@ ConvertPolynomialToBernstein(),361,361
 dmStrError(),360,360
 stbi__get16be(),360,360
 _ConfigFileGetInt,358,358
+_b2Vec2_* (library),357,357
 dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
 BoundsGlyph(),353,353
@@ -585,7 +586,6 @@ InterpolateKnotProperties(),346,346
 ReleaseSlot(),346,346
 _ZN10dmGraphicsL9MetalFlipEPNS_* (library),346,346
 TextToCodePoints(),341,341
-_b2Vec2_* (library),341,341
 _newtab,340,340
 _ZN5dmHIDL16InstallObserversEPNS_* (library),340,340
 FontGenDestroyJobData(),336,336
@@ -789,15 +789,15 @@ _depth_* (library),168,168
 FontGetGlyph(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
-_ComponentTypeScript65,167,39
+_ComponentTypeScript66,167,39
 _ComponentTypeSound601,167,39
 _ResourceTypeScript151,167,39
-_ComponentTypeGui4201,166,38
+_ComponentTypeGui4227,166,38
 _ResourceTypeFont1307,166,38
 _ResourceTypeLight281,166,38
 COLR_CALLBACKS,165,165
 FontCollectionRemoveFont(),165,165
-_ComponentTypeAnim64,165,37
+_ComponentTypeAnim65,165,37
 _ResourceTypeOpus411,165,37
 _push_* (library),165,165
 FontCollectionGetNamedStyleEffects(),164,164
@@ -853,7 +853,6 @@ btGetCpuCapabilities(),138,138
 dmEngineDDF,138,138
 FontTextCurveGetBounds(),136,136
 FontVectorPaintHasGlyph(),136,136
-MarkupGetSpans(),136,136
 _mad3sizes_* (library),136,136
 _ResourceTypeTTF,133,133
 TextLayoutGetDecorations(),132,132

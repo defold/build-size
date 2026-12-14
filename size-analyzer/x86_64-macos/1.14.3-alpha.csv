@@ -1,27 +1,27 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1334305,1327185
-dmGameSystem,942248,936688
-dmScript,687951,163335
-dmRender,301922,300938
+[__LINKEDIT],1340282,1336954
+dmGameSystem,941209,935649
+dmScript,692418,167786
+dmRender,302626,301650
 _lj_* (library),289997,289997
-dmGameObject,236066,236050
-dmGui,200453,199405
-"_TEXT,_* (library)",183964,183964
+dmGameObject,241990,241974
+dmGui,212406,211358
+"_TEXT,_* (library)",183852,183852
 dmGraphics,171186,170242
 dmSound,142144,141848
 basist,137146,122282
 dmCrash,117675,10995
-dmHashTable<>,111742,111742
+dmHashTable<>,113643,113643
 MTL,110393,99689
 dmHID,98488,98208
-dmResource,77239,77239
+dmResource,77153,77153
 dmParticle,76191,76007
-dmPhysics,64550,64430
+dmPhysics,64415,64295
 dmRig,61774,61750
-_GLOBAL_* (library),58848,58848
+_GLOBAL_* (library),58896,58896
 _dm_* (library),52852,52852
 dmPlatform,42946,42746
-dmJson,41478,41478
+dmJson,41510,41510
 _recff_* (library),41099,41099
 dmObjectPool<>,36677,36677
 std,32496,32496
@@ -39,8 +39,8 @@ _load_* (library),25285,25285
 dmEngine,25148,25132
 btDiscreteDynamicsWorld,23701,23701
 _dmGameSystemDDF_* (library),23254,22810
-[__TEXT],22528,22528
 _cp_* (library),22289,22289
+[__TEXT],21520,21520
 btConeTwistConstraint,21020,21020
 btGeneric6DofSpring2Constraint,20737,20737
 btConvexConvexAlgorithm,18594,18594
@@ -107,7 +107,7 @@ btBvhTriangleMeshShape,6084,6084
 btCompoundCompoundCollisionAlgorithm,6064,6064
 dmMessage,5939,5903
 btMinkowskiPenetrationDepthSolver,5884,4884
-_DATA_* (library),5824,5824
+_DATA_* (library),5840,5840
 btCompoundCollisionAlgorithm,5785,5785
 InterpretCharString(),5768,5768
 btConvexPlaneCollisionAlgorithm,5734,5734
@@ -292,9 +292,9 @@ b2TimeOfImpact(),1648,1648
 btUniversalConstraint,1641,1641
 CloseCurveFrame(),1632,1632
 BlurVectorShadow(),1619,1619
-_b2Vec2_* (library),1601,1601
 FontResolveGlyphLayerRenderData(),1597,1597
 _cpcparser,1595,1595
+_b2Vec2_* (library),1585,1585
 btDoSimplex3(),1561,1561
 _scalar_* (library),1558,1558
 _auxiliar_* (library),1538,1538
@@ -750,6 +750,7 @@ dmEngineInitialize(),201,201
 dmInputContext,201,201
 btTripleCross(),200,200
 FontTrueTypeGetGlyphHMetrics(),199,199
+FontTrueTypeGetColr(),198,198
 PopClip(),197,197
 dmStrlCat(),196,196
 _depth_* (library),194,194
@@ -799,18 +800,18 @@ DeleteRowPages(),167,167
 GetANGLEDisplay(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
-_ComponentTypeScript65,167,39
+_ComponentTypeScript66,167,39
 _ComponentTypeSound601,167,39
 _ResourceTypeScript151,167,39
 _hookf,167,167
 _sload,167,167
-_ComponentTypeGui4201,166,38
+_ComponentTypeGui4227,166,38
 _ResourceTypeFont1307,166,38
 _ResourceTypeLight281,166,38
 COLR_CALLBACKS,165,165
 FontGetPath(),165,165
 FontGetType(),165,165
-_ComponentTypeAnim64,165,37
+_ComponentTypeAnim65,165,37
 _ResourceTypeOpus411,165,37
 engine_main(),165,165
 FindAttribute(),164,164
@@ -847,7 +848,6 @@ FontCollectionGetNamedStyle(),147,147
 _CONTEXT_* (library),146,146
 _HttpNewServiceWithCacheInternal,145,145
 btOverlappingPairCache,145,145
-MarkupGetSpans(),144,144
 TextLayoutRefreshObjectStyles(),144,144
 ResourceChunkCacheCreate(),143,143
 _HttpSetProxy,142,142
@@ -876,7 +876,6 @@ rmtp_GuiDynamicTexturesSizeMb(),130,114
 _ResourceTypeTTF,129,129
 _error_* (library),129,129
 rmtp_CollisionObjectBullet3D(),128,128
-rmtp_RenderDispatchCount(),128,104
 -[DMInputView setButton:down:],127,127
 FontGetDecorationQuadCount(),127,127
 _HttpSetMethod,127,127
@@ -897,6 +896,7 @@ TextLayoutCreateMarkup(),120,120
 _ContextRegistryDestroy,120,120
 rmtp_GuiActiveAnimations(),120,104
 rmtp_ParticleVertexCount(),120,104
+rmtp_RenderDispatchCount(),120,104
 _row_* (library),120,120
 -[DMInputView dealloc],119,119
 dmLZ4,119,119

@@ -1,28 +1,28 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],916327,907831
-dmGameSystem,762776,760968
-dmScript,670733,146317
-dmGameObject,418770,418754
-"_TEXT,_* (library)",200149,200149
-dmRender,179407,179271
+[__LINKEDIT],922230,909542
+dmGameSystem,762639,760831
+dmScript,674710,150278
+dmGameObject,423898,423882
+"_TEXT,_* (library)",200093,200093
+dmRender,179666,179530
 _lj_* (library),175863,175863
 dmGraphics,157189,156229
-dmGui,143220,142252
-dmCrash,117057,10705
+dmGui,151390,150422
+dmCrash,117061,10709
 basist,116969,102114
 dmSound,108957,108789
-dmResource,69330,69330
-dmHashTable<>,68044,68044
+dmHashTable<>,70197,70197
+dmResource,69244,69244
+[__TEXT],57752,57752
 dmPhysics,53476,53356
-[__TEXT],50489,50489
 _dm_* (library),47264,47264
 dmParticle,44246,44246
 dmHID,44164,44164
-dmJson,39605,39605
+dmJson,39650,39650
 std,31064,31064
-_OUTLINED_* (library),30350,30350
+_OUTLINED_* (library),30492,30492
 dmRig,28886,28886
-_GLOBAL_* (library),27407,27407
+_GLOBAL_* (library),27467,27467
 _parse_* (library),26543,26543
 btCollisionWorld,26170,26158
 dmDDF,24354,24290
@@ -49,7 +49,7 @@ _tdefl_* (library),12992,12992
 dmPlatform,12722,12712
 _dmGraphics_* (library),12679,12559
 dmSoundCodec,12668,12492
-_DATA_* (library),12544,12544
+_DATA_* (library),12560,12560
 _dmGuiDDF_* (library),12449,12201
 btIDebugDraw,11476,11476
 btGImpactCollisionAlgorithm,11407,11407
@@ -96,7 +96,7 @@ dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
 btPolyhedralConvexShape,5566,5566
-_Register_* (library),5538,5526
+_Register_* (library),5546,5534
 dmLiveUpdate,5536,5496
 dmMessage,5535,5515
 b2ContactSolver,5418,5418
@@ -108,8 +108,8 @@ b2RevoluteJoint,4982,4982
 btConvexPlaneCollisionAlgorithm,4866,4866
 dBoxBox2(),4860,4860
 btCompoundShape,4791,4791
+_inet_* (library),4789,4789
 _dmParticleDDF_* (library),4783,4671
-_inet_* (library),4781,4781
 btCompoundCompoundCollisionAlgorithm,4696,4696
 b2GearJoint,4568,4568
 FontSDFGenerate(),4548,4548
@@ -141,7 +141,7 @@ dmResourceProviderZip,3885,3757
 _serialize_* (library),3874,3874
 b2WheelJoint,3873,3873
 b2Body,3847,3847
-[__DATA],3840,8
+[__DATA],3824,8
 btConvexHullShape,3779,3779
 _ogg_* (library),3607,3607
 btOptimizedBvh,3600,3600
@@ -175,6 +175,7 @@ btTriangleShape,2886,2886
 EncodeCurves(),2860,2860
 b2SeparationFunction,2817,2817
 b2DistanceJoint,2810,2810
+dmEngineService,2798,2798
 btConvexHullComputer,2796,2796
 FontVectorPaintAddGlyph(),2791,2791
 _strscan_* (library),2784,2784
@@ -182,7 +183,6 @@ btContinuousConvexCollision,2766,2766
 btMiniSDF,2762,2762
 btPrimitiveTriangle,2752,2752
 btManifoldResult,2751,2751
-dmEngineService,2735,2735
 btDefaultCollisionConfiguration,2701,2701
 btConvexShape,2673,2673
 TextLayoutGetGlyphRenderData(),2657,2657
@@ -815,7 +815,7 @@ _depth_* (library),168,168
 FontGetGlyph(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
-_ComponentTypeScript65,167,39
+_ComponentTypeScript66,167,39
 _ComponentTypeSound601,167,39
 _ResourceTypeScript151,167,39
 -[BaseView textRangeFromPosition:toPosition:],166,166
@@ -823,12 +823,12 @@ _ResourceTypeScript151,167,39
 -[ViewController getIntendedViewSize],166,166
 -[ViewController viewDidLoad],166,166
 ApplySpatialGradientFallback(),166,166
-_ComponentTypeGui4201,166,38
+_ComponentTypeGui4227,166,38
 _ResourceTypeFont1307,166,38
 _ResourceTypeLight281,166,38
 COLR_CALLBACKS,165,165
 FontCollectionRemoveFont(),165,165
-_ComponentTypeAnim64,165,37
+_ComponentTypeAnim65,165,37
 _ResourceTypeOpus411,165,37
 _push_* (library),165,165
 FontCollectionGetNamedStyleEffects(),164,164
@@ -895,7 +895,6 @@ dmEngineDDF,138,138
 -[BaseView clearMarkedText],136,136
 FontTextCurveGetBounds(),136,136
 FontVectorPaintHasGlyph(),136,136
-MarkupGetSpans(),136,136
 _dmNativeGetMouseButton,136,136
 _mad3sizes_* (library),136,136
 -[BaseView newFrame],133,133

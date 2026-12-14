@@ -1,38 +1,38 @@
 symbol_group_name,vmsize,filesize
-dmScript,657474,167261
-dmGameSystem,637623,843530
-[section .rodata],419536,419536
-dmGraphics,286902,381382
-_mbedtls_* (library),176054,214464
-dmRender,150361,204055
-dmGameObject,141026,189735
-dmGui,115804,151379
+dmScript,659858,171392
+dmGameSystem,637019,842993
+[section .rodata],420056,420056
+dmGraphics,286902,380941
+_mbedtls_* (library),176054,214457
+dmRender,150701,204280
+dmGameObject,145230,194979
+dmGui,122352,158228
 dmCrash,112182,11767
-basist,112036,110255
-std,108786,157808
+basist,112036,110332
+std,108786,157801
 dmSound,102124,112170
-[section .rel.dyn],80560,80560
-[section .ARM.exidx],68800,68800
-dmHashTable<>,60464,75366
-dmResource,45328,60477
-(anonymous namespace),45236,103793
+[section .rel.dyn],80600,80600
+[section .ARM.exidx],68992,68992
+dmHashTable<>,61540,76691
+dmResource,45328,60483
+(anonymous namespace),45236,103800
 dmParticle,43225,53450
-dmPhysics,41248,60585
+dmPhysics,41248,60578
 _cf_* (library),33060,42889
 btConvexHullInternal,32348,34121
 dmRig,28844,35315
-_GLOBAL_* (library),27316,35400
+_GLOBAL_* (library),27424,35481
 dmInput,21785,23357
 dmEngine,21562,27013
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
-[section .ARM.extab],20740,20740
+[section .ARM.extab],20728,20728
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
 btConeTwistConstraint,17844,20122
 btDiscreteDynamicsWorld,17148,21751
-_psa_* (library),17084,21399
-dmDDF,16176,23963
+_psa_* (library),17084,21392
+dmDDF,16176,23939
 btQuantizedBvh,15948,18286
 _strfmt_* (library),15132,16374
 _internal_* (library),14804,15087
@@ -46,7 +46,7 @@ _luaL_* (library),11573,13978
 dmNativeJoy,11520,28
 [section .plt],11504,11504
 dmEasing,11108,11316
-btHingeConstraint,11088,13127
+btHingeConstraint,11088,13113
 btGImpactCollisionAlgorithm,10328,13393
 [section .hash],10152,10152
 dmHttpClient,9840,12645
@@ -88,7 +88,7 @@ btDbvt,6160,7865
 btPolyhedralContactClipping,6108,6969
 _tab_* (library),6068,6835
 _lib_* (library),6050,8231
-dmArray<>,5904,9428
+dmArray<>,5904,9456
 CreateEffect(),5900,6246
 dmConnectionPool,5856,7459
 [section .rel.plt],5736,5736
@@ -165,7 +165,7 @@ init_gl,3112,3296
 btStridingMeshInterface,3100,3555
 _key_* (library),3081,3623
 _tdefl_* (library),3063,3524
-[section .got],2996,2996
+[section .got],3024,3024
 _residue_* (library),2972,3298
 btMiniSDF,2968,3208
 b2WeldJoint,2960,3835
@@ -216,7 +216,7 @@ dmResourceProviderArchive,2212,3302
 btGeneric6DofSpringConstraint,2208,3649
 TextLayoutInitializeDecorationGeometry(),2184,2289
 _set_* (library),2172,3301
-basisu,2161,2850
+basisu,2161,2857
 btPoint2PointConstraint,2156,3535
 SphereTriangleDetector,2152,2834
 InplaceSolverIslandCallback,2112,2679
@@ -238,9 +238,9 @@ _strscan_* (library),1904,2065
 _ShaderDesc_* (library),1904,4072
 btDefaultCollisionConfiguration,1900,2803
 _stream_* (library),1896,2270
+[section .bss],1895,0
 FontPackGlyphVertices(),1880,2036
 _scalar_* (library),1880,2283
-[section .bss],1879,0
 _ccallback_* (library),1876,2153
 btGImpactMeshShape,1876,4448
 _cipher_* (library),1872,2017
@@ -271,10 +271,10 @@ bcwrite_proto,1636,1682
 _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
 btUniversalConstraint,1628,1945
+[section .text],1627,1627
 ConvertGlyphBitmap(),1624,1784
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
-[section .text],1603,1603
 FontResolveGlyphLayerRenderData(),1600,1804
 btCompoundCompoundLeafCallback,1592,1827
 _bcread_* (library),1584,1632
@@ -658,7 +658,6 @@ ProcessOneJob(),380,467
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
-[LOAD #1 [RX]],370,370
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
 _SpriteDesc_* (library),365,943
@@ -673,6 +672,7 @@ socket_recvfrom,360,424
 _branch_* (library),360,408
 _struct_* (library),360,407
 gola_resolve,360,405
+[LOAD #1 [RX]],358,358
 dmNativeParseGLVersion,356,427
 collect_fd,356,415
 fscope_end,356,399
@@ -946,7 +946,7 @@ dmNativeCrc16,196,242
 resizestack,196,240
 ffi_pairs,196,238
 _Cubemap_* (library),196,610
-Particle_SetPosition,193,262
+Particle_SetPosition,193,276
 FontGetDecorationSegment(),192,326
 func,192,309
 dmNativeOSGetJoystickParam,192,299
@@ -1154,12 +1154,12 @@ _mad4sizes_* (library),128,192
 _eht_* (library),128,177
 _ext_* (library),128,162
 _ConvexHull_* (library),128,432
-ComponentTypeAnim64,128,36
-ComponentTypeGui4201,128,37
+ComponentTypeAnim65,128,36
+ComponentTypeGui4227,128,37
 ComponentTypeLight237,128,38
 ComponentTypeMesh1201,128,38
 ComponentTypeParticleFX1250,128,44
-ComponentTypeScript65,128,38
+ComponentTypeScript66,128,38
 ComponentTypeSound601,128,38
 ComponentTypeTileMap1065,128,41
 LiveUpdateExt311,128,33
@@ -1245,7 +1245,7 @@ _MorphWeightTrack_* (library),112,225
 _Collision_* (library),112,219
 _DrawLine_* (library),112,215
 _Transform_* (library),112,207
-Particle_SetRenderConstant,111,177
+Particle_SetRenderConstant,111,170
 meth_dirty,108,215
 FontGetEffectCacheResourceSize(),108,193
 FontGenStartGlyphs(),108,192
@@ -1392,8 +1392,8 @@ ResourceTypeOgg,76,140
 ResourceTypeWav,76,140
 reader_file,76,120
 Particle_CreateContext,75,130
+Particle_GetEmitterCount,73,137
 Particle_ResetRenderConstant,73,134
-Particle_GetEmitterCount,73,130
 TextLayoutGetGlyphFaceColors(),72,187
 FontCollectionGetFont(),72,164
 dmNativeGetJoystickDeviceGuid,72,150
@@ -1458,7 +1458,7 @@ mz_bitmasks,68,96
 secp521r1_b,68,96
 secp521r1_n,68,96
 secp521r1_p,68,96
-Particle_WriteAttributeToScratchBuffer,67,138
+Particle_WriteAttributeToScratchBuffer,67,145
 _StopParticleFX_* (library),66,264
 _AnimationInstanceDesc_* (library),66,258
 _PauseSound_* (library),66,244
@@ -1505,13 +1505,13 @@ Particle_GetVertexBufferSize,61,129
 dLib,61,307
 FontTextCurveGetBounds(),60,167
 dmNativeSetMarkedTextCallback,60,138
-Particle_GetContextMaxParticleCount,60,135
 dmNativeSetGamepadCallback,60,135
 FontGetPathHash(),60,134
 btCollisionPairCallback,60,268
 dmNativeSetCharCallback,60,132
 FontGetPath(),60,130
 FontGetType(),60,130
+Particle_GetContextMaxParticleCount,60,128
 Particle_SetContextMaxParticleCount,60,128
 dmEngineDestroy(),60,127
 ParseEntity(),60,119
@@ -1563,9 +1563,9 @@ ComponentTypeSound,52,119
 ComponentTypeMesh,52,118
 ComponentTypeGui,52,117
 dmNativeGetTouch,52,117
-Particle_CreateInstance,52,115
+Particle_CreateInstance,52,108
 zip_close,52,94
-Particle_RenderEmitter,51,106
+Particle_RenderEmitter,51,113
 FontGenFinalize(),48,134
 dmNativeSetWindowIconifyCallback,48,129
 dmNativeSetWindowCloseCallback,48,127
@@ -1718,6 +1718,7 @@ _ZTIDi,31,54
 _ZTIDn,31,54
 _ZTIDs,31,54
 _ZTIDu,31,54
+[LOAD #3 [RW]],31,0
 _ZTSPKDh,30,55
 _ZTSPKDi,30,55
 _ZTSPKDn,30,55
@@ -1837,7 +1838,6 @@ TAG_LINK,16,45
 _RADIUS_* (library),16,80
 _PIVOT_* (library),16,78
 _vec3_* (library),16,37
-[LOAD #3 [RW]],15,0
 _row_* (library),13,111
 btOverlappingPairCache,12,156
 ApplySpatialGradientFallback(),12,129
@@ -2318,13 +2318,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9073490
-[section .debug_loc],0,5080900
-[section .debug_line],0,3875290
-[section .debug_str],0,2833804
-[section .debug_ranges],0,1595648
-[section .debug_abbrev],0,624720
-[section .debug_frame],0,409736
+[section .debug_info],0,9083484
+[section .debug_loc],0,5093311
+[section .debug_line],0,3881372
+[section .debug_str],0,2839200
+[section .debug_ranges],0,1600824
+[section .debug_abbrev],0,625079
+[section .debug_frame],0,410588
 [section .symtab],0,43136
 [section .strtab],0,19262
 [ELF Headers],0,1440
@@ -2332,4 +2332,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,9
+[Unmapped],0,5

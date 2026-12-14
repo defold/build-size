@@ -1,16 +1,16 @@
 groups,filesize
-dmGameSystem,713390
-[section .rodata],601155
+dmGameSystem,712835
+[section .rodata],601995
 dmGraphics,269583
 _mbedtls_* (library),260655
-dmRender,182920
-dmGameObject,166761
-dmScript,144644
-dmGui,143055
+dmRender,183064
+dmGameObject,171381
+dmGui,147450
+dmScript,147295
 basist,137758
 dmSound,132894
-[section .text],98796
-dmHashTable<>,64834
+[section .text],99065
+dmHashTable<>,65865
 dmParticle,58846
 dmResource,52825
 dmPhysics,52475
@@ -33,7 +33,7 @@ dmEngine,23318
 _lua_* (library),22581
 _libnogg_* (library),22163
 btQuantizedBvh,21225
-_GLOBAL_* (library),20738
+_GLOBAL_* (library),20791
 dmDDF,19555
 _load_* (library),18465
 dmJson,18021
@@ -187,9 +187,9 @@ btMinkowskiPenetrationDepthSolver,3978
 btSimulationIslandManager,3978
 _ffh_* (library),3928
 _kfold_* (library),3903
-[section .data.rel.ro],3896
 _trace_* (library),3889
 _mul_* (library),3886
+[section .data.rel.ro],3880
 TextLayoutGetGlyphRenderData(),3853
 btUniversalConstraint,3809
 btConvexHullComputer,3791
@@ -676,11 +676,11 @@ _ext_* (library),760
 _glfwIsValidContextConfig,757
 btConcaveShape,756
 insertleaf(),755
-[LOAD #2 [R]],752
 parse_assignment,751
 libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
+[LOAD #2 [R]],736
 _glfwCreateContextOSMesa,735
 _zbuild_* (library),730
 lj_bcread,728
@@ -2896,10 +2896,10 @@ field_ofs,26
 _ZZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24
 offsets.0,24
 asm_compmap,22
-[LOAD #4 [RW]],20
 hookf.hooknames.rel,20
 template.0,20
 stbi__compute_huffman_codes(),19
+[Unmapped],18
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
@@ -2910,7 +2910,6 @@ _floor1.range_* (library),12
 b2_version,12
 inet_optsocktype.optvalue,12
 stbi__process_marker(),11
-[Unmapped],10
 _depth_* (library),9
 stateMap.0,9
 [LOAD #5 [RW]],8
@@ -2928,6 +2927,7 @@ mpi_one,8
 stbi__check_png_header(),8
 _label_* (library),6
 _serialized_* (library),5
+[LOAD #4 [RW]],4
 [section .tdata],4
 _custom_* (library),4
 _interruptible_* (library),4
@@ -2975,12 +2975,12 @@ ATTRIBUTE_WAVELENGTH,0
 ATTRIBUTE_WIDTH,0
 ATTRIBUTE_X,0
 ATTRIBUTE_Y,0
-ComponentTypeAnim64,0
-ComponentTypeGui4201,0
+ComponentTypeAnim65,0
+ComponentTypeGui4227,0
 ComponentTypeLight237,0
 ComponentTypeMesh1201,0
 ComponentTypeParticleFX1250,0
-ComponentTypeScript65,0
+ComponentTypeScript66,0
 ComponentTypeSound601,0
 ComponentTypeTileMap1065,0
 FSb,0
