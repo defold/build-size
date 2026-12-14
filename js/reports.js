@@ -107,17 +107,22 @@ export async function loadReports() {
         for (const [component, sizes] of Object.entries(snapshot.sizes)) reports[component].set(id, sizes);
     }
     const label = v => v.replace('+', ' · ');
-    const versions = [...releasesByVersion.keys()].filter(v =>
+    const allVersions = [...releasesByVersion.keys()].filter(v =>
         Object.values(reports).some(t => Object.values(t.get(v) || {}).some(value => Number(value) > 0)) ||
         Object.values(details).some(d => d.versions.some(r => r.version === v))
     ).sort((a, b) => compareVersions(releasesByVersion.get(a).version, releasesByVersion.get(b).version)
         || Number(a.includes('+') === false) - Number(b.includes('+') === false));
+    // Keep one point per release. Only an explicit comparison can bring back a replaced build.
+    function versionsFor(from, to) {
+        return allVersions.filter(v => !v.includes('+') || v === from || v === to);
+    }
+    const versions = versionsFor();
     const stable = versions.filter(v => !v.includes('-'));
     const defaults = (stable.length >= 2 ? stable : versions).slice(-2);
     const sha = v => releasesByVersion.get(v)?.sha1;
     // A shared link to a moving channel must continue to identify that build.
     const ref = v => v && /-(alpha|beta)$/.test(v) ? v+'+'+sha(v).slice(0,10) : v;
-    const resolve = value => versions.find(v => v===value || ref(v)===value);
+    const resolve = value => allVersions.find(v => v===value || ref(v)===value);
     function compareLink(from, to) {
         return sha(from) && sha(to) ? `${github}/compare/${sha(from)}...${sha(to)}` : '';
     }
@@ -181,7 +186,8 @@ export async function loadReports() {
         const names = contributorNames(row.component, entries);
         if (!names.size) return [];
         const matches = new Map();
-        const selected = versions.slice(versions.indexOf(from), versions.indexOf(to)+1);
+        // The PR index records adjacent commit ranges, including archived nightlies.
+        const selected = allVersions.slice(allVersions.indexOf(from), allVersions.indexOf(to)+1);
         for (let i=1; i<selected.length; i++) {
             const v = selected[i];
             const range = changes[sha(v)];
@@ -224,7 +230,7 @@ export async function loadReports() {
             removed: flags ? before.flags.filter(f => !after.flags.includes(f)) : [],
             url: github + '/blob/' + sha(to) + '/build_tools/waf_dynamo.py'};
     }
-    return {versions, defaults, label, sha, ref, resolve, compareLink, availablePlatforms, size, get, all,
+    return {versions, versionsFor, defaults, label, sha, ref, resolve, compareLink, availablePlatforms, size, get, all,
         source, data, levels, analyze, evidence, toolchain};
 }
 

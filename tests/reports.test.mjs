@@ -184,6 +184,38 @@ test('defaults use stable versions and moving channels have shareable build refe
     }
 });
 
+test('release history skips replaced nightlies but preserves pinned builds and PR ranges', async t => {
+    const stable = '1.0.0', beta = '1.0.1-beta', alpha = '1.0.2-alpha';
+    const snapshot = (version, sha1, size) => ({
+        version, sha1, sizes:{engine:{'wasm-web':size}}, details:{'wasm-web':{sha1}}
+    });
+    const history = [snapshot(beta,'bbbbbbbbbb',110), snapshot(alpha,'dddddddddd',130), snapshot(alpha,'eeeeeeeeee',140)];
+    const releases = [{version:stable,sha1:'aaaaaaaaaa'}, {version:beta,sha1:'cccccccccc'}, {version:alpha,sha1:'ffffffffff'}];
+    const changes = {
+        dddddddddd:{base:'cccccccccc',prs:[[1,'Update physics',{engine:[['M','physics.cpp']]}]]},
+        eeeeeeeeee:{base:'dddddddddd',prs:[]},
+        ffffffffff:{base:'eeeeeeeeee',prs:[[2,'Optimize physics',{engine:[['M','physics.cpp']]}]]}
+    };
+    t.mock.method(globalThis,'fetch',async url => {
+        if (url.pathname.endsWith('/releases.json')) return Response.json({releases});
+        if (url.pathname.endsWith('/analysis_index.json')) return Response.json({platforms:{}});
+        if (url.pathname.endsWith('/history.json')) return Response.json(history);
+        if (url.pathname.endsWith('/changes.json')) return Response.json(changes);
+        return new Response(`VERSION,wasm-web\n${stable},100\n${beta},120\n${alpha},150\n`);
+    });
+    const reports = await loadReports();
+    assert.deepEqual(reports.versions, [stable,beta,alpha]);
+    const row = reports.get('engine','wasm-web',...reports.versions.slice(-2));
+    assert.equal(row.difference,30);
+    const pinned = alpha+'+dddddddddd';
+    assert.equal(reports.resolve(pinned),pinned);
+    assert.equal(reports.resolve(alpha+'+ffffffffff'),alpha);
+    assert.equal(reports.size('engine','wasm-web',pinned),130);
+    assert.match(reports.source('wasm-web',pinned),/history\/dddddddddd\/wasm-web\.csv/);
+    assert.deepEqual(reports.versionsFor(pinned,alpha),[stable,beta,pinned,alpha]);
+    assert.deepEqual(reports.evidence(row,beta,alpha,[{name:'physics',difference:30}]).map(m=>m.pr),[1,2]);
+});
+
 test('Android x86_64 and iOS Simulator are selectable and have native breakdowns', async () => {
     const versions = ['1.14.0','1.14.1'];
     for (const platform of ['x86_64-android','arm64_sim-ios']) {

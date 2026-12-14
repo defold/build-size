@@ -31,7 +31,7 @@ New and removed entries are based on presence. A possible move requires a unique
 - [The analysis index](analysis_index.json) determines availability for each artifact and SHA. A detail view needs data for both endpoints. Historical measurements without a matching bundle manifest, symbol table or editor archive remain visible as totals.
 - The [release binary collector](../release_details.py) checks the build SHA and byte count. It uses Linux debug files with a matching build ID. On Windows it checks the PDB identifier and age and counts only file-backed contributions. Objects with the same basename are combined. Unattributed bytes include padding and section data outside the PDB contributions. WebAssembly shows sections such as Code and Data. Function numbers can change across builds, so the analyzer avoids comparing them as names.
 - The level selector offers only datasets available for both builds. Apple and Android analyses retain per-symbol source attribution when Bloaty can decode it. If an engine binary is missing, the overview highlights the largest measured steps in the selected range and links to available breakdowns or commits.
-- When a channel advances, the collector copies the outgoing prerelease measurement and matching details into `history.json` and `history/<sha>/`. Existing history cannot recover builds that were overwritten before collection began.
+- Size history shows only the current build of each alpha and beta channel. When a channel advances, the collector saves the outgoing measurement and matching details in `history.json` and `history/<sha>/`. Shared comparisons pinned to a build SHA can still open that build. Existing history cannot recover builds that were overwritten before collection began.
 
 ## Files
 

@@ -191,7 +191,8 @@ async function timeline(entry) {
     $('timeline-content').textContent = 'Loading release history…';
     $('timeline').showModal();
     const {from,to,level,metric} = state;
-    const versions = db.versions.slice(db.versions.indexOf(from),db.versions.indexOf(to)+1);
+    const releases = db.versionsFor(from,to);
+    const versions = releases.slice(releases.indexOf(from),releases.indexOf(to)+1);
     const values = [], missing = [];
     for (const version of versions) {
         if (!$('timeline').open) return;

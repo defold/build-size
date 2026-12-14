@@ -8,6 +8,11 @@ PUBLIC = {"index.html", "defold.svg", "releases.json",
           "bob_report.csv", "editor_report.csv", "engine_report.csv", "bundle_report.csv"}
 
 
+class PreviewServer(ThreadingHTTPServer):
+    # Both pages request the report indexes and four summary CSVs in parallel.
+    request_queue_size = 32
+
+
 class Preview(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=ROOT, **kwargs)
@@ -34,6 +39,6 @@ class Preview(SimpleHTTPRequestHandler):
 if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--port", type=int, default=8080)
-    with ThreadingHTTPServer(("127.0.0.1", args.parse_args().port), Preview) as server:
+    with PreviewServer(("127.0.0.1", args.parse_args().port), Preview) as server:
         print(f"http://127.0.0.1:{server.server_port}/", flush=True)
         server.serve_forever()

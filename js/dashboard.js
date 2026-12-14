@@ -23,12 +23,12 @@ function pills(id, items, selected, change) {
     };
 }
 
-function measurementGap(row) {
+function measurementGap(row, versions) {
     const measured = v => db.size(row.component,row.platform,v) != null;
-    const first = db.versions.findIndex(measured);
-    const last = db.versions.findLastIndex(measured);
-    if (first > db.versions.indexOf(state.to)) return 'first measured in ' + db.label(db.versions[first]);
-    if (last >= 0 && last < db.versions.indexOf(state.from)) return 'last measured in ' + db.label(db.versions[last]);
+    const first = versions.findIndex(measured);
+    const last = versions.findLastIndex(measured);
+    if (first > versions.indexOf(state.to)) return 'first measured in ' + db.label(versions[first]);
+    if (last >= 0 && last < versions.indexOf(state.from)) return 'last measured in ' + db.label(versions[last]);
     return 'missing ' + [!row.size1 && state.from,!row.size2 && state.to].filter(Boolean).map(db.label).join(', ');
 }
 
@@ -49,17 +49,19 @@ function update(reset = false) {
         button.setAttribute('aria-label','Rank by absolute '+(key==='difference' ? 'size change' : 'percentage change'));
         button.onclick = () => { state.sort=key; update(true); };
     }
+    const versions = db.versionsFor(state.from,state.to);
     $('gaps').hidden = !missing.length || !rows.length;
     $('gaps').innerHTML = `<summary>${missing.length} unavailable · ${[...new Set(missing.map(r=>components[r.component]))].join(', ')}</summary>` +
-        missing.map(r => `<div>${esc(r.name)} · ${components[r.component]} — ${esc(measurementGap(r))}</div>`).join('');
+        missing.map(r => `<div>${esc(r.name)} · ${components[r.component]} — ${esc(measurementGap(r,versions))}</div>`).join('');
     drawList();
     showDetail();
     save();
 }
 
 function drawList() {
-    const end = db.versions.indexOf(state.to)+1;
-    const versions = db.versions.slice(Math.max(0,end-10),end);
+    const releases = db.versionsFor(state.from,state.to);
+    const end = releases.indexOf(state.to)+1;
+    const versions = releases.slice(Math.max(0,end-10),end);
     $('ranked').innerHTML = rows.slice(page*pageSize,(page+1)*pageSize).map((r,i) => {
         const series = versions.map(v => db.size(r.component,r.platform,v));
         return `<button class="rank-line row" data-index="${page*pageSize+i}" aria-pressed="${r===current}">

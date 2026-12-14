@@ -65,10 +65,11 @@ export function options(select, values, active, label = x => x) {
 }
 
 export function setVersions(db, state, update) {
-    const {versions, label, defaults} = db;
+    const {label, defaults} = db;
     if (!state.from && !state.to) [state.from, state.to] = defaults;
     state.from = db.resolve(state.from);
     state.to = db.resolve(state.to);
+    const versions = db.versionsFor(state.from,state.to);
     if (!versions.includes(state.from) || !versions.includes(state.to) || versions.indexOf(state.from) >= versions.indexOf(state.to)) {
         throw Error('This release pair is unavailable. Select two measured releases in chronological order.');
     }
@@ -106,7 +107,8 @@ export function evidenceHTML(matches) {
 }
 
 function releaseSteps(db, row, from, to, exact) {
-    const history = db.versions.slice(0,db.versions.indexOf(to)+1);
+    const releases = db.versionsFor(from,to);
+    const history = releases.slice(0,releases.indexOf(to)+1);
     const versions = history.slice(history.indexOf(from)).filter(v => db.size('engine',row.platform,v));
     const link = (a,b) => analyzerLink(row,db.ref(a),db.ref(b),{exact:exact || '0'});
     if (versions.length <= 2) {
