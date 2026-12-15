@@ -1,11 +1,11 @@
 section,filesize
-.text,4348410
-.rodata,730032
-.eh_frame,552220
-.rela.dyn,251704
+.text,4348458
+.rodata,730096
+.eh_frame,552272
+.rela.dyn,251992
 .data,107656
-.eh_frame_hdr,102004
-.data.rel.ro,63288
+.eh_frame_hdr,102020
+.data.rel.ro,63384
 .dynsym,10408
 .rela.plt,10144
 .plt,6800
@@ -13,7 +13,7 @@ section,filesize
 .got.plt,3448
 .gnu.version,926
 .init_array,864
-[LOAD #2 [R]],788
+[LOAD #2 [R]],756
 .dynamic,624
 .gnu.version_r,544
 .shstrtab,364
@@ -28,10 +28,10 @@ section,filesize
 .fini,77
 .fini_array,72
 .tdata,68
-[Unmapped],18
+[LOAD #4 [RW]],20
 [LOAD #3 [RX]],14
+[Unmapped],14
 [LOAD #5 [RW]],8
-[LOAD #4 [RW]],4
 .bss,0
 .relro_padding,0
 .tbss,0

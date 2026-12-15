@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
 dmGameSystem,827543,998871
-dmScript,696393,200013
+dmScript,697169,201085
 dmGraphics,345958,407787
 _mbedtls_* (library),230926,259021
-dmRender,202192,248223
-dmGameObject,189303,229428
-std,187391,214641
-dmGui,157554,184533
+dmRender,202248,248279
+dmGameObject,189416,229541
+std,187410,214660
+dmGui,157233,184212
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
 dmHashTable<>,90520,102373
-[section .text],80646,80646
+[section .text],80716,80716
 dmParticle,61804,70166
 dmResource,59049,71900
 dmPhysics,58355,75229
@@ -23,9 +23,9 @@ btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
 dmInput,27956,29048
-dmEngine,27825,31763
+dmEngine,27881,31819
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25371,30949
+_GLOBAL_* (library),25363,30941
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -59,7 +59,7 @@ dmHttpCache,10598,12114
 FontCreateLayoutVertices(),10445,10570
 btGjkPairDetector,10299,11239
 [section .dynsym],10200,10200
-[section .plt],10176,10176
+[section .plt],10192,10192
 dmArray<>,9976,12589
 btConvexConvexAlgorithm,9966,12166
 btDbvt,9831,11360
@@ -129,7 +129,7 @@ FontVectorPaintAddGlyph(),5350,5436
 CreateEffect(),5215,5313
 dmMessage,5199,6762
 _ff_* (library),5137,7421
-[section .got.plt],5104,5104
+[section .got.plt],5112,5112
 _expr_* (library),5076,5270
 lex_scan,5065,5098
 b2Body,4985,5872
@@ -327,7 +327,7 @@ FontCacheEffect(),1724,1807
 dmResourceProviderFile,1719,2371
 _clib_* (library),1713,1867
 ConvertGlyphBitmap(),1705,1793
-[section .bss],1691,0
+[section .bss],1690,0
 dmImage,1690,1937
 gc_onestep,1689,1724
 _TextureImage_* (library),1676,2249
@@ -619,13 +619,13 @@ poly1305_process,662,703
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
+[LOAD #1 [RX]],654,654
 _Value_* (library),654,884
 touchById,653,687
 FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
 RemoveTable(),648,725
 AppendOutline(),647,725
-[LOAD #1 [RX]],646,646
 DataStoreCreate,635,736
 b2GridAndPolygonContact,634,1027
 b2GridAndCircleContact,634,1022
@@ -1386,6 +1386,7 @@ g_OTFResourceTypeDesc,128,51
 g_TTFResourceTypeDesc,128,51
 ResourceTypeContextGetContextByHash(),127,214
 FontVectorPaintHasGlyph(),127,186
+SimdGetVersionName,127,170
 _mad3sizes_* (library),126,181
 dmNativeGetJoystickButtons,126,177
 dmNativeGetJoystickHats,126,174
@@ -1418,7 +1419,6 @@ dmNativeGetTouch,112,153
 [section .eh_frame],112,112
 TextLayoutRefreshObjectStyles(),111,182
 Particle_SetRenderConstant,111,162
-SimdGetVersionName,111,154
 TimingGetDelayCallback(),110,164
 socket_gethostbyname,110,155
 dmNativeAndroidPlatformOnTermWindow,109,169
@@ -2021,7 +2021,6 @@ TAG_LINK,16,61
 _RADIUS_* (library),16,96
 _PIVOT_* (library),16,94
 _vec3_* (library),16,45
-[LOAD #3 [RW]],16,0
 [section .fini_array],16,16
 _init_* (library),13,122
 ApplySpatialGradientFallback(),12,137
@@ -2292,12 +2291,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,9986791
-[section .debug_loc],0,8459808
-[section .debug_line],0,3784923
-[section .debug_str],0,2844623
-[section .debug_ranges],0,1509664
-[section .debug_abbrev],0,613218
+[section .debug_info],0,9987192
+[section .debug_loc],0,8458533
+[section .debug_line],0,3784899
+[section .debug_str],0,2845825
+[section .debug_ranges],0,1509488
+[section .debug_abbrev],0,613249
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2305,4 +2304,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,6
+[Unmapped],0,22

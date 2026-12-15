@@ -1,15 +1,15 @@
 groups,filesize
 dmGameSystem,712835
-[section .rodata],601995
+[section .rodata],602059
 dmGraphics,269583
 _mbedtls_* (library),260655
 dmRender,183064
-dmGameObject,171381
-dmGui,147450
-dmScript,147295
+dmGameObject,171509
+dmScript,147910
+dmGui,147042
 basist,137758
 dmSound,132894
-[section .text],99065
+[section .text],99168
 dmHashTable<>,65865
 dmParticle,58846
 dmResource,52825
@@ -29,7 +29,7 @@ dmInput,25697
 btHingeConstraint,25121
 btDiscreteDynamicsWorld,24441
 btGeneric6DofSpring2Constraint,23727
-dmEngine,23318
+dmEngine,23380
 _lua_* (library),22581
 _libnogg_* (library),22163
 btQuantizedBvh,21225
@@ -680,7 +680,6 @@ parse_assignment,751
 libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
-[LOAD #2 [R]],736
 _glfwCreateContextOSMesa,735
 _zbuild_* (library),730
 lj_bcread,728
@@ -701,6 +700,7 @@ FontVectorSlugAddGlyph(),706
 _glfwMaximizeWindowX11,706
 expr_toreg,706
 setCursorImage,706
+[LOAD #2 [R]],704
 DataStoreFieldGetMatrix4Batch,703
 ResizeEffectCache(),702
 ResetRow(),701
@@ -2896,13 +2896,14 @@ field_ofs,26
 _ZZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24
 offsets.0,24
 asm_compmap,22
+[LOAD #4 [RW]],20
 hookf.hooknames.rel,20
 template.0,20
 stbi__compute_huffman_codes(),19
-[Unmapped],18
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
+[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
 [section .eh_frame_hdr],12
@@ -2927,7 +2928,6 @@ mpi_one,8
 stbi__check_png_header(),8
 _label_* (library),6
 _serialized_* (library),5
-[LOAD #4 [RW]],4
 [section .tdata],4
 _custom_* (library),4
 _interruptible_* (library),4

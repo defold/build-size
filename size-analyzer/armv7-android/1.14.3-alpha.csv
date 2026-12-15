@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
-dmScript,659858,171392
+dmScript,659791,171536
 dmGameSystem,637019,842993
-[section .rodata],420056,420056
-dmGraphics,286902,380941
+[section .rodata],420152,420152
+dmGraphics,286902,380948
 _mbedtls_* (library),176054,214457
 dmRender,150701,204280
-dmGameObject,145230,194979
-dmGui,122352,158228
+dmGameObject,145322,195071
+dmGui,121848,157724
 dmCrash,112182,11767
 basist,112036,110332
 std,108786,157801
 dmSound,102124,112170
-[section .rel.dyn],80600,80600
-[section .ARM.exidx],68992,68992
+[section .rel.dyn],80696,80696
+[section .ARM.exidx],69008,69008
 dmHashTable<>,61540,76691
 dmResource,45328,60483
 (anonymous namespace),45236,103800
@@ -23,10 +23,10 @@ btConvexHullInternal,32348,34121
 dmRig,28844,35315
 _GLOBAL_* (library),27424,35481
 dmInput,21785,23357
-dmEngine,21562,27013
+dmEngine,21582,27033
 _lua_* (library),20934,25465
 btSequentialImpulseConstraintSolver,20760,25174
-[section .ARM.extab],20728,20728
+[section .ARM.extab],20668,20668
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
 btConeTwistConstraint,17844,20122
@@ -43,8 +43,8 @@ btGeneric6DofSpring2Constraint,13048,16979
 dmHID,12860,19409
 btIDebugDraw,11900,13745
 _luaL_* (library),11573,13978
+[section .plt],11520,11520
 dmNativeJoy,11520,28
-[section .plt],11504,11504
 dmEasing,11108,11316
 btHingeConstraint,11088,13113
 btGImpactCollisionAlgorithm,10328,13393
@@ -91,7 +91,7 @@ _lib_* (library),6050,8231
 dmArray<>,5904,9456
 CreateEffect(),5900,6246
 dmConnectionPool,5856,7459
-[section .rel.plt],5736,5736
+[section .rel.plt],5744,5744
 [section .dynstr],5696,5696
 btAlignedObjectArray<>,5640,7691
 _debug_* (library),5632,6454
@@ -176,7 +176,7 @@ _flush_* (library),2908,3064
 b2Fixture,2904,3812
 TextLayoutHitTestObject(),2896,3076
 _err_* (library),2888,4285
-[section .got.plt],2880,2880
+[section .got.plt],2884,2884
 btConvexHullComputer,2868,2975
 b2PulleyJoint,2820,4062
 btBoxShape,2820,4555
@@ -238,7 +238,7 @@ _strscan_* (library),1904,2065
 _ShaderDesc_* (library),1904,4072
 btDefaultCollisionConfiguration,1900,2803
 _stream_* (library),1896,2270
-[section .bss],1895,0
+[section .bss],1894,0
 FontPackGlyphVertices(),1880,2036
 _scalar_* (library),1880,2283
 _ccallback_* (library),1876,2153
@@ -271,8 +271,8 @@ bcwrite_proto,1636,1682
 _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
 btUniversalConstraint,1628,1945
-[section .text],1627,1627
 ConvertGlyphBitmap(),1624,1784
+[section .text],1623,1623
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
 FontResolveGlyphLayerRenderData(),1600,1804
@@ -655,6 +655,7 @@ _lookup_* (library),384,444
 ciphersuite_definitions,384,424
 secp256r1_T,384,412
 ProcessOneJob(),380,467
+[LOAD #1 [RX]],378,378
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
@@ -672,7 +673,6 @@ socket_recvfrom,360,424
 _branch_* (library),360,408
 _struct_* (library),360,407
 gola_resolve,360,405
-[LOAD #1 [RX]],358,358
 dmNativeParseGLVersion,356,427
 collect_fd,356,415
 fscope_end,356,399
@@ -1012,7 +1012,7 @@ rmtp_Gui(),180,297
 bcread_ktabk,180,225
 direct_alloc,180,225
 finalize,180,221
-Particle_NewPrototype,178,248
+Particle_NewPrototype,178,262
 Particle_SetScale,178,244
 dmHashReverseSafe64Alloc,177,250
 IndexGet(),176,264
@@ -1718,7 +1718,6 @@ _ZTIDi,31,54
 _ZTIDn,31,54
 _ZTIDs,31,54
 _ZTIDu,31,54
-[LOAD #3 [RW]],31,0
 _ZTSPKDh,30,55
 _ZTSPKDi,30,55
 _ZTSPKDn,30,55
@@ -2048,6 +2047,7 @@ TAG_SIZE,8,29
 TAG_WAVE,8,29
 TAG_UL,8,27
 [section .fini_array],8,8
+[LOAD #3 [RW]],7,0
 btInternalTriangleIndexCallback,4,134
 TextLayoutCreateMarkup(),4,123
 btTriangleCallback,4,108
@@ -2318,18 +2318,18 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9083484
-[section .debug_loc],0,5093311
-[section .debug_line],0,3881372
-[section .debug_str],0,2839200
-[section .debug_ranges],0,1600824
-[section .debug_abbrev],0,625079
-[section .debug_frame],0,410588
-[section .symtab],0,43136
+[section .debug_info],0,9083426
+[section .debug_loc],0,5092379
+[section .debug_line],0,3880998
+[section .debug_str],0,2840402
+[section .debug_ranges],0,1600400
+[section .debug_abbrev],0,625110
+[section .debug_frame],0,410612
+[section .symtab],0,43168
 [section .strtab],0,19262
 [ELF Headers],0,1440
 [section .shstrtab],0,383
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,5
+[Unmapped],0,11

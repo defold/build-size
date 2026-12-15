@@ -1,21 +1,21 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],922230,909542
-dmGameSystem,762639,760831
-dmScript,674710,150278
-dmGameObject,423898,423882
-"_TEXT,_* (library)",200093,200093
-dmRender,179666,179530
+[__LINKEDIT],922181,909653
+dmGameSystem,762647,760839
+dmScript,674911,150479
+dmGameObject,423930,423914
+"_TEXT,_* (library)",200162,200162
+dmRender,179658,179522
 _lj_* (library),175863,175863
 dmGraphics,157189,156229
-dmGui,151390,150422
+dmGui,150814,149846
 dmCrash,117061,10709
 basist,116969,102114
 dmSound,108957,108789
 dmHashTable<>,70197,70197
 dmResource,69244,69244
-[__TEXT],57752,57752
+[__TEXT],57891,57891
 dmPhysics,53476,53356
-_dm_* (library),47264,47264
+_dm_* (library),47552,47552
 dmParticle,44246,44246
 dmHID,44164,44164
 dmJson,39650,39650
@@ -32,7 +32,7 @@ _dmGameSystemDDF_* (library),23078,22634
 _libnogg_* (library),22804,22804
 _objc_* (library),22661,22661
 dmInput,22161,21157
-dmEngine,21602,21586
+dmEngine,21618,21602
 _load_* (library),21576,21576
 btSequentialImpulseConstraintSolver,21040,21040
 _OBJC_* (library),20966,20966
@@ -49,7 +49,7 @@ _tdefl_* (library),12992,12992
 dmPlatform,12722,12712
 _dmGraphics_* (library),12679,12559
 dmSoundCodec,12668,12492
-_DATA_* (library),12560,12560
+_DATA_* (library),12464,12464
 _dmGuiDDF_* (library),12449,12201
 btIDebugDraw,11476,11476
 btGImpactCollisionAlgorithm,11407,11407
@@ -96,7 +96,7 @@ dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
 btPolyhedralConvexShape,5566,5566
-_Register_* (library),5546,5534
+_Register_* (library),5538,5526
 dmLiveUpdate,5536,5496
 dmMessage,5535,5515
 b2ContactSolver,5418,5418
@@ -635,7 +635,6 @@ _priority,298,298
 TextLayoutAcquire(),294,294
 TextLayoutLegacyCreateMarkup(),294,294
 TextLayoutSetObjectStyle(),293,293
-_b2Vec2_* (library),293,293
 CompleteFunction(),291,291
 _HttpAddHeader,291,291
 _dmResourceDDF_* (library),291,287
@@ -650,6 +649,7 @@ _DataStoreSchedulerSync,280,280
 dmStrTrim(),280,280
 _SUBSET_* (library),279,279
 b2ClipSegmentToLine(),279,279
+_b2Vec2_* (library),277,277
 IsScheduleBusy(),276,276
 ParseColor(),276,276
 dmArrayUtil,274,274
