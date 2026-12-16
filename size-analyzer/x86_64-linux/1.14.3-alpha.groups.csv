@@ -1,16 +1,16 @@
 groups,filesize
-dmGameSystem,712835
-[section .rodata],602059
-dmGraphics,269583
+dmGameSystem,712957
+[section .rodata],603531
+dmGraphics,274574
 _mbedtls_* (library),260655
-dmRender,183064
-dmGameObject,171509
-dmScript,147910
-dmGui,147042
+dmRender,184137
+dmGameObject,171366
+dmScript,152002
+dmGui,147142
 basist,137758
 dmSound,132894
-[section .text],99168
-dmHashTable<>,65865
+[section .text],99177
+dmHashTable<>,65869
 dmParticle,58846
 dmResource,52825
 dmPhysics,52475
@@ -25,16 +25,16 @@ btConeTwistConstraint,33056
 btConvexHullInternal,30897
 btSequentialImpulseConstraintSolver,30781
 btCollisionWorld,28033
-dmInput,25697
+dmInput,25854
 btHingeConstraint,25121
 btDiscreteDynamicsWorld,24441
+dmEngine,24065
 btGeneric6DofSpring2Constraint,23727
-dmEngine,23380
 _lua_* (library),22581
 _libnogg_* (library),22163
 btQuantizedBvh,21225
 _GLOBAL_* (library),20791
-dmDDF,19555
+dmDDF,18978
 _load_* (library),18465
 dmJson,18021
 btAxisSweep3Internal<>,17776
@@ -43,9 +43,9 @@ btGImpactCollisionAlgorithm,15798
 btIDebugDraw,15491
 btGeneric6DofConstraint,15447
 _record_* (library),15253
+dmPlatform,14831
 dmObjectPool<>,14675
 dmHID,14480
-dmPlatform,14172
 _opt_* (library),13522
 _cdata_* (library),13232
 btRigidBody,13101
@@ -63,10 +63,10 @@ dmEasing,11134
 dmHttpClient,11132
 dmHttpService,10840
 _zip_* (library),10537
-[section .dynsym],10344
+[section .dynsym],10368
 dmCrash,10162
+[section .rela.plt],10104
 _snap_* (library),10093
-[section .rela.plt],10080
 btGjkPairDetector,9998
 [section .rela.dyn],9912
 RefreshObjectStyles(),9873
@@ -104,8 +104,8 @@ basisu,7218
 _ctype_* (library),7126
 btConvexPlaneCollisionAlgorithm,6867
 btPolyhedralConvexShape,6778
+[section .plt],6752
 btHashedOverlappingPairCache,6739
-[section .plt],6736
 _meta_* (library),6693
 btCompoundShape,6674
 _debug_* (library),6638
@@ -113,12 +113,12 @@ btOptimizedBvh,6550
 b2GearJoint,6489
 btVoronoiSimplexSolver,6440
 dmConnectionPool,6413
+dmArray<>,6404
 btConvexConcaveCollisionAlgorithm,6279
 _ShaderDesc_* (library),6248
 _tdefl_* (library),6197
 btCompoundCompoundCollisionAlgorithm,6116
-dmArray<>,6111
-[section .dynstr],6070
+[section .dynstr],6076
 dmResourceMounts,6062
 b2RevoluteJoint,5999
 btDbvtBroadphase,5868
@@ -148,7 +148,7 @@ b2GridShape,5080
 btStridingMeshInterface,4969
 _string_* (library),4947
 CreateEffect(),4943
-dmMessage,4886
+dmMessage,4921
 _err_* (library),4858
 b2SeparationFunction,4850
 _ff_* (library),4842
@@ -187,9 +187,9 @@ btMinkowskiPenetrationDepthSolver,3978
 btSimulationIslandManager,3978
 _ffh_* (library),3928
 _kfold_* (library),3903
+[section .data.rel.ro],3896
 _trace_* (library),3889
 _mul_* (library),3886
-[section .data.rel.ro],3880
 TextLayoutGetGlyphRenderData(),3853
 btUniversalConstraint,3809
 btConvexHullComputer,3791
@@ -216,7 +216,7 @@ btHashedSimplePairCache,3419
 EncodeCurves(),3411
 _mm_* (library),3408
 dmResourceArchive,3402
-[section .got.plt],3384
+[section .got.plt],3392
 FontPackDecorationVertices(),3352
 b2Fixture,3351
 _mpi_* (library),3331
@@ -613,9 +613,9 @@ btRotationalLimitMotor,869
 RemoveHeader(),867
 _verify_* (library),867
 BoundsRectangle(),864
+[section .gnu.version],864
 _glfwSetWindowMonitorWayland,864
 capsuleCapsuleDistance(),864
-[section .gnu.version],862
 _cse_* (library),862
 chacha20_block,858
 AddPath(),857
@@ -700,7 +700,6 @@ FontVectorSlugAddGlyph(),706
 _glfwMaximizeWindowX11,706
 expr_toreg,706
 setCursorImage,706
-[LOAD #2 [R]],704
 DataStoreFieldGetMatrix4Batch,703
 ResizeEffectCache(),702
 ResetRow(),701
@@ -708,6 +707,7 @@ _MeshDesc_* (library),701
 _SetCamera_* (library),701
 _glfwAllocJoystick,699
 StoreOwnedValue(),697
+[LOAD #2 [R]],696
 _Cubemap_* (library),696
 _EmbeddedComponentDesc_* (library),696
 _ResourceEntry_* (library),696
@@ -877,12 +877,12 @@ emit_loadk64,541
 _glfwPollJoystickLinux,537
 FontLoadFromMemoryTTF(),536
 btGImpactTriangleCallback,536
+Engine,535
 FreeJob(),534
 aa_xref,534
 assign_adjust,534
 dmHashRelease32,534
 dmHashRelease64,534
-Engine,533
 _glfwSetWindowMonitorX11,531
 _cont_* (library),529
 _Struct_* (library),528
@@ -1641,6 +1641,7 @@ _glfwSetWindowDecoratedX11,188
 glfwSetWindowTitle,188
 DestroyRequest(),186
 FontGetTextArcFrame,186
+dmProfiler,186
 glfwGetError,186
 glfwGetGLXContext,186
 TextLayoutDecorationRequiresGlyphSegments(),185
@@ -1933,7 +1934,6 @@ HttpSetBearerAuth,120
 InputActionIsReleased,120
 _NullValue_* (library),120
 dataSourceListener,120
-dmProfiler,120
 reader_file,120
 rmtp_Components(),120
 rmtp_GameObject(),120

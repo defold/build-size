@@ -1,41 +1,41 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],922181,909653
-dmGameSystem,762647,760839
-dmScript,674911,150479
-dmGameObject,423930,423914
-"_TEXT,_* (library)",200162,200162
-dmRender,179658,179522
+[__LINKEDIT],922610,911386
+dmGameSystem,762747,760939
+dmScript,679284,154856
+dmGameObject,421001,420985
+"_TEXT,_* (library)",201103,201103
+dmRender,180593,180457
 _lj_* (library),175863,175863
-dmGraphics,157189,156229
-dmGui,150814,149846
-dmCrash,117061,10709
+dmGraphics,157305,156345
+dmGui,150874,149906
+dmCrash,117061,10389
 basist,116969,102114
 dmSound,108957,108789
 dmHashTable<>,70197,70197
-dmResource,69244,69244
-[__TEXT],57891,57891
+dmResource,69057,69057
 dmPhysics,53476,53356
+[__TEXT],50626,50626
 _dm_* (library),47552,47552
 dmParticle,44246,44246
 dmHID,44164,44164
 dmJson,39650,39650
 std,31064,31064
-_OUTLINED_* (library),30492,30492
+_OUTLINED_* (library),30662,30662
 dmRig,28886,28886
 _GLOBAL_* (library),27467,27467
 _parse_* (library),26543,26543
 btCollisionWorld,26170,26158
-dmDDF,24354,24290
+dmDDF,24147,24083
+_objc_* (library),23720,23720
 btConvexHullInternal,23662,23662
 _ZNSt3_* (library),23324,23324
 _dmGameSystemDDF_* (library),23078,22634
 _libnogg_* (library),22804,22804
-_objc_* (library),22661,22661
-dmInput,22161,21157
-dmEngine,21618,21602
+dmInput,22309,21305
+dmEngine,22078,22062
 _load_* (library),21576,21576
+_OBJC_* (library),21499,21499
 btSequentialImpulseConstraintSolver,21040,21040
-_OBJC_* (library),20966,20966
 _cp_* (library),19113,19113
 btDiscreteDynamicsWorld,19078,19078
 _dmRenderDDF_* (library),17957,17625
@@ -46,10 +46,10 @@ btConeTwistConstraint,16028,16028
 btConvexConvexAlgorithm,13582,13582
 btQuantizedBvh,13565,13565
 _tdefl_* (library),12992,12992
-dmPlatform,12722,12712
+dmPlatform,12794,12784
 _dmGraphics_* (library),12679,12559
 dmSoundCodec,12668,12492
-_DATA_* (library),12464,12464
+_DATA_* (library),12480,12480
 _dmGuiDDF_* (library),12449,12201
 btIDebugDraw,11476,11476
 btGImpactCollisionAlgorithm,11407,11407
@@ -65,7 +65,7 @@ dmHttpCache,9524,9524
 _crc_* (library),9283,8255
 btAxisSweep3Internal<>,8823,8823
 b2World,8670,8670
-dmSocket,8369,8369
+dmSocket,8416,8416
 _dmGameObjectDDF_* (library),8354,8254
 _create_* (library),8189,8189
 btRigidBody,8174,8174
@@ -74,8 +74,8 @@ __MergedGlobals,7840,5384
 btDbvt,7538,7538
 btSliderConstraint,7420,7420
 dmConfigFile,7113,7113
-dmArray<>,7022,7022
 RefreshObjectStyles(),6980,6980
+dmArray<>,6973,6973
 dmConnectionPool,6966,6966
 b2DynamicTree,6683,6683
 dmBuffer,6468,6468
@@ -96,9 +96,9 @@ dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
 btPolyhedralConvexShape,5566,5566
-_Register_* (library),5538,5526
+dmMessage,5551,5531
+_Register_* (library),5546,5534
 dmLiveUpdate,5536,5496
-dmMessage,5535,5515
 b2ContactSolver,5418,5418
 dmDeviceAVAudio,5406,5406
 _meth_* (library),5362,5362
@@ -113,9 +113,9 @@ _dmParticleDDF_* (library),4783,4671
 btCompoundCompoundCollisionAlgorithm,4696,4696
 b2GearJoint,4568,4568
 FontSDFGenerate(),4548,4548
+"_DATA,_* (library)",4536,4536
 btConvexPolyhedron,4523,4523
 btVoronoiSimplexSolver,4485,4485
-"_DATA,_* (library)",4424,4424
 CreateEffect(),4411,4411
 dmLog,4401,4401
 b2GridShape,4367,4367
@@ -141,12 +141,12 @@ dmResourceProviderZip,3885,3757
 _serialize_* (library),3874,3874
 b2WheelJoint,3873,3873
 b2Body,3847,3847
-[__DATA],3824,8
 btConvexHullShape,3779,3779
 _ogg_* (library),3607,3607
 btOptimizedBvh,3600,3600
 b2Island,3589,3589
 dmSSLSocket,3546,3546
+[__DATA],3516,20
 dmExtension,3501,3501
 _bit_* (library),3450,3450
 btGImpactQuantizedBvh,3434,3434
@@ -214,8 +214,8 @@ btTypedConstraint,2285,2285
 btCapsuleShape,2277,2277
 _match,2243,2243
 btBoxBoxCollisionAlgorithm,2197,2197
+_dmSystemDDF_* (library),2187,2143
 _io_* (library),2185,2185
-_dmSystemDDF_* (library),2183,2143
 btConvexInternalShape,2162,2162
 _bcemit_* (library),2149,2149
 HitTestLayoutClusters(),2145,2145
@@ -405,6 +405,7 @@ FontColrInitialize(),678,678
 _dmHashClone64,675,675
 GenerateGlyphs(),674,674
 FontGenerateVectorGlyph(),673,673
+-[BaseView checkSafeAreaAfterDismissal],672,672
 ProfileIsInitialized(),672,672
 ParseObjectDimension(),671,671
 PushOutlineCommand(),667,667
@@ -486,6 +487,7 @@ ParsePrivate(),463,463
 TrimRowStorage(),457,457
 AppendOutline(),455,455
 btDbvtTreeCollider,455,455
+-[EAGLView createFramebuffer],454,454
 OutlineCubicTo(),451,451
 _JobSystemDestroy,450,450
 TextLayout,449,449
@@ -558,7 +560,6 @@ _CHARSET_* (library),374,374
 RemoveTable(),374,374
 _rescale_* (library),374,374
 PointCurveDistanceSquaredFromRoots(),373,373
--[EAGLView createFramebuffer],370,370
 b2ContactFilter,369,369
 _ZN15dmDeviceAVAudioL17DeviceAVAudioOpenEPKN7dmSound16OpenDeviceParamsEPPv_* (library),369,369
 TestInternalObjects(),368,368
@@ -628,6 +629,7 @@ _dmNativeShowKeyboard,302,302
 _ENCODING_* (library),301,301
 _FontGetTextArcTransform,301,301
 _tokennames,300,300
+-[EAGLView destroyFramebuffer],299,299
 GetSubroutine(),299,299
 -[ViewController getIntendedFrameOrigin:],298,298
 _dmHashReverseErase64,298,298
@@ -635,6 +637,7 @@ _priority,298,298
 TextLayoutAcquire(),294,294
 TextLayoutLegacyCreateMarkup(),294,294
 TextLayoutSetObjectStyle(),293,293
+_b2Vec2_* (library),293,293
 CompleteFunction(),291,291
 _HttpAddHeader,291,291
 _dmResourceDDF_* (library),291,287
@@ -647,9 +650,10 @@ _dmHashReverse32,285,285
 _dmHashReverse64,285,285
 _DataStoreSchedulerSync,280,280
 dmStrTrim(),280,280
+-[EAGLView layoutSubviews],279,279
 _SUBSET_* (library),279,279
 b2ClipSegmentToLine(),279,279
-_b2Vec2_* (library),277,277
+-[ViewController createView:],278,278
 IsScheduleBusy(),276,276
 ParseColor(),276,276
 dmArrayUtil,274,274
@@ -657,7 +661,6 @@ dmMemProfile,274,258
 FontGenCreateJobData(),272,272
 _optget,272,272
 FontOutlineBoundsLineTo(),270,270
--[EAGLView destroyFramebuffer],267,267
 _profile_* (library),267,179
 _dmHashInit32,266,266
 _dmHashInit64,266,266
@@ -668,7 +671,6 @@ DeleteStructStorage(),262,262
 _ContextRegistrySetByHash,262,262
 _ConfigFileGetString,261,261
 FontGenAddGlyphByIndex(),260,260
--[ViewController createView:],258,258
 _FontGetTextClusterPivot,257,257
 EvaluateSegmentPoint(),254,254
 FontPackGlyphFaceColors(),254,254
@@ -807,6 +809,7 @@ _ComponentTypeTileMap1065,170,42
 _ResourceTypeGuiScript158,170,42
 _dmNativeInputKey,170,170
 b2CollideEdgeAndPolygon(),169,169
+-[BaseView safeAreaInsetsDidChange],168,168
 FindAttribute(),168,168
 FindGlyph(),168,168
 ResourceTypeContextGetContextByHash(),168,168
@@ -842,6 +845,7 @@ LineTo(),163,163
 _ScriptTypesExt167,163,35
 _LiveUpdateExt311,162,34
 _direct_* (library),162,162
+-[BaseView newFrame],161,161
 -[BaseView applyPreferredFrameRate],160,160
 dmModelDDF,160,160
 -[BaseView deleteBackward],159,159
@@ -897,7 +901,6 @@ FontTextCurveGetBounds(),136,136
 FontVectorPaintHasGlyph(),136,136
 _dmNativeGetMouseButton,136,136
 _mad3sizes_* (library),136,136
--[BaseView newFrame],133,133
 -[ViewController viewWillDisappear:],133,133
 _ResourceTypeTTF,133,133
 TextLayoutGetDecorations(),132,132
@@ -912,7 +915,6 @@ _dmNativeOSGetProcAddress,130,130
 _select_* (library),129,129
 _str2num,129,129
 -[BaseView dealloc],128,128
--[BaseView safeAreaInsetsDidChange],128,128
 _ContextRegistryDestroy,128,128
 -[AppDelegate application:didFinishLaunchingWithOptions:],126,126
 FontOutlineBoundsGet(),126,126
@@ -936,7 +938,6 @@ dmMemory,119,119
 TextLayoutGetObjects(),118,118
 -[AppDelegateProxy init],117,117
 -[BaseView replaceRange:withText:],115,115
--[EAGLView layoutSubviews],115,115
 _DataStoreQueryEnd,115,115
 MarkupGetText(),114,114
 _WindowCreateParamsInitialize,114,114
@@ -953,6 +954,7 @@ _dmNativeSetWindowSizeCallback,111,111
 _dmHashEnableReverseHash,109,109
 _dmNativeGetMousePos,109,109
 -[AppDelegateProxy application:configurationForConnectingSceneSession:options:],108,108
+-[EAGLView didMoveToWindow],108,108
 TextLayoutCreateMarkup(),108,108
 FontCollectionCreate(),107,107
 FontTrueTypeGetVerticalMetrics(),107,107
@@ -1148,6 +1150,7 @@ _ScriptLibTileMap,70,70
 _ZN8dmRenderL26g_* (library),70,70
 _dmNativeGetJoystickParam,70,70
 b2Log(),70,70
+-[BaseView setSafeAreaCheckPending:],69,69
 CompareCrossings(),69,69
 _ComponentTypeScript,69,69
 _ResourceTypeGui,69,69
@@ -1187,6 +1190,7 @@ _dmNativeIsMousePositionFromTouch,66,66
 _gCalculateCombinedContactDampingCallback,66,66
 dmLuaDDF,66,66
 -[AppDelegate applicationWillTerminate:],65,65
+-[BaseView safeAreaCheckPending],65,65
 GlyphBankGetDescent(),65,65
 MarkupGetTextLength(),65,65
 _dmNativeLibrary,65,33
@@ -1335,6 +1339,7 @@ _AudioDecoderVorbis,48,48
 _DefaultSoundDevice,48,48
 _HttpResponseGetURL,48,48
 _gNumSplitImpulseRecoveries,48,44
+dmProfiler,48,48
 sAlignedAllocFunc,48,48
 ATTRIBUTE_BOTTOM,47,39
 ATTRIBUTE_COLOR0,47,39

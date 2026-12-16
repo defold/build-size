@@ -1,47 +1,47 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1040450,1038450
-dmGameSystem,766564,764756
-dmScript,675795,151363
-dmGameObject,416970,416954
+[__LINKEDIT],1041968,1039712
+dmGameSystem,766664,764856
+dmScript,679792,155364
+dmGameObject,414041,414025
 _lj_* (library),265868,265868
-"_TEXT,_* (library)",210246,210246
-dmRender,181551,181415
-dmGui,151990,151022
-dmGraphics,142187,141267
+"_TEXT,_* (library)",210898,210898
+dmRender,182486,182350
+dmGui,152046,151078
+dmGraphics,141836,140916
 dmCrash,117061,12445
 basist,114828,99973
 MTL,110381,99677
 dmSound,109615,109599
-dmHID,90652,90652
-dmResource,69678,69678
+dmHID,90656,90656
+dmResource,69491,69491
 dmHashTable<>,69479,69479
 _GLOBAL_* (library),60040,60040
 dmPhysics,54332,54332
-_dm_* (library),48484,48484
+_dm_* (library),48492,48492
 dmParticle,45698,45698
 dmJson,39562,39562
 _recff_* (library),37211,37211
-dmPlatform,35643,35499
+dmPlatform,35975,35831
 dmRig,33046,33046
 std,32920,32920
-_OUTLINED_* (library),30768,30768
+_OUTLINED_* (library),30938,30938
 _parse_* (library),27027,27027
 btCollisionWorld,26602,26602
 _fold_* (library),25199,25199
-[__TEXT],25062,25062
 btConvexHullInternal,24846,24846
-dmDDF,24562,24498
+dmDDF,24355,24291
 _ZNSt3_* (library),23712,23712
 _dmGameSystemDDF_* (library),23078,22634
 _libnogg_* (library),22888,22888
-dmInput,22569,21565
+dmInput,22717,21713
 _load_* (library),22392,22392
+dmEngine,22270,22254
 btSequentialImpulseConstraintSolver,21824,21824
-dmEngine,21810,21794
 _asm_* (library),20044,20044
+[__TEXT],19890,19890
 _cp_* (library),19113,19113
 btDiscreteDynamicsWorld,19078,19078
-_objc_* (library),18386,18386
+_objc_* (library),18737,18737
 _dmRenderDDF_* (library),17957,17625
 dmObjectPool<>,17243,17243
 _dmRigDDF_* (library),16399,16207
@@ -49,7 +49,7 @@ btGeneric6DofSpring2Constraint,16253,16253
 btConeTwistConstraint,16036,16036
 btConvexConvexAlgorithm,15386,15386
 NS,14834,13162
-[__DATA],13924,0
+[__DATA],13856,12
 _tdefl_* (library),13828,13828
 _rec_* (library),13787,13787
 btQuantizedBvh,13577,13577
@@ -67,14 +67,14 @@ _expr_* (library),9901,9901
 _dmPhysicsDDF_* (library),9819,9771
 btGeneric6DofConstraint,9785,9785
 dmHttpCache,9540,9540
+_OBJC_* (library),9317,9317
 _crc_* (library),9279,8255
-_OBJC_* (library),9220,9220
 b2World,9054,9054
 btAxisSweep3Internal<>,8851,8851
-_DATA_* (library),8672,8672
+_DATA_* (library),8688,8688
 _create_* (library),8477,8477
-__MergedGlobals,8424,7776
-dmSocket,8392,8392
+dmSocket,8439,8439
+__MergedGlobals,8424,7744
 _dmGameObjectDDF_* (library),8354,8254
 btHashedOverlappingPairCache,8175,8175
 btRigidBody,8174,8174
@@ -82,7 +82,7 @@ RefreshObjectStyles(),7884,7884
 _crec_* (library),7759,7759
 btDbvt,7506,7506
 btSliderConstraint,7326,7326
-dmArray<>,7325,7325
+dmArray<>,7276,7276
 dmConfigFile,7245,7245
 dmConnectionPool,6966,6966
 btPolyhedralContactClipping,6909,6909
@@ -105,9 +105,9 @@ btGjkPairDetector,5658,5658
 dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
-_Register_* (library),5542,5534
+_Register_* (library),5550,5542
 dmLiveUpdate,5536,5496
-dmMessage,5495,5475
+dmMessage,5511,5491
 b2ContactSolver,5418,5418
 _meth_* (library),5362,5362
 _gc_* (library),5200,5200
@@ -158,7 +158,7 @@ dmResourceProviderZip,3885,3757
 _trace_* (library),3880,3880
 b2WheelJoint,3873,3873
 b2Body,3847,3847
-"_DATA,_* (library)",3624,3624
+"_DATA,_* (library)",3656,3656
 btOptimizedBvh,3600,3600
 btGImpactQuantizedBvh,3578,3578
 dmSSLSocket,3546,3546
@@ -180,7 +180,7 @@ _field_* (library),3064,3064
 btPrimitiveTriangle,3060,3060
 b2EPCollider,3039,3039
 DecodeGlyf(),3029,3029
-_except_* (library),3014,3014
+_except_* (library),2990,2990
 _zip_* (library),2956,2956
 TextLayoutLegacyCreateInternal(),2933,2933
 dmResourceProvider,2933,2933
@@ -232,8 +232,8 @@ btCapsuleShape,2277,2277
 _match,2243,2243
 cullPoints2(),2220,2220
 btBoxBoxCollisionAlgorithm,2197,2197
+_dmSystemDDF_* (library),2187,2143
 _io_* (library),2185,2185
-_dmSystemDDF_* (library),2183,2143
 btConvexInternalShape,2162,2162
 _bcemit_* (library),2149,2149
 HitTestLayoutClusters(),2145,2145
@@ -556,6 +556,7 @@ _mmap_* (library),382,374
 _reader_* (library),381,381
 dmHashReverse64Alloc(),379,379
 -[DMGameApplicationDelegate applicationShouldTerminate:],377,377
+-[DMWindowDelegate setFocused:],376,376
 BuildDistancePolynomial(),376,376
 _searchpath,376,376
 _CHARSET_* (library),374,374
@@ -563,7 +564,6 @@ RemoveTable(),374,374
 _rescale_* (library),374,374
 PointCurveDistanceSquaredFromRoots(),373,373
 _DataStoreCreate,373,373
--[DMWindowDelegate setFocused:],372,372
 b2ContactFilter,369,369
 TestInternalObjects(),368,368
 SplitIntersectionSegment(),367,367
@@ -575,7 +575,6 @@ ConvertPolynomialToBernstein(),361,361
 dmStrError(),360,360
 stbi__get16be(),360,360
 _ConfigFileGetInt,358,358
-_b2Vec2_* (library),357,357
 dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
 BoundsGlyph(),353,353
@@ -586,6 +585,7 @@ InterpolateKnotProperties(),346,346
 ReleaseSlot(),346,346
 _ZN10dmGraphicsL9MetalFlipEPNS_* (library),346,346
 TextToCodePoints(),341,341
+_b2Vec2_* (library),341,341
 _newtab,340,340
 _ZN5dmHIDL16InstallObserversEPNS_* (library),340,340
 FontGenDestroyJobData(),336,336
@@ -624,7 +624,7 @@ dmHashTable32<>,303,303
 _ENCODING_* (library),301,301
 _FontGetTextArcTransform,301,301
 _tokennames,300,300
-_ZN10dmPlatformL13g_* (library),300,300
+_ZN10dmPlatformL13g_* (library),300,268
 GetSubroutine(),299,299
 _dmHashReverseErase64,298,298
 TextLayoutAcquire(),294,294
@@ -694,7 +694,7 @@ ResourceRegisterTypeCreatorDesc(),222,222
 _dmHashBufferNoReverse32,221,221
 rmtp_ParticleFx(),219,219
 FontColrHasGlyph(),218,218
-_ZZN10dmPlatformL16BindANGLEContextEP9WindowEGLPvS2_* (library),217,233
+_ZZN10dmPlatformL16BindANGLEContextEP9WindowEGLPvS2_* (library),217,217
 dLineClosestApproach(),216,216
 _destroy_* (library),216,216
 _ExtensionRegisterDesc,215,215
@@ -1208,6 +1208,7 @@ _DefaultSoundDevice,48,48
 _HttpResponseGetURL,48,48
 _StringEncodingErrorKey,48,40
 _gNumSplitImpulseRecoveries,48,44
+dmProfiler,48,48
 sAlignedAllocFunc,48,48
 ATTRIBUTE_BOTTOM,47,47
 ATTRIBUTE_COLOR0,47,47
