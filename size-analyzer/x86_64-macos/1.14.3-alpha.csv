@@ -1,22 +1,22 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1342048,1335888
-dmGameSystem,941337,935761
-dmScript,692718,168086
-dmRender,304107,303131
+[__LINKEDIT],1353879,1339239
+dmGameSystem,947185,941609
+dmScript,692734,168102
+dmRender,308524,307548
 _lj_* (library),289997,289997
-dmGameObject,241974,241958
-dmGui,211898,210850
-"_TEXT,_* (library)",184543,184543
+dmGameObject,241830,241814
+dmGui,211699,210651
+"_TEXT,_* (library)",185279,185279
 dmGraphics,170849,169905
 dmSound,142144,141848
-basist,137142,122278
+basist,137151,122287
 dmCrash,117675,10995
-dmHashTable<>,113643,113643
+dmHashTable<>,113707,113707
 MTL,110393,99689
-dmHID,98492,98212
-dmResource,77153,77153
+dmHID,98483,98203
+dmResource,80604,80604
 dmParticle,76191,76007
-dmPhysics,64415,64295
+dmPhysics,64257,64137
 dmRig,61774,61750
 _GLOBAL_* (library),58896,58896
 _dm_* (library),53176,53176
@@ -35,14 +35,14 @@ _ZNSt3_* (library),27364,27364
 btSequentialImpulseConstraintSolver,26315,26315
 _fold_* (library),26095,26095
 dmDDF,26018,25954
-dmEngine,25692,25676
+dmEngine,25708,25692
 _load_* (library),25285,25285
 btDiscreteDynamicsWorld,23701,23701
 _dmGameSystemDDF_* (library),23254,22810
 _cp_* (library),22289,22289
-[__TEXT],21301,21301
 btConeTwistConstraint,21020,21020
 btGeneric6DofSpring2Constraint,20737,20737
+[__TEXT],19605,19605
 btConvexConvexAlgorithm,18594,18594
 _dmRenderDDF_* (library),18137,17793
 _dmRigDDF_* (library),16715,16519
@@ -59,7 +59,7 @@ _dmGraphics_* (library),12847,12727
 dmHttpService,12748,12740
 btIDebugDraw,12568,12568
 _dmGuiDDF_* (library),12545,12297
-dmHttpCache,12335,12335
+dmHttpCache,12271,12271
 btGeneric6DofConstraint,11981,11981
 dmHttpClient,11801,11785
 gjkepa2_impl,11787,11787
@@ -195,11 +195,11 @@ Paint(),3320,3320
 ProcessTrianglesAction,3302,3302
 FontPackGlyphVertices(),3281,3281
 _fs_* (library),3259,3259
-dmEngineService,3251,3251
 btManifoldResult,3235,3235
 btTriangleShape,3234,3234
 _zip_* (library),3224,3224
 astc_helpers,3188,388
+dmEngineService,3167,3167
 _bit_* (library),3146,3146
 btPoint2PointConstraint,3144,3144
 dmResourceProviderArchive,3102,2974
@@ -281,8 +281,8 @@ _bcemit_* (library),1833,1833
 dmConditionVariable,1789,1789
 jc,1777,1777
 _compute_* (library),1774,1774
-[__DATA],1752,16
 Layout<>(),1742,1742
+[__DATA],1736,16
 TextLayoutInitializeObjectStyles(),1723,1723
 dmZlib,1705,1705
 InitCFF1Font(),1703,1703
@@ -349,7 +349,6 @@ GIM_ShapeRetriever,1184,1184
 FontTrueTypeCreate(),1182,1182
 _gola_* (library),1174,1174
 btEmptyAlgorithm,1173,1173
-_JobSystemUpdate,1169,1169
 _ctype_* (library),1168,1168
 dmPath,1165,1165
 b2Mat33,1155,1155
@@ -381,6 +380,7 @@ BoundsRectangle(),1029,1029
 Transform(),1027,1027
 FreeJob(),1025,1025
 dmTransform,1017,1017
+ProcessFinishedJobs(),1010,1010
 FontVectorPaintPackGlyph(),1010,1010
 _err_* (library),1008,1008
 Append<>(),990,990
@@ -477,7 +477,7 @@ b2EdgeAndCircleContact,650,650
 BoundsGlyph(),633,633
 btSingleContactCallback,631,631
 GetCFFGlyphForStandardCode(),626,626
-_Components_* (library),624,608
+_Components_* (library),624,600
 btGImpactTriangleCallback,624,624
 dmTrigLookup,615,615
 _jit_* (library),614,614
@@ -534,6 +534,7 @@ dmSystemDDF,513,513
 _dmHashBuffer64,512,512
 insertleaf(),505,505
 TextLayoutDecorationRequiresGlyphSegments(),504,504
+_JobSystemUpdate,497,497
 GetSubroutine(),495,495
 btPointCollector,495,495
 btConvexCast,492,492
@@ -648,7 +649,7 @@ _dmHashReverse64,305,305
 Simd512Ramp(),302,302
 -[DMInputView setMarkedText:selectedRange:replacementRange:],301,301
 _ENCODING_* (library),301,301
-rmtp_Tilemap(),301,293
+rmtp_Tilemap(),301,285
 Solid(),300,300
 _tokennames,300,300
 _ZN10dmPlatformL13g_* (library),300,260
@@ -743,6 +744,7 @@ _protected_* (library),204,204
 _setjitmode,204,204
 -[DMInputView mouseMoved:],203,203
 dmEngineGetResult(),203,203
+MarkupGetStyleNodes(),202,202
 _finalize,202,202
 _priority,202,202
 FontUploadEffects(),201,201
@@ -915,6 +917,7 @@ rmtp_TilemapVertexSize(),116,100
 CProfileSample,116,116
 -[DMWindowDelegate windowDidMove:],115,115
 FontGenAddGlyphs(),115,115
+MarkupGetSpans(),115,115
 rmtp_ModelVertexCount(),114,98
 rmtp_SoundPlaying(),114,114
 rmtp_SpriteVertexSize(),114,114
@@ -1066,8 +1069,6 @@ _JobSystemCreate.cold.1,88,88
 _JobSystemCreate.cold.2,88,88
 _JobSystemCreate.cold.3,88,88
 _JobSystemCreate.cold.4,88,88
-_JobSystemUpdate.cold.1,88,88
-_JobSystemUpdate.cold.2,88,88
 _ResourceTypeCollection,88,88
 _ResourceTypeGameObject,88,88
 _ResourceTypeParticleFX,88,88
@@ -1140,6 +1141,7 @@ b2PairLessThan(),80,80
 -[DMInputView otherMouseDown:],79,79
 -[DMInputView rightMouseDown:],79,79
 FontTrueTypeGetOutlineType(),79,79
+ResourceTypeGetPreloadSize(),79,79
 _LiveUpdateExt,79,79
 _bcreg_* (library),79,79
 dmInputDDF,79,79

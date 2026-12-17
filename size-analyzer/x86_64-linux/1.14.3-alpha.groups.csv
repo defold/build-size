@@ -1,18 +1,18 @@
 groups,filesize
-dmGameSystem,712957
-[section .rodata],603531
-dmGraphics,274574
+dmGameSystem,718177
+[section .rodata],604555
+dmGraphics,275337
 _mbedtls_* (library),260655
-dmRender,184137
+dmRender,186368
 dmGameObject,171366
-dmScript,152002
+dmScript,152028
 dmGui,147142
 basist,137758
 dmSound,132894
-[section .text],99177
-dmHashTable<>,65869
+[section .text],99445
+dmHashTable<>,65939
 dmParticle,58846
-dmResource,52825
+dmResource,55124
 dmPhysics,52475
 dmRig,47539
 _cf_* (library),45080
@@ -28,7 +28,7 @@ btCollisionWorld,28033
 dmInput,25854
 btHingeConstraint,25121
 btDiscreteDynamicsWorld,24441
-dmEngine,24065
+dmEngine,24070
 btGeneric6DofSpring2Constraint,23727
 _lua_* (library),22581
 _libnogg_* (library),22163
@@ -489,7 +489,6 @@ _sync_* (library),1185
 _fload_* (library),1183
 _serialize_* (library),1182
 b2BlockAllocator,1181
-JobSystemUpdate,1176
 _pk_* (library),1173
 udp_methods,1168
 dmHashClone64,1165
@@ -594,6 +593,7 @@ MarkupFilterText(),917
 _StyleEffect_* (library),912
 createShmBuffer,912
 ValidateNativeReferences(),907
+JobSystemDispatchCompleted(),906
 btDbvtNodeEnumerator,903
 btTranslationalLimitMotor,901
 btGjkEpaPenetrationDepthSolver,899
@@ -677,6 +677,7 @@ _glfwIsValidContextConfig,757
 btConcaveShape,756
 insertleaf(),755
 parse_assignment,751
+ProcessFinishedJobs(),750
 libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
@@ -874,6 +875,7 @@ b2Draw,543
 _de_* (library),542
 b2EdgeSeparation(),542
 emit_loadk64,541
+JobSystemUpdate,538
 _glfwPollJoystickLinux,537
 FontLoadFromMemoryTTF(),536
 btGImpactTriangleCallback,536
@@ -2298,7 +2300,6 @@ ResourceTypeGameObject,62
 ResourceTypeGui,62
 ResourceTypeLua,62
 ResourceTypeParticleFX,62
-ResourceTypeReset(),62
 ResourceTypeScript,62
 ResourceTypeTileMap,62
 ScriptBox2DExt,62
@@ -2347,6 +2348,7 @@ inet_optfamily,59
 inet_optsocktype,59
 swapBuffersGLX,59
 ResourceCreateResource(),58
+ResourceTypeReset(),58
 btConstraintSolver,58
 btDiscreteCollisionDetectorInterface,58
 io_strerror,58
@@ -2896,14 +2898,12 @@ field_ofs,26
 _ZZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24
 offsets.0,24
 asm_compmap,22
-[LOAD #4 [RW]],20
 hookf.hooknames.rel,20
 template.0,20
 stbi__compute_huffman_codes(),19
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
-[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
 [section .eh_frame_hdr],12
@@ -2926,8 +2926,10 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
+[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
+[LOAD #4 [RW]],4
 [section .tdata],4
 _custom_* (library),4
 _interruptible_* (library),4

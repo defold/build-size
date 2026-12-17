@@ -1,20 +1,20 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,827650,998978
-dmScript,701268,206130
-dmGraphics,351718,414332
+dmGameSystem,833160,1005982
+dmScript,701283,206145
+dmGraphics,352441,415157
 _mbedtls_* (library),230926,259021
-dmRender,203365,249569
+dmRender,206678,254004
 dmGameObject,189310,229435
-std,187416,214666
+std,187423,214673
 dmGui,157292,184271
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103562,110391
-dmHashTable<>,90520,102373
-[section .text],80858,80858
+dmHashTable<>,90577,102430
+[section .text],81130,81130
 dmParticle,61804,70166
-dmResource,59112,71963
+dmResource,61697,75311
 dmPhysics,58355,75229
 _cf_* (library),43505,50750
 dmRig,39667,45066
@@ -22,10 +22,10 @@ btCollisionWorld,30610,38976
 btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
-dmEngine,28451,32389
+dmEngine,28513,32451
 dmInput,28094,29257
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25371,30949
+_GLOBAL_* (library),25355,30933
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -380,7 +380,6 @@ dmNativeAndroidConnectJoystick,1384,1439
 FontOutlineMakeYMonotonic(),1380,1448
 DataStoreSchedulerBegin,1378,1426
 [section .rodata],1364,1364
-JobSystemUpdate,1356,1444
 btTriangleRaycastCallback,1342,1617
 parse_residues,1334,1373
 dmMutex,1334,1660
@@ -442,6 +441,7 @@ TextLayoutGetObjectPositionLocal(),1074,1215
 b2Mat33,1071,1294
 InitCFF1Font(),1064,1110
 tokennames,1064,1099
+JobSystemDispatchCompleted(),1050,1133
 _RenderPrototypeDesc_* (library),1042,1964
 TextLayoutInitializeObjectStyles(),1040,1114
 dmHashReverse64Alloc(),1040,1106
@@ -543,6 +543,7 @@ PushSegment(),820,936
 FontGetOutlineBounds(),817,892
 _CameraDesc_* (library),812,1248
 TextLayout,809,897
+ProcessFinishedJobs(),807,890
 _push_* (library),806,843
 SelectAndPopJob(),801,891
 _CollectionInstanceDesc_* (library),801,1203
@@ -612,6 +613,8 @@ JobSystemDestroy,684,725
 GIM_ShapeRetriever,683,1458
 _YCbCr_* (library),682,748
 _ctx_* (library),675,1074
+JobSystemUpdate,671,759
+[LOAD #1 [RX]],670,670
 _toreg_* (library),669,713
 FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
@@ -619,7 +622,6 @@ poly1305_process,662,703
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
-[LOAD #1 [RX]],654,654
 _Value_* (library),654,884
 touchById,653,687
 FindCurveCrossingX(),649,716
@@ -1618,7 +1620,6 @@ mz_bitmasks,68,104
 dmNativeOSSetWindowSize,67,115
 FontVectorSlugBegin(),66,135
 btConstraintSolver,66,228
-ResourceTypeReset(),66,127
 ResourceTypeCollection,66,113
 ResourceTypeGameObject,66,113
 ResourceTypeTileMap,66,110
@@ -1654,6 +1655,7 @@ _unexpected_* (library),63,123
 dmNativeSetWindowTitle,63,110
 dmNativeSwapInterval,63,108
 dmNativePollEvents,63,106
+ResourceTypeReset(),62,123
 dmNativeSetWindowIconifyCallback,62,119
 dmNativeSetWindowCloseCallback,62,117
 dmNativeSetWindowFocusCallback,62,117
@@ -2021,6 +2023,7 @@ TAG_LINK,16,61
 _RADIUS_* (library),16,96
 _PIVOT_* (library),16,94
 _vec3_* (library),16,45
+[LOAD #3 [RW]],16,0
 [section .fini_array],16,16
 _init_* (library),13,122
 ApplySpatialGradientFallback(),12,137
@@ -2291,12 +2294,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10004162
-[section .debug_loc],0,8483390
-[section .debug_line],0,3791578
-[section .debug_str],0,2851995
-[section .debug_ranges],0,1512256
-[section .debug_abbrev],0,613423
+[section .debug_info],0,10021305
+[section .debug_loc],0,8501733
+[section .debug_line],0,3799026
+[section .debug_str],0,2858170
+[section .debug_ranges],0,1516176
+[section .debug_abbrev],0,613807
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2304,4 +2307,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,14
+[Unmapped],0,10

@@ -1,31 +1,32 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1041968,1039712
-dmGameSystem,766664,764856
-dmScript,679792,155364
-dmGameObject,414041,414025
+[__LINKEDIT],1053724,1042876
+dmGameSystem,772216,770408
+dmScript,679800,155372
+dmGameObject,414548,414532
 _lj_* (library),265868,265868
-"_TEXT,_* (library)",210898,210898
-dmRender,182486,182350
-dmGui,152046,151078
+"_TEXT,_* (library)",211620,211620
+dmRender,186501,186365
+dmGui,151855,150887
 dmGraphics,141836,140916
 dmCrash,117061,12445
 basist,114828,99973
 MTL,110381,99677
 dmSound,109615,109599
-dmHID,90656,90656
-dmResource,69491,69491
+dmHID,90647,90647
+dmResource,72234,72234
 dmHashTable<>,69479,69479
 _GLOBAL_* (library),60040,60040
-dmPhysics,54332,54332
-_dm_* (library),48492,48492
+dmPhysics,54182,54182
+_dm_* (library),48484,48484
 dmParticle,45698,45698
 dmJson,39562,39562
 _recff_* (library),37211,37211
-dmPlatform,35975,35831
+dmPlatform,35975,35823
 dmRig,33046,33046
 std,32920,32920
-_OUTLINED_* (library),30938,30938
+_OUTLINED_* (library),31045,31045
 _parse_* (library),27027,27027
+[__TEXT],26930,26930
 btCollisionWorld,26602,26602
 _fold_* (library),25199,25199
 btConvexHullInternal,24846,24846
@@ -38,7 +39,6 @@ _load_* (library),22392,22392
 dmEngine,22270,22254
 btSequentialImpulseConstraintSolver,21824,21824
 _asm_* (library),20044,20044
-[__TEXT],19890,19890
 _cp_* (library),19113,19113
 btDiscreteDynamicsWorld,19078,19078
 _objc_* (library),18737,18737
@@ -49,24 +49,24 @@ btGeneric6DofSpring2Constraint,16253,16253
 btConeTwistConstraint,16036,16036
 btConvexConvexAlgorithm,15386,15386
 NS,14834,13162
-[__DATA],13856,12
+[__DATA],13840,12
 _tdefl_* (library),13828,13828
 _rec_* (library),13787,13787
 btQuantizedBvh,13577,13577
-dmSoundCodec,13004,13004
+dmSoundCodec,13004,12988
 _dmGraphics_* (library),12679,12559
 _dmGuiDDF_* (library),12449,12201
 btGImpactCollisionAlgorithm,11487,11487
 btIDebugDraw,11476,11476
 dmEasing,11187,11187
+dmHttpClient,11097,11081
 btHingeConstraint,11046,11046
-dmHttpClient,10911,10895
 dmHttpService,10224,10224
 gjkepa2_impl,9947,9947
 _expr_* (library),9901,9901
 _dmPhysicsDDF_* (library),9819,9771
 btGeneric6DofConstraint,9785,9785
-dmHttpCache,9540,9540
+dmHttpCache,9539,9539
 _OBJC_* (library),9317,9317
 _crc_* (library),9279,8255
 b2World,9054,9054
@@ -208,11 +208,11 @@ b2PolygonShape,2657,2657
 ProcessTrianglesAction,2646,2646
 _narrow_* (library),2635,2635
 _dmHashBuffer32.cold.1,2614,2614
-dmEngineService,2614,2614
 dmResourceArchive,2578,2578
 Paint(),2572,2572
 b2FrictionJoint,2555,2555
 FontPackDecorationVertices(),2539,2539
+dmEngineService,2530,2530
 b2MouseJoint,2425,2425
 FindBernsteinRoots(),2423,2423
 _s_* (library),2423,2423
@@ -366,7 +366,6 @@ _auxsort,929,929
 btTriangleRaycastCallback,927,927
 FontVectorSlugAddFontGlyph(),924,924
 IsBoundaryPoint(),924,924
-_JobSystemUpdate,913,913
 TextLayoutInitializeObjectStyles(),907,907
 _fwd_* (library),900,900
 dmCrypt,882,882
@@ -423,6 +422,7 @@ FontColrInitialize(),678,678
 _dmHashClone64,675,675
 GenerateGlyphs(),674,674
 FontGenerateVectorGlyph(),673,673
+ProcessFinishedJobs(),672,672
 ParseObjectDimension(),671,671
 PushOutlineCommand(),667,667
 BuildSimpleContours(),662,662
@@ -483,6 +483,7 @@ _build_* (library),524,524
 _fscope_* (library),519,519
 dmPoolAllocator,515,515
 dmSystemDDF,513,513
+_JobSystemDestroy.cold.1,511,511
 GlyphBankGetGlyph(),510,510
 _grow_* (library),508,508
 Append<>(),506,506
@@ -499,7 +500,6 @@ FontLoadFromMemoryTTF(),483,483
 _loop_* (library),483,483
 btConcaveShape,476,476
 ComputeHasAnimatedEffects(),473,473
-_JobSystemDestroy.cold.1,468,468
 ProcessOneJob(),467,467
 JobGenerateGlyph(),466,466
 ParsePrivate(),463,463
@@ -527,6 +527,7 @@ PushClipGlyph(),427,427
 removeleaf(),422,422
 SupportVertexCallback,420,420
 b2StackAllocator,420,420
+_JobSystemUpdate,417,417
 dmCollectionProxyDDF,417,417
 FontGenerateGlyph(),415,415
 ResourceChunkCacheGet(),415,415
@@ -624,7 +625,7 @@ dmHashTable32<>,303,303
 _ENCODING_* (library),301,301
 _FontGetTextArcTransform,301,301
 _tokennames,300,300
-_ZN10dmPlatformL13g_* (library),300,268
+_ZN10dmPlatformL13g_* (library),300,260
 GetSubroutine(),299,299
 _dmHashReverseErase64,298,298
 TextLayoutAcquire(),294,294
@@ -694,7 +695,7 @@ ResourceRegisterTypeCreatorDesc(),222,222
 _dmHashBufferNoReverse32,221,221
 rmtp_ParticleFx(),219,219
 FontColrHasGlyph(),218,218
-_ZZN10dmPlatformL16BindANGLEContextEP9WindowEGLPvS2_* (library),217,217
+_ZZN10dmPlatformL16BindANGLEContextEP9WindowEGLPvS2_* (library),217,233
 dLineClosestApproach(),216,216
 _destroy_* (library),216,216
 _ExtensionRegisterDesc,215,215
@@ -739,6 +740,7 @@ JobContext,197,197
 ResourceTypeGetContext(),197,197
 dmInputContext,197,197
 _sort_* (library),195,195
+MarkupGetStyleNodes(),194,194
 GetANGLEDisplay(),191,191
 -[DMInputView performDragOperation:],189,189
 -[DMInputView mouseMoved:],187,187
@@ -890,6 +892,7 @@ _dmHashEnableReverseHash,109,109
 TextLayoutCreateMarkup(),108,108
 FontCollectionCreate(),107,107
 FontTrueTypeGetVerticalMetrics(),107,107
+MarkupGetSpans(),107,107
 -[DMInputView keyUp:],106,106
 _DataStoreQueryTryBegin.cold.8,106,106
 _ndigits_* (library),106,106
@@ -1032,6 +1035,7 @@ _dmHashString64,72,72
 -[DMWindowDelegate windowDidChangeScreen:],71,71
 FontTrueTypeGetOutlineType(),71,71
 MarkupGetSourceLength(),71,71
+ResourceTypeGetPreloadSize(),71,71
 _BundleResourceRequestLowDiskSpaceNotification,71,63
 _ComponentTypeMesh,71,71
 _ScriptBullet3DExt,71,71

@@ -1,8 +1,8 @@
 objects,filesize
 engine.rc.res,411536
-[Unattributed .pdata],339968
+[Unattributed .pdata],340992
 basisu_transcoder.cpp.obj,243127
-[Unattributed .text],228010
+[Unattributed .text],228512
 vector_algorithms.obj,209650
 input.obj,192520
 output.obj,158927
@@ -14,12 +14,12 @@ lz4hc.c.obj,95077
 zip.c.obj,93024
 particle.cpp.obj,86757
 comp_gui.cpp.obj,79031
-render.cpp.obj,78649
+render.cpp.obj,78773
 lz4.c.obj,78552
 sound_dsp.cpp.obj,65935
 image.cpp.obj,65752
-comp_model.cpp.obj,65189
 lj_asm.c.obj,64905
+comp_model.cpp.obj,63743
 script_bullet3d_constraint.cpp.obj,57113
 rig.cpp.obj,53839
 psa_crypto.c.obj,51651
@@ -30,7 +30,7 @@ script_vmath.cpp.obj,45539
 physics_3d.cpp.obj,45453
 btCollisionWorld.cpp.obj,44095
 btConvexHullComputer.cpp.obj,42062
-[Unattributed .rdata],41909
+[Unattributed .rdata],41696
 btSequentialImpulseConstraintSolver.cpp.obj,41312
 lj_parse.c.obj,41134
 script_bullet3d_world.cpp.obj,40825
@@ -38,21 +38,21 @@ btDiscreteDynamicsWorld.cpp.obj,40506
 script_box2d_joint_v2.cpp.obj,40229
 input.cpp.obj,40127
 ssl_tls.c.obj,39953
+script_resource.cpp.obj,39569
 comp_mesh.cpp.obj,39275
 graphics.cpp.obj,38748
-script_resource.cpp.obj,37900
-render_script.cpp.obj,37119
+render_script.cpp.obj,38166
 sound.cpp.obj,37045
 btConeTwistConstraint.cpp.obj,36960
-resource_preloader.cpp.obj,36203
+resource_preloader.cpp.obj,36135
 data.cpp.obj,35748
-engine.cpp.obj,33822
+resource.cpp.obj,35124
+engine.cpp.obj,33890
 lj_record.c.obj,32366
 script.cpp.obj,31985
 gameobject_script.cpp.obj,31632
 script_box2d_body_v2.cpp.obj,31393
 btQuantizedBvh.cpp.obj,31376
-resource.cpp.obj,31359
 data_field.cpp.obj,30453
 bignum.c.obj,30242
 ssl_tls13_client.c.obj,29579
@@ -61,14 +61,14 @@ font_truetype.cpp.obj,28526
 font_sdf.cpp.obj,27302
 lj_crecord.c.obj,27171
 comp_anim.cpp.obj,27091
-fontmap.cpp.obj,27071
+fontmap.cpp.obj,27055
 script_physics.cpp.obj,26904
 ecp.c.obj,26168
 box2d_defold_physics.cpp.obj,26164
 script_json_decode.cpp.obj,26021
 comp_label.cpp.obj,25541
 btGImpactCollisionAlgorithm.cpp.obj,25383
-material.cpp.obj,24962
+material.cpp.obj,24965
 btGeneric6DofSpring2Constraint.cpp.obj,24869
 layout_vertex.cpp.obj,24656
 lj_ffrecord.c.obj,24238
@@ -87,7 +87,7 @@ win32_window.obj,20527
 debug_draw_3d.cpp.obj,20303
 lib_aux.c.obj,20227
 font_vector_paint.cpp.obj,20188
-font_renderer.cpp.obj,20142
+font_renderer.cpp.obj,20163
 lj_opt_fold.c.obj,20060
 x509_crt.c.obj,20011
 text_layout_markup.cpp.obj,19969
@@ -106,12 +106,12 @@ script_bullet3d_collision_object.cpp.obj,17170
 ssl_tls12_client.c.obj,16976
 frame.obj,16833
 ssl_tls13_keys.c.obj,16739
+jobsystem.cpp.obj,16731
 lj_vm.obj,16712
 rsa.c.obj,16200
 b2World.cpp.obj,16004
 btGjkPairDetector.cpp.obj,15765
 sound_dsp_simd512.cpp.obj,15757
-jobsystem.cpp.obj,15540
 comp_model_pbr.cpp.obj,15407
 script_bullet3d_rigid_body.cpp.obj,15131
 comp_collision_object_box2d.cpp.obj,14893
@@ -141,10 +141,10 @@ comp_collection_proxy.cpp.obj,12461
 aes.c.obj,12456
 res_gui.cpp.obj,12437
 lcidtoname_downlevel.obj,12411
+font_default_vertex.cpp.obj,12402
 btPolyhedralContactClipping.cpp.obj,12383
 script_graphics.cpp.obj,12359
-font_default_vertex.cpp.obj,12326
-script_sys.cpp.obj,12326
+script_sys.cpp.obj,12338
 comp_collision_object_bullet3d.cpp.obj,12248
 lj_snap.c.obj,12209
 stat.obj,12202
@@ -172,11 +172,12 @@ lj_alloc.c.obj,10612
 btConvexPolyhedron.cpp.obj,10587
 comp_sound.cpp.obj,10563
 btCompoundShape.cpp.obj,10554
+component_render.cpp.obj,10531
 comp_script.cpp.obj,10451
 wsetlocale.obj,10360
 btOverlappingPairCache.cpp.obj,10334
+res_material.cpp.obj,10293
 socket_win32.cpp.obj,10226
-res_material.cpp.obj,10095
 script_ddf.cpp.obj,10086
 camera.cpp.obj,10022
 cfout.obj,9852
@@ -186,18 +187,18 @@ gameobject_script_util.cpp.obj,9681
 graphics_ddf.cpp.obj,9639
 hid_gamepad_driver_platform.cpp.obj,9566
 script_http.cpp.obj,9545
-component_render.cpp.obj,9541
 strtod.obj,9515
 platform_window_glfw3.cpp.obj,9508
+gamesys.cpp.obj,9485
 glyph_vertex.cpp.obj,9476
 lj_trace.c.obj,9427
-gamesys.cpp.obj,9410
 lj_err.c.obj,9383
 connection_pool.cpp.obj,9350
 pow.obj,9315
 gameobject_props.cpp.obj,9235
 wcsftime.obj,9220
 font_outline.cpp.obj,9121
+render_frame_queue.cpp.obj,8972
 renderitem.cpp.obj,8939
 b2PrismaticJoint.cpp.obj,8750
 lj_ctype.c.obj,8693
@@ -209,7 +210,6 @@ font_vector_slug.cpp.obj,8322
 script_material.cpp.obj,8316
 input_ddf.pb.cc.obj,8303
 lib_string.c.obj,8297
-render_frame_queue.cpp.obj,8288
 pk.c.obj,8206
 btConvexConcaveCollisionAlgorithm.cpp.obj,8159
 lj_cconv.c.obj,8154
@@ -240,12 +240,13 @@ wgl_context.obj,7330
 script_msg.cpp.obj,7310
 lj_lex.c.obj,7305
 lj_debug.c.obj,7300
+res_texture.cpp.obj,7296
 b2GearJoint.cpp.obj,7237
-res_texture.cpp.obj,7222
 cipher.c.obj,7168
 b2CollideEdge.cpp.obj,7142
 provider_zip.cpp.obj,7140
 win32_init.obj,7120
+res_render_target.cpp.obj,7112
 device_wasapi.cpp.obj,7100
 lj_tab.c.obj,7046
 hid_native.cpp.obj,6985
@@ -271,8 +272,8 @@ font_ttf.cpp.obj,6481
 window.obj,6481
 Import:KERNEL32.dll,6448
 lj_bcread.c.obj,6431
-fontgen.cpp.obj,6395
 lj_ir.c.obj,6395
+fontgen.cpp.obj,6383
 align.obj,6353
 b2RevoluteJoint.cpp.obj,6350
 b2Distance.cpp.obj,6302
@@ -325,7 +326,6 @@ lj_serialize.c.obj,5268
 context.obj,5254
 font_ddf.cpp.obj,5251
 pkwrite.c.obj,5246
-res_render_target.cpp.obj,5214
 platform_window_glfw3_state.cpp.obj,5209
 json_number_tables.cpp.obj,5208
 b2PulleyJoint.cpp.obj,5199
@@ -363,7 +363,6 @@ script_sound.cpp.obj,4522
 fpexcept.obj,4516
 init.obj,4435
 btStridingMeshInterface.cpp.obj,4434
-res_textureset.cpp.obj,4428
 ccm.c.obj,4398
 component_render_state.cpp.obj,4386
 fontcollection.cpp.obj,4384
@@ -371,6 +370,7 @@ script_compute.cpp.obj,4345
 extension.cpp.obj,4344
 btBvhTriangleMeshShape.cpp.obj,4342
 cvt.obj,4333
+res_textureset.cpp.obj,4332
 udp.c.obj,4314
 lj_opt_narrow.c.obj,4251
 resource_archive.cpp.obj,4245
@@ -388,10 +388,10 @@ log10_256_lead_tail_table.obj,4120
 gamesys_ddf.pb.cc.obj,4096
 write.obj,4091
 b2CollidePolygon.cpp.obj,4089
+gamesys_resource.cpp.obj,4084
 * Linker *,4081
 btDefaultCollisionConfiguration.cpp.obj,4074
 ecdsa.c.obj,4070
-gamesys_resource.cpp.obj,4064
 lj_lib.c.obj,4059
 btContinuousConvexCollision.cpp.obj,4029
 btPoint2PointConstraint.cpp.obj,4017
@@ -436,14 +436,14 @@ backtrace_win32.cpp.obj,3428
 lib_os.c.obj,3388
 ssl_debug_helpers_generated.c.obj,3382
 platform_window_glfw3_win32.cpp.obj,3363
+res_compute.cpp.obj,3322
 pk_wrap.c.obj,3318
+gamesys_context.cpp.obj,3314
 asn1write.c.obj,3309
-res_compute.cpp.obj,3295
 crash.cpp.obj,3290
 btCapsuleShape.cpp.obj,3289
 debug.c.obj,3262
 res_collision_object_box2d.cpp.obj,3253
-res_render_prototype.cpp.obj,3252
 mbrtowc.obj,3241
 res_sound_data.cpp.obj,3228
 pkcs5.c.obj,3227
@@ -459,6 +459,7 @@ btHinge2Constraint.cpp.obj,3118
 getqloc_downlevel.obj,3114
 sys.cpp.obj,3113
 script_module.cpp.obj,3111
+res_render_prototype.cpp.obj,3102
 liveupdate_ddf.cpp.obj,3097
 argv_parsing.obj,3081
 btGeometryUtil.cpp.obj,3078
@@ -554,7 +555,6 @@ label_ddf.pb.cc.obj,2024
 crypt.cpp.obj,2012
 res_particlefx.cpp.obj,1997
 script_sprite.cpp.obj,1997
-gamesys_context.cpp.obj,1983
 wcstombs.obj,1951
 geometry.cpp.obj,1948
 localtime.obj,1932
@@ -591,9 +591,9 @@ cos.obj,1626
 exit.obj,1624
 sin.obj,1618
 btGjkConvexCast.cpp.obj,1600
+resource_type.cpp.obj,1597
 _flsbuf.obj,1594
 lj_func.c.obj,1594
-resource_type.cpp.obj,1594
 render_execution.cpp.obj,1566
 provider_file.cpp.obj,1524
 btTetrahedronShape.cpp.obj,1512
@@ -696,7 +696,7 @@ data_payload.cpp.obj,958
 psa_util_internal.c.obj,950
 null_monitor.obj,949
 dup2.obj,946
-render_frame.cpp.obj,945
+render_frame.cpp.obj,944
 ungetwc.obj,941
 frexp.obj,938
 float-to-int16.c.obj,937
