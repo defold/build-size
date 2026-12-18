@@ -1,19 +1,19 @@
 groups,filesize
-dmGameSystem,718177
-[section .rodata],604555
+dmGameSystem,718921
+[section .rodata],604811
 dmGraphics,275337
 _mbedtls_* (library),260655
-dmRender,186368
-dmGameObject,171366
-dmScript,152028
-dmGui,147142
+dmRender,189777
+dmGameObject,171406
+dmScript,152899
+dmGui,147228
 basist,137758
-dmSound,132894
-[section .text],99445
+dmSound,133086
+[section .text],99506
 dmHashTable<>,65939
 dmParticle,58846
 dmResource,55124
-dmPhysics,52475
+dmPhysics,52479
 dmRig,47539
 _cf_* (library),45080
 _asm_* (library),43625
@@ -33,7 +33,7 @@ btGeneric6DofSpring2Constraint,23727
 _lua_* (library),22581
 _libnogg_* (library),22163
 btQuantizedBvh,21225
-_GLOBAL_* (library),20791
+_GLOBAL_* (library),20799
 dmDDF,18978
 _load_* (library),18465
 dmJson,18021
@@ -1030,6 +1030,7 @@ CancelJobInternal(),426
 ConfigFileGetFloat,426
 _index_* (library),426
 ctoknames,424
+GetGlyphUnpaddedBounds(),423
 b2AABB,423
 socket_recvfrom,423
 socket_sendto,422
@@ -1136,7 +1137,6 @@ _glfwSetWindowAspectRatioWayland,376
 _select_* (library),376
 keyboardHandleModifiers,376
 seatHandleCapabilities,376
-GetGlyphUnpaddedBounds(),374
 create_handle,374
 meth_receive,374
 gc_finalize,373
@@ -2904,6 +2904,7 @@ stbi__compute_huffman_codes(),19
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
+[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
 [section .eh_frame_hdr],12
@@ -2926,7 +2927,6 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
-[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
 [LOAD #4 [RW]],4
@@ -2983,7 +2983,7 @@ ComponentTypeLight237,0
 ComponentTypeMesh1201,0
 ComponentTypeParticleFX1250,0
 ComponentTypeScript66,0
-ComponentTypeSound601,0
+ComponentTypeSound700,0
 ComponentTypeTileMap1065,0
 FSb,0
 FT0,0

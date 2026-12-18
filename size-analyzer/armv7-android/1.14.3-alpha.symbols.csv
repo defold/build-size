@@ -1,6 +1,6 @@
 symbol_path,vmsize,filesize
 [section .debug_info] ▸ basisu_transcoder.cpp ▸ [section .debug_info],0,224313
-[section .debug_info] ▸ engine/gui/src/gui.cpp ▸ [section .debug_info],0,142291
+[section .debug_info] ▸ engine/gui/src/gui.cpp ▸ [section .debug_info],0,142293
 [section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_info],0,141829
 [section .debug_info] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_info],0,136489
 [section .debug_info] ▸ cxa_demangle.cpp ▸ [section .debug_info],0,115602
@@ -49,7 +49,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/render/src/render/render_script.cpp ▸ [section .debug_info],0,38665
 [section .debug_info] ▸ engine/resource/src/resource_preloader.cpp ▸ [section .debug_info],0,38632
 [section .debug_info] ▸ btRigidBody.cpp ▸ [section .debug_info],0,38500
-[section .debug_info] ▸ engine/sound/src/sound.cpp ▸ [section .debug_info],0,37508
+[section .debug_info] ▸ engine/sound/src/sound.cpp ▸ [section .debug_info],0,37701
 [section .debug_info] ▸ engine/gamesys/src/gamesys/components/comp_tilegrid.cpp ▸ [section .debug_info],0,37481
 [section .debug_info] ▸ engine/datastore/src/data_field.cpp ▸ [section .debug_info],0,36389
 [section .debug_info] ▸ engine/physics/src/physics/debug_draw_3d.cpp ▸ [section .debug_info],0,36341
@@ -62,11 +62,11 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/dlib/src/mbedtls/library/ssl_tls.c ▸ [section .debug_info],0,32628
 [section .debug_info] ▸ engine/engine/src/engine.cpp ▸ [section .debug_info],0,31986
 [section .debug_info] ▸ engine/font/src/text_layout_legacy.cpp ▸ [section .debug_info],0,31193
+[section .debug_info] ▸ engine/script/src/script.cpp ▸ [section .debug_info],0,30919
 [section .debug_info] ▸ engine/dlib/src/dlib/hash.cpp ▸ [section .debug_info],0,30815
 [section .debug_info] ▸ engine/gamesys/src/gamesys/resources/res_font.cpp ▸ [section .debug_info],0,30767
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_world_v2.cpp ▸ [section .debug_info],0,30136
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_shape.cpp ▸ [section .debug_info],0,29994
-[section .debug_info] ▸ engine/script/src/script.cpp ▸ [section .debug_info],0,29592
 [section .debug_info] ▸ engine/font/src/font_vector_paint.cpp ▸ [section .debug_info],0,29576
 [section .debug_info] ▸ engine/font/src/truetype/font_truetype.cpp ▸ [section .debug_info],0,29457
 [section .debug_info] ▸ engine/dlib/src/dlib/sys_android.cpp ▸ [section .debug_info],0,29455
@@ -74,11 +74,11 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ btAxisSweep3.cpp ▸ [section .debug_info],0,29409
 [section .debug_info] ▸ engine/sound/src/devices/device_opensl.cpp ▸ [section .debug_info],0,29139
 [section .debug_info] ▸ btConvexPolyhedron.cpp ▸ [section .debug_info],0,28820
-[section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_info],0,28615
+[section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_info],0,28630
 [section .debug_info] ▸ b2World.cpp ▸ [section .debug_info],0,28608
 [section .debug_info] ▸ engine/render/src/render/font/font_renderer.cpp ▸ [section .debug_info],0,28601
 [section .debug_info] ▸ engine/gamesys/src/gamesys/resources/res_gui.cpp ▸ [section .debug_info],0,28355
-[section .debug_info] ▸ engine/font/src/render/layout_vertex.cpp ▸ [section .debug_info],0,28216
+[section .debug_info] ▸ engine/font/src/render/layout_vertex.cpp ▸ [section .debug_info],0,28248
 [section .debug_info] ▸ btPolyhedralConvexShape.cpp ▸ [section .debug_info],0,28174
 [section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan_swap_chain.cpp ▸ [section .debug_info],0,28173
 [section .debug_info] ▸ btConvexConcaveCollisionAlgorithm.cpp ▸ [section .debug_info],0,27894
@@ -90,6 +90,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/font/src/font_sdf.cpp ▸ [section .debug_info],0,26183
 [section .debug_info] ▸ btGImpactQuantizedBvh.cpp ▸ [section .debug_info],0,25569
 [section .debug_info] ▸ btGjkEpa2.cpp ▸ [section .debug_info],0,25358
+[section .debug_info] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_info],0,25321
 [section .debug_info] ▸ engine/sound/src/dsp/sound_dsp_simd128.cpp ▸ [section .debug_info],0,24942
 [section .debug_info] ▸ btDbvtBroadphase.cpp ▸ [section .debug_info],0,24610
 [section .debug_info] ▸ btDbvt.cpp ▸ [section .debug_info],0,24489
@@ -106,7 +107,6 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ btSliderConstraint.cpp ▸ [section .debug_info],0,22878
 [section .debug_info] ▸ engine/platform/src/native/android/android_init.c ▸ [section .debug_info],0,22659
 [section .debug_info] ▸ engine/sound/src/sound_android.cpp ▸ [section .debug_info],0,22581
-[section .debug_info] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_info],0,22551
 [section .debug_info] ▸ engine/render/src/render/program_utils.cpp ▸ [section .debug_info],0,22357
 [section .debug_info] ▸ engine/render/src/render/light.cpp ▸ [section .debug_info],0,22356
 [section .debug_info] ▸ engine/dlib/src/dlib/android.cpp ▸ [section .debug_info],0,22063
@@ -131,6 +131,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/render/src/render/renderitem.cpp ▸ [section .debug_info],0,18902
 [section .debug_info] ▸ b2PrismaticJoint.cpp ▸ [section .debug_info],0,18591
 [section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan_context.cpp ▸ [section .debug_info],0,18421
+[section .debug_info] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_info],0,18377
 [section .debug_info] ▸ engine/graphics/src/vulkan/android/graphics_vulkan_android.cpp ▸ [section .debug_info],0,18344
 [section .debug_info] ▸ engine/platform/src/native/android/android_util.c ▸ [section .debug_info],0,18311
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_fixture_v2.cpp ▸ [section .debug_info],0,18269
@@ -146,7 +147,6 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ btConvexPlaneCollisionAlgorithm.cpp ▸ [section .debug_info],0,17394
 [section .debug_info] ▸ engine/platform/src/native/android/android_joystick.c ▸ [section .debug_info],0,17391
 [section .debug_info] ▸ engine/dlib/src/mbedtls/library/ssl_tls13_keys.c ▸ [section .debug_info],0,17368
-[section .debug_info] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_info],0,17249
 [section .debug_info] ▸ btBvhTriangleMeshShape.cpp ▸ [section .debug_info],0,17100
 [section .debug_info] ▸ engine/script/src/script_timer.cpp ▸ [section .debug_info],0,16792
 [section .debug_info] ▸ engine/resource/src/resource_mounts.cpp ▸ [section .debug_info],0,16788
@@ -189,7 +189,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ b2WeldJoint.cpp ▸ [section .debug_info],0,13946
 [section .debug_info] ▸ lib_string.c ▸ [section .debug_info],0,13916
 [section .debug_info] ▸ btUniversalConstraint.cpp ▸ [section .debug_info],0,13866
-[section .debug_info] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_info],0,13761
+[section .debug_info] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_info],0,13778
 [section .debug_info] ▸ b2TimeOfImpact.cpp ▸ [section .debug_info],0,13750
 [section .debug_info] ▸ b2GearJoint.cpp ▸ [section .debug_info],0,13727
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_model.cpp ▸ [section .debug_info],0,13715
@@ -372,7 +372,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/font/src/font_outline.cpp ▸ [section .debug_info],0,6478
 [section .debug_info] ▸ engine/gameobject/src/gameobject/res_script.cpp ▸ [section .debug_info],0,6428
 [section .debug_info] ▸ cxa_personality.cpp ▸ [section .debug_info],0,6384
-[section .debug_info] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_info],0,6263
+[section .debug_info] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_info],0,6268
 [section .debug_info] ▸ engine/ddf/src/ddf/ddf_message.cpp ▸ [section .debug_info],0,6201
 [section .debug_info] ▸ engine/gamesys/src/gamesys/gamesys_resource.cpp ▸ [section .debug_info],0,6189
 [section .debug_info] ▸ engine/hid/src/native/hid_gamepad_driver_platform.cpp ▸ [section .debug_info],0,6156
@@ -443,6 +443,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/gamesys/build/armv7-android/gamesys/tile_ddf.pb.cc ▸ [section .debug_info],0,4282
 [section .debug_info] ▸ engine/resource/src/mount/mount_android.cpp ▸ [section .debug_info],0,4273
 [section .debug_info] ▸ engine/render/build/armv7-android/render/material_ddf.cpp ▸ [section .debug_info],0,4256
+[section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_info],0,4219
 [section .debug_info] ▸ engine/sound/src/dsp/sound_dsp_scalar.cpp ▸ [section .debug_info],0,4197
 [section .debug_info] ▸ btGjkEpaPenetrationDepthSolver.cpp ▸ [section .debug_info],0,4172
 [section .debug_info] ▸ engine/gamesys/src/gamesys/resources/res_render_script.cpp ▸ [section .debug_info],0,4160
@@ -459,7 +460,6 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/dlib/src/dlib/socket.cpp ▸ [section .debug_info],0,3975
 [section .debug_info] ▸ lib_package.c ▸ [section .debug_info],0,3973
 [section .debug_info] ▸ wcstox.cpp ▸ [section .debug_info],0,3961
-[section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_info],0,3956
 [section .debug_info] ▸ charconv.cpp ▸ [section .debug_info],0,3940
 [section .debug_info] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/psa_crypto_aead.c ▸ [section .debug_info],0,3862
 [section .debug_info] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/extras/pk_wrap.c ▸ [section .debug_info],0,3840
@@ -675,7 +675,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ lj_mcode.c ▸ [section .debug_info],0,86
 [section .debug_info] ▸ engine/platform/src/native/enable.c ▸ [section .debug_info],0,81
 [section .debug_info] ▸ engine/engine/build/armv7-android/__exported_symbols_dmengine_release.cpp ▸ [section .debug_info],0,57
-[section .debug_loc] ▸ [section .debug_loc] ▸ [section .debug_loc],0,4943087
+[section .debug_loc] ▸ [section .debug_loc] ▸ [section .debug_loc],0,4947997
 [section .debug_loc] ▸ cxa_demangle.cpp ▸ [section .debug_loc],0,54754
 [section .debug_loc] ▸ string.cpp ▸ [section .debug_loc],0,49126
 [section .debug_loc] ▸ algorithm.cpp ▸ [section .debug_loc],0,42872
@@ -698,7 +698,7 @@ symbol_path,vmsize,filesize
 [section .debug_loc] ▸ locale.cpp ▸ [section .debug_loc],0,260
 [section .debug_loc] ▸ abort_message.cpp ▸ [section .debug_loc],0,61
 [section .debug_line] ▸ basisu_transcoder.cpp ▸ [section .debug_line],0,107251
-[section .debug_line] ▸ engine/gui/src/gui.cpp ▸ [section .debug_line],0,67708
+[section .debug_line] ▸ engine/gui/src/gui.cpp ▸ [section .debug_line],0,67738
 [section .debug_line] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_line],0,66716
 [section .debug_line] ▸ lz4hc.c ▸ [section .debug_line],0,53458
 [section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_line],0,52253
@@ -730,7 +730,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ btQuantizedBvh.cpp ▸ [section .debug_line],0,22010
 [section .debug_line] ▸ engine/font/src/text_layout.cpp ▸ [section .debug_line],0,21523
 [section .debug_line] ▸ engine/graphics/src/graphics.cpp ▸ [section .debug_line],0,21506
-[section .debug_line] ▸ engine/sound/src/sound.cpp ▸ [section .debug_line],0,20617
+[section .debug_line] ▸ engine/sound/src/sound.cpp ▸ [section .debug_line],0,20199
 [section .debug_line] ▸ engine/physics/src/physics/box2d_defold/box2d_defold_physics.cpp ▸ [section .debug_line],0,19471
 [section .debug_line] ▸ engine/input/src/input.cpp ▸ [section .debug_line],0,19039
 [section .debug_line] ▸ engine/resource/src/resource_preloader.cpp ▸ [section .debug_line],0,19000
@@ -751,17 +751,17 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/render/src/render/render_script.cpp ▸ [section .debug_line],0,15458
 [section .debug_line] ▸ btGeneric6DofSpring2Constraint.cpp ▸ [section .debug_line],0,15445
 [section .debug_line] ▸ lj_api.c ▸ [section .debug_line],0,14725
-[section .debug_line] ▸ engine/font/src/render/layout_vertex.cpp ▸ [section .debug_line],0,14544
+[section .debug_line] ▸ engine/script/src/script.cpp ▸ [section .debug_line],0,14599
+[section .debug_line] ▸ engine/font/src/render/layout_vertex.cpp ▸ [section .debug_line],0,14565
 [section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_collision_object.cpp ▸ [section .debug_line],0,14429
 [section .debug_line] ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ [section .debug_line],0,14420
 [section .debug_line] ▸ engine/render/src/render/material.cpp ▸ [section .debug_line],0,14330
 [section .debug_line] ▸ engine/font/src/text_layout_markup.cpp ▸ [section .debug_line],0,14300
 [section .debug_line] ▸ btRigidBody.cpp ▸ [section .debug_line],0,14273
 [section .debug_line] ▸ engine/font/src/truetype/font_truetype.cpp ▸ [section .debug_line],0,14242
-[section .debug_line] ▸ engine/script/src/script.cpp ▸ [section .debug_line],0,14086
 [section .debug_line] ▸ btGeneric6DofConstraint.cpp ▸ [section .debug_line],0,13607
+[section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_line],0,13300
 [section .debug_line] ▸ btAxisSweep3.cpp ▸ [section .debug_line],0,13297
-[section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_line],0,13294
 [section .debug_line] ▸ engine/gameobject/src/gameobject/comp_anim.cpp ▸ [section .debug_line],0,13288
 [section .debug_line] ▸ b2World.cpp ▸ [section .debug_line],0,13258
 [section .debug_line] ▸ engine/font/src/font_sdf.cpp ▸ [section .debug_line],0,13256
@@ -783,6 +783,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ btHeightfieldTerrainShape.cpp ▸ [section .debug_line],0,10986
 [section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan_device.cpp ▸ [section .debug_line],0,10767
 [section .debug_line] ▸ btGImpactShape.cpp ▸ [section .debug_line],0,10689
+[section .debug_line] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_line],0,10647
 [section .debug_line] ▸ btGjkPairDetector.cpp ▸ [section .debug_line],0,10256
 [section .debug_line] ▸ btSliderConstraint.cpp ▸ [section .debug_line],0,10224
 [section .debug_line] ▸ btCompoundShape.cpp ▸ [section .debug_line],0,9883
@@ -798,7 +799,6 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/build/armv7-android/_deps/nogg-145b19612752/src/decode/decode.c ▸ [section .debug_line],0,8787
 [section .debug_line] ▸ engine/sound/src/dsp/sound_dsp_simd128.cpp ▸ [section .debug_line],0,8697
 [section .debug_line] ▸ btDbvt.cpp ▸ [section .debug_line],0,8620
-[section .debug_line] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_line],0,8619
 [section .debug_line] ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ [section .debug_line],0,8617
 [section .debug_line] ▸ btConvexPolyhedron.cpp ▸ [section .debug_line],0,8605
 [section .debug_line] ▸ b2PrismaticJoint.cpp ▸ [section .debug_line],0,8519
@@ -823,6 +823,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/rsa.c ▸ [section .debug_line],0,7738
 [section .debug_line] ▸ btPolyhedralConvexShape.cpp ▸ [section .debug_line],0,7698
 [section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_buffer.cpp ▸ [section .debug_line],0,7685
+[section .debug_line] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_line],0,7678
 [section .debug_line] ▸ engine/platform/src/native/android/android_init.c ▸ [section .debug_line],0,7564
 [section .debug_line] ▸ engine/dlib/src/dlib/http/http_service.cpp ▸ [section .debug_line],0,7539
 [section .debug_line] ▸ engine/dlib/src/dlib/http_cache.cpp ▸ [section .debug_line],0,7524
@@ -833,7 +834,6 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/dlib/src/mbedtls/library/ssl_tls12_client.c ▸ [section .debug_line],0,7211
 [section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d.cpp ▸ [section .debug_line],0,7180
 [section .debug_line] ▸ engine/render/src/render/light.cpp ▸ [section .debug_line],0,7170
-[section .debug_line] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_line],0,7148
 [section .debug_line] ▸ lib_ffi.c ▸ [section .debug_line],0,7140
 [section .debug_line] ▸ b2GearJoint.cpp ▸ [section .debug_line],0,7124
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/bignum_core.c ▸ [section .debug_line],0,7123
@@ -841,7 +841,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/gamesys/src/gamesys/components/comp_collection_proxy.cpp ▸ [section .debug_line],0,7108
 [section .debug_line] ▸ btPolyhedralContactClipping.cpp ▸ [section .debug_line],0,7006
 [section .debug_line] ▸ engine/render/src/render/program_utils.cpp ▸ [section .debug_line],0,6972
-[section .debug_line] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_line],0,6877
+[section .debug_line] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_line],0,6917
 [section .debug_line] ▸ b2RevoluteJoint.cpp ▸ [section .debug_line],0,6849
 [section .debug_line] ▸ engine/dlib/src/mbedtls/library/ssl_tls13_keys.c ▸ [section .debug_line],0,6780
 [section .debug_line] ▸ btConvexShape.cpp ▸ [section .debug_line],0,6671
@@ -902,7 +902,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/physics/src/physics/box2d_defold/box2d_defold_debug_draw.cpp ▸ [section .debug_line],0,5250
 [section .debug_line] ▸ engine/dlib/src/dlib/connection_pool.cpp ▸ [section .debug_line],0,5242
 [section .debug_line] ▸ lj_ctype.c ▸ [section .debug_line],0,5240
-[section .debug_line] ▸ engine/sound/src/devices/device_opensl.cpp ▸ [section .debug_line],0,5229
+[section .debug_line] ▸ engine/sound/src/devices/device_opensl.cpp ▸ [section .debug_line],0,5232
 [section .debug_line] ▸ engine/platform/src/native/android/android_joystick.c ▸ [section .debug_line],0,5207
 [section .debug_line] ▸ b2Fixture.cpp ▸ [section .debug_line],0,5157
 [section .debug_line] ▸ engine/render/src/render/render_frame_queue.cpp ▸ [section .debug_line],0,5155
@@ -1035,6 +1035,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/ccm.c ▸ [section .debug_line],0,3219
 [section .debug_line] ▸ engine/sound/src/decoders/decoder_vorbis.cpp ▸ [section .debug_line],0,3219
 [section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_compute.cpp ▸ [section .debug_line],0,3214
+[section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_line],0,3214
 [section .debug_line] ▸ stdlib_stdexcept.cpp ▸ [section .debug_line],0,3213
 [section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_tilemap.cpp ▸ [section .debug_line],0,3200
 [section .debug_line] ▸ engine/gamesys/src/gamesys/resources/res_collection_factory.cpp ▸ [section .debug_line],0,3196
@@ -1055,7 +1056,6 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ btBoxBoxCollisionAlgorithm.cpp ▸ [section .debug_line],0,3054
 [section .debug_line] ▸ lj_strscan.c ▸ [section .debug_line],0,3048
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/psa_crypto_mac.c ▸ [section .debug_line],0,3042
-[section .debug_line] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_line],0,3035
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/psa_crypto_cipher.c ▸ [section .debug_line],0,3028
 [section .debug_line] ▸ engine/datastore/src/data_struct.cpp ▸ [section .debug_line],0,3023
 [section .debug_line] ▸ btSubSimplexConvexCast.cpp ▸ [section .debug_line],0,3014
@@ -1198,7 +1198,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/resource/src/providers/provider_file.cpp ▸ [section .debug_line],0,1772
 [section .debug_line] ▸ engine/hid/src/hid_guid.cpp ▸ [section .debug_line],0,1769
 [section .debug_line] ▸ engine/platform/src/platform_app_android.cpp ▸ [section .debug_line],0,1769
-[section .debug_line] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_line],0,1741
+[section .debug_line] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_line],0,1758
 [section .debug_line] ▸ engine/dlib/src/dlib/crypt_mbedtls.cpp ▸ [section .debug_line],0,1737
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/chachapoly.c ▸ [section .debug_line],0,1725
 [section .debug_line] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/core/psa_util.c ▸ [section .debug_line],0,1720
@@ -1376,20 +1376,20 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_str],0,158959
 [section .debug_str] ▸ basisu_transcoder.cpp ▸ [section .debug_str],0,123677
 [section .debug_str] ▸ cxa_demangle.cpp ▸ [section .debug_str],0,117038
-[section .debug_str] ▸ [section .debug_str] ▸ [section .debug_str],0,86513
+[section .debug_str] ▸ [section .debug_str] ▸ [section .debug_str],0,86580
 [section .debug_str] ▸ engine/render/src/render/render.cpp ▸ [section .debug_str],0,63211
 [section .debug_str] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_str],0,58024
 [section .debug_str] ▸ string.cpp ▸ [section .debug_str],0,49999
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_gui.cpp ▸ [section .debug_str],0,43215
 [section .debug_str] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_str],0,41647
-[section .debug_str] ▸ engine/gui/src/gui.cpp ▸ [section .debug_str],0,40946
+[section .debug_str] ▸ engine/gui/src/gui.cpp ▸ [section .debug_str],0,40950
 [section .debug_str] ▸ engine/physics/src/physics/physics_3d.cpp ▸ [section .debug_str],0,40599
 [section .debug_str] ▸ engine/graphics/src/graphics.cpp ▸ [section .debug_str],0,31697
-[section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_model.cpp ▸ [section .debug_str],0,30827
+[section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_model.cpp ▸ [section .debug_str],0,30791
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_sprite.cpp ▸ [section .debug_str],0,27782
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_world.cpp ▸ [section .debug_str],0,26316
 [section .debug_str] ▸ engine/engine/src/engine.cpp ▸ [section .debug_str],0,25695
-[section .debug_str] ▸ engine/particle/src/particle.cpp ▸ [section .debug_str],0,25077
+[section .debug_str] ▸ engine/particle/src/particle.cpp ▸ [section .debug_str],0,25067
 [section .debug_str] ▸ engine/rig/src/rig.cpp ▸ [section .debug_str],0,24133
 [section .debug_str] ▸ btDiscreteDynamicsWorld.cpp ▸ [section .debug_str],0,23228
 [section .debug_str] ▸ engine/datastore/src/data.cpp ▸ [section .debug_str],0,23124
@@ -1408,11 +1408,11 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_particlefx.cpp ▸ [section .debug_str],0,16434
 [section .debug_str] ▸ engine/render/src/render/font/fontmap.cpp ▸ [section .debug_str],0,16264
 [section .debug_str] ▸ btConvexHullComputer.cpp ▸ [section .debug_str],0,16075
-[section .debug_str] ▸ engine/sound/src/sound.cpp ▸ [section .debug_str],0,15765
+[section .debug_str] ▸ engine/sound/src/sound.cpp ▸ [section .debug_str],0,15864
+[section .debug_str] ▸ engine/script/src/script.cpp ▸ [section .debug_str],0,15544
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_font.cpp ▸ [section .debug_str],0,15328
 [section .debug_str] ▸ engine/resource/src/resource_preloader.cpp ▸ [section .debug_str],0,14879
 [section .debug_str] ▸ btAxisSweep3.cpp ▸ [section .debug_str],0,14805
-[section .debug_str] ▸ engine/script/src/script.cpp ▸ [section .debug_str],0,14729
 [section .debug_str] ▸ engine/gameobject/src/gameobject/comp_anim.cpp ▸ [section .debug_str],0,14357
 [section .debug_str] ▸ engine/font/src/text_layout_legacy.cpp ▸ [section .debug_str],0,14345
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_collision_object.cpp ▸ [section .debug_str],0,14281
@@ -1433,13 +1433,13 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_model.cpp ▸ [section .debug_str],0,10758
 [section .debug_str] ▸ engine/gui/src/gui_script.cpp ▸ [section .debug_str],0,10721
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_tilegrid.cpp ▸ [section .debug_str],0,10720
-[section .debug_str] ▸ engine/dlib/src/dlib/image.cpp ▸ [section .debug_str],0,10708
+[section .debug_str] ▸ engine/dlib/src/dlib/image.cpp ▸ [section .debug_str],0,10703
+[section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_str],0,10331
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/script_physics.cpp ▸ [section .debug_str],0,10051
 [section .debug_str] ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ [section .debug_str],0,9814
 [section .debug_str] ▸ btDbvtBroadphase.cpp ▸ [section .debug_str],0,9645
 [section .debug_str] ▸ btConeTwistConstraint.cpp ▸ [section .debug_str],0,9633
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ [section .debug_str],0,9614
-[section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_str],0,9597
 [section .debug_str] ▸ engine/platform/src/native/android/android_init.c ▸ [section .debug_str],0,9597
 [section .debug_str] ▸ engine/script/src/script_timer.cpp ▸ [section .debug_str],0,9550
 [section .debug_str] ▸ btGImpactCollisionAlgorithm.cpp ▸ [section .debug_str],0,9490
@@ -1451,7 +1451,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/script/src/script_vmath.cpp ▸ [section .debug_str],0,8814
 [section .debug_str] ▸ engine/gamesys/src/gamesys/gamesys_private.cpp ▸ [section .debug_str],0,8791
 [section .debug_str] ▸ btOverlappingPairCache.cpp ▸ [section .debug_str],0,8776
-[section .debug_str] ▸ engine/datastore/src/data_field.cpp ▸ [section .debug_str],0,8342
+[section .debug_str] ▸ engine/datastore/src/data_field.cpp ▸ [section .debug_str],0,8334
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d.cpp ▸ [section .debug_str],0,8127
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_world_v2.cpp ▸ [section .debug_str],0,8061
 [section .debug_str] ▸ btConvexPolyhedron.cpp ▸ [section .debug_str],0,7998
@@ -1510,7 +1510,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/extension/src/extension.cpp ▸ [section .debug_str],0,4624
 [section .debug_str] ▸ engine/hid/src/native/hid_gamepad_driver_platform.cpp ▸ [section .debug_str],0,4622
 [section .debug_str] ▸ engine/font/src/text_layout_markup.cpp ▸ [section .debug_str],0,4526
-[section .debug_str] ▸ engine/sound/src/devices/device_opensl.cpp ▸ [section .debug_str],0,4456
+[section .debug_str] ▸ engine/sound/src/devices/device_opensl.cpp ▸ [section .debug_str],0,4439
 [section .debug_str] ▸ engine/dlib/src/dlib/buffer.cpp ▸ [section .debug_str],0,4428
 [section .debug_str] ▸ btCompoundCollisionAlgorithm.cpp ▸ [section .debug_str],0,4392
 [section .debug_str] ▸ btCompoundCompoundCollisionAlgorithm.cpp ▸ [section .debug_str],0,4364
@@ -1543,7 +1543,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/datastore/src/data_struct.cpp ▸ [section .debug_str],0,3580
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_shader_program.cpp ▸ [section .debug_str],0,3535
 [section .debug_str] ▸ engine/sound/src/dsp/sound_dsp_simd128.cpp ▸ [section .debug_str],0,3528
-[section .debug_str] ▸ engine/font/src/font_vector_paint.cpp ▸ [section .debug_str],0,3519
+[section .debug_str] ▸ engine/font/src/font_vector_paint.cpp ▸ [section .debug_str],0,3517
 [section .debug_str] ▸ engine/script/src/script_sys.cpp ▸ [section .debug_str],0,3438
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_light.cpp ▸ [section .debug_str],0,3375
 [section .debug_str] ▸ engine/dlib/src/mbedtls/library/debug.c ▸ [section .debug_str],0,3374
@@ -1562,6 +1562,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ btCollisionObject.cpp ▸ [section .debug_str],0,3112
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_particlefx.cpp ▸ [section .debug_str],0,3085
 [section .debug_str] ▸ engine/render/src/render/render_command.cpp ▸ [section .debug_str],0,3083
+[section .debug_str] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_str],0,3052
 [section .debug_str] ▸ engine/render/src/render/render_frame_queue.cpp ▸ [section .debug_str],0,3038
 [section .debug_str] ▸ engine/font/src/font_outline.cpp ▸ [section .debug_str],0,3014
 [section .debug_str] ▸ engine/resource/src/resource_archive.cpp ▸ [section .debug_str],0,3012
@@ -1573,7 +1574,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/render/src/render/camera.cpp ▸ [section .debug_str],0,2891
 [section .debug_str] ▸ cxa_exception.cpp ▸ [section .debug_str],0,2888
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_fixture_v2.cpp ▸ [section .debug_str],0,2840
-[section .debug_str] ▸ engine/script/src/script_json_decode.cpp ▸ [section .debug_str],0,2835
+[section .debug_str] ▸ engine/script/src/script_json_decode.cpp ▸ [section .debug_str],0,2824
 [section .debug_str] ▸ engine/dlib/src/dlib/socket_android.cpp ▸ [section .debug_str],0,2806
 [section .debug_str] ▸ engine/resource/build/armv7-android/resource/liveupdate_ddf.cpp ▸ [section .debug_str],0,2799
 [section .debug_str] ▸ engine/render/src/render/render_script_camera.cpp ▸ [section .debug_str],0,2781
@@ -1584,7 +1585,6 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/physics/src/physics/debug_draw_3d.cpp ▸ [section .debug_str],0,2692
 [section .debug_str] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_str],0,2669
 [section .debug_str] ▸ engine/dlib/src/dlib/socket.cpp ▸ [section .debug_str],0,2658
-[section .debug_str] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_str],0,2646
 [section .debug_str] ▸ engine/dlib/src/dlib/http/http.cpp ▸ [section .debug_str],0,2640
 [section .debug_str] ▸ engine/gamesys/src/gamesys/component_render_state.cpp ▸ [section .debug_str],0,2635
 [section .debug_str] ▸ engine/platform/src/native/android/android_joystick.c ▸ [section .debug_str],0,2629
@@ -1660,7 +1660,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/dlib/src/mbedtls/library/ssl_tls13_generic.c ▸ [section .debug_str],0,1660
 [section .debug_str] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/bignum_core.c ▸ [section .debug_str],0,1658
 [section .debug_str] ▸ engine/dlib/src/mbedtls/library/x509.c ▸ [section .debug_str],0,1649
-[section .debug_str] ▸ b2ContactSolver.cpp ▸ [section .debug_str],0,1630
+[section .debug_str] ▸ b2ContactSolver.cpp ▸ [section .debug_str],0,1628
 [section .debug_str] ▸ engine/platform/src/window.cpp ▸ [section .debug_str],0,1624
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_collection_factory.cpp ▸ [section .debug_str],0,1619
 [section .debug_str] ▸ engine/gamesys/build/armv7-android/gamesys/collectionproxy_ddf.pb.cc ▸ [section .debug_str],0,1587
@@ -1682,9 +1682,9 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_tilegrid.cpp ▸ [section .debug_str],0,1456
 [section .debug_str] ▸ b2Contact.cpp ▸ [section .debug_str],0,1440
 [section .debug_str] ▸ engine/engine/src/engine_main.cpp ▸ [section .debug_str],0,1435
+[section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_str],0,1431
 [section .debug_str] ▸ engine/resource/src/mount/mount_android.cpp ▸ [section .debug_str],0,1410
 [section .debug_str] ▸ engine/platform/src/platform_window_android.cpp ▸ [section .debug_str],0,1392
-[section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_str],0,1361
 [section .debug_str] ▸ engine/gamesys/src/gamesys/scripts/script_tilemap.cpp ▸ [section .debug_str],0,1345
 [section .debug_str] ▸ b2Body.cpp ▸ [section .debug_str],0,1337
 [section .debug_str] ▸ engine/render/build/armv7-android/render/render_target_ddf.cpp ▸ [section .debug_str],0,1333
@@ -1796,10 +1796,10 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/gamesys/build/armv7-android/dlib/http_ddf.pb.cc ▸ [section .debug_str],0,800
 [section .debug_str] ▸ b2DistanceJoint.cpp ▸ [section .debug_str],0,795
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_collection_proxy.cpp ▸ [section .debug_str],0,790
-[section .debug_str] ▸ engine/font/src/render/glyph_gen.cpp ▸ [section .debug_str],0,789
 [section .debug_str] ▸ engine/dlib/src/dlib/sys.cpp ▸ [section .debug_str],0,788
 [section .debug_str] ▸ engine/liveupdate/src/script_liveupdate.cpp ▸ [section .debug_str],0,788
 [section .debug_str] ▸ lib_io.c ▸ [section .debug_str],0,785
+[section .debug_str] ▸ engine/font/src/render/glyph_gen.cpp ▸ [section .debug_str],0,782
 [section .debug_str] ▸ engine/gamesys/build/armv7-android/gamesys/sound_ddf.pb.cc ▸ [section .debug_str],0,779
 [section .debug_str] ▸ engine/datastore/src/data_storage.cpp ▸ [section .debug_str],0,775
 [section .debug_str] ▸ engine/gamesys/src/gamesys/resources/res_animationset.cpp ▸ [section .debug_str],0,774
@@ -2051,7 +2051,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/script/src/luasocket/io.c ▸ [section .debug_str],0,87
 [section .debug_str] ▸ engine/engine/build/armv7-android/__exported_symbols_dmengine_release.cpp ▸ [section .debug_str],0,82
 [section .debug_str] ▸ lj_vm.S ▸ [section .debug_str],0,54
-[section .debug_ranges] ▸ [section .debug_ranges] ▸ [section .debug_ranges],0,492008
+[section .debug_ranges] ▸ [section .debug_ranges] ▸ [section .debug_ranges],0,492032
 [section .debug_ranges] ▸ btConeTwistConstraint.cpp ▸ [section .debug_ranges],0,31784
 [section .debug_ranges] ▸ btCollisionWorld.cpp ▸ [section .debug_ranges],0,30528
 [section .debug_ranges] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_ranges],0,29232
@@ -2094,6 +2094,7 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ btConvexConcaveCollisionAlgorithm.cpp ▸ [section .debug_ranges],0,6648
 [section .debug_ranges] ▸ btConvexConvexAlgorithm.cpp ▸ [section .debug_ranges],0,6440
 [section .debug_ranges] ▸ engine/sound/src/sound.cpp ▸ [section .debug_ranges],0,6360
+[section .debug_ranges] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_ranges],0,6352
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_joint_v2.cpp ▸ [section .debug_ranges],0,6312
 [section .debug_ranges] ▸ engine/gameobject/src/gameobject/comp_anim.cpp ▸ [section .debug_ranges],0,6176
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/components/comp_particlefx.cpp ▸ [section .debug_ranges],0,6176
@@ -2120,7 +2121,6 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_world_v2.cpp ▸ [section .debug_ranges],0,4480
 [section .debug_ranges] ▸ engine/render/src/render/camera.cpp ▸ [section .debug_ranges],0,4432
 [section .debug_ranges] ▸ b2TimeOfImpact.cpp ▸ [section .debug_ranges],0,4352
-[section .debug_ranges] ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ [section .debug_ranges],0,4248
 [section .debug_ranges] ▸ btHinge2Constraint.cpp ▸ [section .debug_ranges],0,4160
 [section .debug_ranges] ▸ btPersistentManifold.cpp ▸ [section .debug_ranges],0,4136
 [section .debug_ranges] ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ [section .debug_ranges],0,4072
@@ -2131,7 +2131,7 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/dlib/src/zip/zip.c ▸ [section .debug_ranges],0,3784
 [section .debug_ranges] ▸ btVoronoiSimplexSolver.cpp ▸ [section .debug_ranges],0,3768
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_rigid_body.cpp ▸ [section .debug_ranges],0,3704
-[section .debug_ranges] ▸ engine/script/src/script.cpp ▸ [section .debug_ranges],0,3568
+[section .debug_ranges] ▸ engine/script/src/script.cpp ▸ [section .debug_ranges],0,3624
 [section .debug_ranges] ▸ b2PrismaticJoint.cpp ▸ [section .debug_ranges],0,3560
 [section .debug_ranges] ▸ btPolyhedralConvexShape.cpp ▸ [section .debug_ranges],0,3544
 [section .debug_ranges] ▸ btConvexPolyhedron.cpp ▸ [section .debug_ranges],0,3472
@@ -2142,9 +2142,9 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ [section .debug_ranges],0,3160
 [section .debug_ranges] ▸ engine/dlib/src/dlib/jobsystem.cpp ▸ [section .debug_ranges],0,3040
 [section .debug_ranges] ▸ lj_strfmt_num.c ▸ [section .debug_ranges],0,2984
-[section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_ranges],0,2928
 [section .debug_ranges] ▸ engine/render/src/render/material.cpp ▸ [section .debug_ranges],0,2928
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/resources/res_gui.cpp ▸ [section .debug_ranges],0,2920
+[section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ [section .debug_ranges],0,2896
 [section .debug_ranges] ▸ engine/dlib/src/mbedtls/library/ssl_tls13_client.c ▸ [section .debug_ranges],0,2888
 [section .debug_ranges] ▸ btSubSimplexConvexCast.cpp ▸ [section .debug_ranges],0,2872
 [section .debug_ranges] ▸ engine/gameobject/src/gameobject/gameobject_transform.cpp ▸ [section .debug_ranges],0,2840
@@ -2180,10 +2180,10 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ btCompoundShape.cpp ▸ [section .debug_ranges],0,2112
 [section .debug_ranges] ▸ engine/font/src/text_layout_legacy.cpp ▸ [section .debug_ranges],0,2080
 [section .debug_ranges] ▸ engine/engine/src/engine.cpp ▸ [section .debug_ranges],0,2040
+[section .debug_ranges] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_ranges],0,2040
 [section .debug_ranges] ▸ btGImpactShape.cpp ▸ [section .debug_ranges],0,2032
 [section .debug_ranges] ▸ btOverlappingPairCache.cpp ▸ [section .debug_ranges],0,2024
 [section .debug_ranges] ▸ lj_debug.c ▸ [section .debug_ranges],0,2000
-[section .debug_ranges] ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ [section .debug_ranges],0,1992
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/components/comp_private.cpp ▸ [section .debug_ranges],0,1992
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/resources/res_model.cpp ▸ [section .debug_ranges],0,1960
 [section .debug_ranges] ▸ engine/rig/src/rig.cpp ▸ [section .debug_ranges],0,1960
@@ -2345,6 +2345,7 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/dlib/src/dlib/sys_android.cpp ▸ [section .debug_ranges],0,576
 [section .debug_ranges] ▸ engine/graphics/src/vulkan/graphics_vulkan_context.cpp ▸ [section .debug_ranges],0,576
 [section .debug_ranges] ▸ b2Collision.cpp ▸ [section .debug_ranges],0,568
+[section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_ranges],0,560
 [section .debug_ranges] ▸ engine/platform/src/platform_window_native.cpp ▸ [section .debug_ranges],0,536
 [section .debug_ranges] ▸ lib_jit.c ▸ [section .debug_ranges],0,528
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/script_sprite.cpp ▸ [section .debug_ranges],0,512
@@ -2352,7 +2353,6 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/utilities/asn1parse.c ▸ [section .debug_ranges],0,504
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/resources/res_light.cpp ▸ [section .debug_ranges],0,504
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/resources/res_textureset.cpp ▸ [section .debug_ranges],0,504
-[section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ [section .debug_ranges],0,504
 [section .debug_ranges] ▸ engine/sound/src/sound_codec.cpp ▸ [section .debug_ranges],0,504
 [section .debug_ranges] ▸ lj_dispatch.c ▸ [section .debug_ranges],0,504
 [section .debug_ranges] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/chacha20_neon.c ▸ [section .debug_ranges],0,496
@@ -2533,6 +2533,7 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/engine/src/engine_graphics.cpp ▸ [section .debug_ranges],0,112
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/component_render_state.cpp ▸ [section .debug_ranges],0,112
 [section .debug_ranges] ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ [section .debug_ranges],0,112
+[section .debug_ranges] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_ranges],0,112
 [section .debug_ranges] ▸ engine/platform/src/native/input.c ▸ [section .debug_ranges],0,112
 [section .debug_ranges] ▸ engine/resource/src/resource_streamer.cpp ▸ [section .debug_ranges],0,112
 [section .debug_ranges] ▸ engine/script/src/bitop/bitop.c ▸ [section .debug_ranges],0,112
@@ -2570,7 +2571,6 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ engine/dlib/src/dlib/thread_posix.cpp ▸ [section .debug_ranges],0,88
 [section .debug_ranges] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/chacha20.c ▸ [section .debug_ranges],0,88
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/resources/res_sound.cpp ▸ [section .debug_ranges],0,88
-[section .debug_ranges] ▸ engine/physics/src/physics/physics_common.cpp ▸ [section .debug_ranges],0,88
 [section .debug_ranges] ▸ engine/render/src/render/render_execution.cpp ▸ [section .debug_ranges],0,88
 [section .debug_ranges] ▸ engine/script/src/luasocket/timeout.c ▸ [section .debug_ranges],0,88
 [section .debug_ranges] ▸ b2ChainAndCircleContact.cpp ▸ [section .debug_ranges],0,88
@@ -2704,13 +2704,13 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ lj_vmmath.c ▸ [section .debug_ranges],0,24
 [section .debug_ranges] ▸ btDispatcher.cpp ▸ [section .debug_ranges],0,24
 [section .debug_ranges] ▸ btConvexCast.cpp ▸ [section .debug_ranges],0,24
-[section .debug_abbrev] ▸ engine/engine/src/common/main.cpp ▸ [section .debug_abbrev],0,625636
+[section .debug_abbrev] ▸ engine/engine/src/common/main.cpp ▸ [section .debug_abbrev],0,625881
 [section .debug_abbrev] ▸ [section .debug_abbrev] ▸ [section .debug_abbrev],0,74
 dmScript ▸ engine/script/src/script_sys.cpp ▸ dmScript::g_saveload,524288,42
-[section .rodata] ▸ Source unavailable ▸ [section .rodata],423064,423064
-[section .debug_frame] ▸ Source unavailable ▸ [section .debug_frame],0,412536
+[section .rodata] ▸ Source unavailable ▸ [section .rodata],423704,423704
+[section .debug_frame] ▸ Source unavailable ▸ [section .debug_frame],0,412796
 [section .rel.dyn] ▸ Source unavailable ▸ [section .rel.dyn],80720,80720
-[section .ARM.exidx] ▸ Source unavailable ▸ [section .ARM.exidx],69472,69472
+[section .ARM.exidx] ▸ Source unavailable ▸ [section .ARM.exidx],69560,69560
 dmSound ▸ engine/sound/src/dsp/sound_dsp.cpp ▸ dmSound::_pfb,65536,65570
 dmCrash ▸ engine/crash/src/crash.cpp ▸ dmCrash::g_AppState,50956,41
 dmCrash ▸ engine/crash/src/crash.cpp ▸ dmCrash::g_PreviousAppState,50956,49
@@ -2884,14 +2884,14 @@ basist ▸ [section .symtab] ▸ basist::transcode_uastc_to_etc1(),0,48
 [section .hash] ▸ Source unavailable ▸ [section .hash],10152,10152
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/library/ssl_tls12_client.c ▸ dm_mbedtls_ssl_handshake_client_step,8884,10057
 dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::Init(),9284,9816
+dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::CreateFontVertexDataFromTextLayout(),7600,7969
+dmRender ▸ engine/render/src/render/font/font_renderer.cpp ▸ dmRender::CreateFontVertexDataFromTextLayout(),1600,1796
 _strfmt_* (library) ▸ lj_strfmt_num.c ▸ lj_strfmt_wfnum,9196,9516
 dmParticle ▸ engine/particle/src/particle.cpp ▸ dmParticle::UpdateEmitter(),7988,8609
 parse_chunk ▸ lj_parse.c ▸ parse_chunk,8456,8548
 TextLayoutResolveMarkup() ▸ engine/font/src/text_layout_markup.cpp ▸ TextLayoutResolveMarkup(),8168,8499
 crc_lookup ▸ framing.c ▸ crc_lookup,8192,8219
 dmScript ▸ engine/script/src/script_json_decode.cpp ▸ dmScript::JsonReader::Value(),7972,8213
-dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::CreateFontVertexDataFromTextLayout(),6012,6349
-dmRender ▸ engine/render/src/render/font/font_renderer.cpp ▸ dmRender::CreateFontVertexDataFromTextLayout(),1600,1796
 _libnogg_* (library) ▸ engine/build/armv7-android/_deps/nogg-145b19612752/src/decode/decode.c ▸ _libnogg_vorbis_decode_packet,7796,8034
 basist ▸ basisu_transcoder.cpp ▸ basist::basisu_lowlevel_etc1s_transcoder::transcode_slice(),7628,7873
 dmScript ▸ engine/script/src/script_json_decode.cpp ▸ dmScript::JsonReader::Error(),7284,7628
@@ -3119,9 +3119,6 @@ dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::In
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::SetupGuiScene(),3080,3080
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::SetupGuiScene(),0,106
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::SetupGuiScene(),0,48
-dmSound ▸ [section .text] ▸ dmSound::Initialize(),3116,3116
-dmSound ▸ [section .strtab] ▸ dmSound::Initialize(),0,62
-dmSound ▸ [section .symtab] ▸ dmSound::Initialize(),0,48
 btPolyhedralContactClipping ▸ btPolyhedralContactClipping.cpp ▸ btPolyhedralContactClipping::findSeparatingAxis(),2952,3220
 ProcessTrianglesAction ▸ btHeightfieldTerrainShape.cpp ▸ ProcessTrianglesAction::exec(),3140,3209
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::DispatchMessagesFunction(),3076,3206
@@ -3137,6 +3134,9 @@ dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::RenderScri
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/library/ssl_msg.c ▸ dm_mbedtls_ssl_decrypt_buf,2964,3039
 [section .got] ▸ Source unavailable ▸ [section .got],3032,3032
 _internal_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/sha256.c ▸ mbedtls_internal_sha256_process,2952,3032
+dmSound ▸ [section .text] ▸ dmSound::Initialize(),2916,2916
+dmSound ▸ [section .strtab] ▸ dmSound::Initialize(),0,62
+dmSound ▸ [section .symtab] ▸ dmSound::Initialize(),0,48
 b2World ▸ b2World.cpp ▸ b2World::SolveTOI(),2920,3020
 dmRig ▸ [section .text] ▸ dmRig::InstanceCreate(),2876,2876
 dmRig ▸ [section .strtab] ▸ dmRig::InstanceCreate(),0,91
@@ -3310,10 +3310,10 @@ TextLayoutInitializeDecorationGeometry() ▸ engine/font/src/text_layout.cpp ▸
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::RenderParticlefxNodes(),2032,2032
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::RenderParticlefxNodes(),0,181
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::RenderParticlefxNodes(),0,48
-dmGameSystem ▸ engine/script/src/script.cpp ▸ dmGameSystem::RenderParticlefxNodes(),0,14
+dmGameSystem ▸ engine/gui/src/gui.cpp ▸ dmGameSystem::RenderParticlefxNodes(),0,14
 dmSoundCodec ▸ engine/sound/src/decoders/decoder_wav.cpp ▸ dmSoundCodec::WavDecodeStream(),2168,2261
 FontGetGlyphTTF() ▸ engine/font/src/font_ttf.cpp ▸ FontGetGlyphTTF(),2068,2255
-dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ dmGameSystem::CreateTextureAsync(),2152,2251
+dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ dmGameSystem::CreateTextureAsync(),2136,2235
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanBeginFrame(),2124,2230
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::RenderCustomNodes(),1964,1964
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::RenderCustomNodes(),0,201
@@ -3359,6 +3359,7 @@ dmOpaqueHandleContainer<> ▸ engine/gamesys/src/gamesys/scripts/script_model.cp
 dmOpaqueHandleContainer<> ▸ engine/dlib/src/dlib/buffer.cpp ▸ dmOpaqueHandleContainer<>::Allocate(),168,260
 dmOpaqueHandleContainer<> ▸ [section .strtab] ▸ dmOpaqueHandleContainer<>::Allocate(),0,124
 dmOpaqueHandleContainer<> ▸ [section .symtab] ▸ dmOpaqueHandleContainer<>::Allocate(),0,64
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::CompSoundOnMessage(),2004,2136
 expr_table ▸ lj_parse.c ▸ expr_table,2032,2123
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanSetRenderTargetSize(),2000,2118
 std ▸ string.cpp ▸ std::__ndk1::to_string(),1393,2113
@@ -3378,7 +3379,6 @@ dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ dmGa
 dmGameSystem ▸ engine/gamesys/src/gamesys/resources/res_material.cpp ▸ dmGameSystem::SetMaterial(),1892,2053
 basist ▸ basisu_transcoder.cpp ▸ basist::g_bc7_mode_6_optimal_endpoints,2048,60
 FontPackGlyphVertices() ▸ engine/font/src/render/glyph_vertex.cpp ▸ FontPackGlyphVertices(),1880,2036
-dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::CompSoundOnMessage(),1900,2032
 gjkepa2_impl ▸ btGjkEpa2.cpp ▸ gjkepa2_impl::EPA::Evaluate(),1896,2029
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_swap_chain.cpp ▸ dmGraphics::UpdateSwapChain(),1856,2028
 basist ▸ [section .text] ▸ basist::pack_eac_high_quality(),1920,1920
@@ -3417,10 +3417,10 @@ btConeTwistConstraint ▸ [section .text] ▸ btConeTwistConstraint::getInfo2Non
 btConeTwistConstraint ▸ [section .strtab] ▸ btConeTwistConstraint::getInfo2NonVirtual(),0,125
 btConeTwistConstraint ▸ [section .symtab] ▸ btConeTwistConstraint::getInfo2NonVirtual(),0,48
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ dmGameObject::Script_Animate(),1792,1924
+[section .bss] ▸ Source unavailable ▸ [section .bss],1923,0
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_context.cpp ▸ dmGraphics::CreateInstance(),1804,1915
 dmJson ▸ engine/script/src/script_json_decode.cpp ▸ dmJson::Lexer::ReadStringInternal<>(),1752,1901
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_material.cpp ▸ dmGameSystem::Material_SetVertexAttributes(),1756,1897
-[section .bss] ▸ Source unavailable ▸ [section .bss],1894,0
 JNIAndroidSetCommandLine ▸ engine/platform/src/native/android/android_init.c ▸ JNIAndroidSetCommandLine,1820,1893
 serialize_put ▸ lj_serialize.c ▸ serialize_put,1824,1886
 TextLayoutCompileStyleFragment() ▸ engine/font/src/text_layout_markup.cpp ▸ TextLayoutCompileStyleFragment(),1684,1885
@@ -3543,9 +3543,9 @@ dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CompGuiRender(),0,77
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CompGuiRender(),0,48
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_model.cpp ▸ dmGameSystem::CreateGOBones(),1528,1681
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ dmGameSystem::SetTexture(),1588,1679
+dmGameObject ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ dmGameObject::CompScriptOnMessage(),1548,1674
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetVertexBufferSubData(),1476,1674
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetIndexBufferSubData(),1476,1673
-dmGameObject ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ dmGameObject::CompScriptOnMessage(),1544,1670
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_model.cpp ▸ dmGameSystem::CompModelNewWorld(),1540,1669
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_private.cpp ▸ dmGameSystem::SetRenderConstant(),1360,1669
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLReadPixels(),1496,1669
@@ -3572,7 +3572,13 @@ dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObjec
 dmGameObject ▸ [section .symtab] ▸ dmGameObject::PostUpdate(),0,48
 dmGameObject ▸ [section .strtab] ▸ dmGameObject::PostUpdate(),0,32
 dmGameObject ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGameObject::PostUpdate(),0,14
-[section .text] ▸ [section .text] ▸ [section .text],1559,1559
+cpcparser ▸ lj_cparse.c ▸ cpcparser,1564,1622
+dmGameSystem ▸ [section .text] ▸ dmGameSystem::CompSpriteLateUpdate(),1460,1460
+dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CompSpriteLateUpdate(),0,113
+dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CompSpriteLateUpdate(),0,48
+basist ▸ basisu_transcoder.cpp ▸ basist::bitwise_decoder::read_huffman_table(),1492,1618
+(anonymous namespace) ▸ cxa_demangle.cpp ▸ (anonymous namespace)::itanium_demangle::AbstractManglingParser<>::parseEncoding(),1376,1615
+[section .text] ▸ [section .text] ▸ [section .text],1551,1551
 [section .text] ▸ cxa_demangle.cpp ▸ [section .text],19,19
 [section .text] ▸ algorithm.cpp ▸ [section .text],18,18
 [section .text] ▸ string.cpp ▸ [section .text],9,9
@@ -3584,12 +3590,6 @@ dmGameObject ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGameObject
 [section .text] ▸ cxa_guard.cpp ▸ [section .text],1,1
 [section .text] ▸ stdlib_exception.cpp ▸ [section .text],1,1
 [section .text] ▸ stdlib_typeinfo.cpp ▸ [section .text],1,1
-cpcparser ▸ lj_cparse.c ▸ cpcparser,1564,1622
-dmGameSystem ▸ [section .text] ▸ dmGameSystem::CompSpriteLateUpdate(),1460,1460
-dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CompSpriteLateUpdate(),0,113
-dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CompSpriteLateUpdate(),0,48
-basist ▸ basisu_transcoder.cpp ▸ basist::bitwise_decoder::read_huffman_table(),1492,1618
-(anonymous namespace) ▸ cxa_demangle.cpp ▸ (anonymous namespace)::itanium_demangle::AbstractManglingParser<>::parseEncoding(),1376,1615
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ dmGameObject::GetPropertyDefault(),1476,1613
 gc_onestep ▸ lj_gc.c ▸ gc_onestep,1536,1611
 dmRender ▸ engine/render/src/render/camera.cpp ▸ dmRender::UpdateRenderCamera(),1436,1610
@@ -3676,18 +3676,21 @@ dmEngine ▸ [section .symtab] ▸ dmEngine::Delete(),0,48
 dmEngine ▸ [section .strtab] ▸ dmEngine::Delete(),0,29
 dmEngine ▸ engine/gameobject/src/gameobject/comp_anim.cpp ▸ dmEngine::Delete(),0,6
 dmEngine ▸ engine/gameobject/src/gameobject/component.cpp ▸ dmEngine::Delete(),0,6
+dmScript ▸ [section .text] ▸ dmScript::CreateCallbackRef(),1292,1292
+dmScript ▸ [section .strtab] ▸ dmScript::CreateCallbackRef(),0,129
+dmScript ▸ [section .symtab] ▸ dmScript::CreateCallbackRef(),0,80
 b2ContactSolver ▸ b2ContactSolver.cpp ▸ b2ContactSolver::SolveVelocityConstraints(),1384,1497
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_collision_object.cpp ▸ dmGameSystem::SetWorldTransform(),864,1017
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/box2d/comp_collision_object_box2d.cpp ▸ dmGameSystem::SetWorldTransform(),168,296
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/bullet3d/comp_collision_object_bullet3d.cpp ▸ dmGameSystem::SetWorldTransform(),136,184
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_world.cpp ▸ dmGameSystem::World_CastShapeAsync(),1396,1497
+dmDeviceOpenSL ▸ engine/sound/src/devices/device_opensl.cpp ▸ dmDeviceOpenSL::DeviceOpenSLOpen(),1372,1492
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_model.cpp ▸ dmGameSystem::WriteMeshAttributes(),1236,1487
 _mz_* (library) ▸ [section .text] ▸ dm_mz_zip_reader_extract_iter_read,1372,1372
 _mz_* (library) ▸ [section .symtab] ▸ dm_mz_zip_reader_extract_iter_read,0,80
 _mz_* (library) ▸ [section .strtab] ▸ dm_mz_zip_reader_extract_iter_read,0,35
 _expr_* (library) ▸ lj_cparse.c ▸ cp_expr_prefix,1372,1483
 dmScript ▸ engine/script/src/script_ddf.cpp ▸ dmScript::PushDDFFields(),1336,1483
-dmDeviceOpenSL ▸ engine/sound/src/devices/device_opensl.cpp ▸ dmDeviceOpenSL::DeviceOpenSLOpen(),1360,1480
 btConvexHullInternal ▸ btConvexHullComputer.cpp ▸ btConvexHullInternal::Vertex::dot(),1360,1477
 btGeneric6DofSpring2Constraint ▸ [section .text] ▸ btGeneric6DofSpring2Constraint::serialize(),1364,1364
 btGeneric6DofSpring2Constraint ▸ [section .strtab] ▸ btGeneric6DofSpring2Constraint::serialize(),0,65
@@ -3811,8 +3814,7 @@ dmResourceMounts ▸ [section .symtab] ▸ dmResourceMounts::GetDependenciesInte
 btHingeConstraint ▸ [section .text] ▸ btHingeConstraint::setAxis(),1224,1224
 btHingeConstraint ▸ [section .symtab] ▸ btHingeConstraint::setAxis(),0,80
 btHingeConstraint ▸ [section .strtab] ▸ btHingeConstraint::setAxis(),0,43
-btHingeConstraint ▸ engine/dlib/src/dlib/image.cpp ▸ btHingeConstraint::setAxis(),0,7
-btHingeConstraint ▸ basisu_transcoder.cpp ▸ btHingeConstraint::setAxis(),0,7
+btHingeConstraint ▸ engine/script/src/script.cpp ▸ btHingeConstraint::setAxis(),0,14
 dmGameObject ▸ [section .strtab] ▸ dmGameObject::PropertyVar::PropertyVar(),0,474
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::PropertyVar::PropertyVar(),80,416
 dmGameObject ▸ [section .symtab] ▸ dmGameObject::PropertyVar::PropertyVar(),0,288
@@ -3945,9 +3947,6 @@ basisu ▸ [section .strtab] ▸ basisu::vector<>::resize(),0,45
 dmGui ▸ [section .text] ▸ dmGui::NewDynamicTexture(),1116,1116
 dmGui ▸ [section .strtab] ▸ dmGui::NewDynamicTexture(),0,86
 dmGui ▸ [section .symtab] ▸ dmGui::NewDynamicTexture(),0,48
-dmScript ▸ [section .text] ▸ dmScript::CreateCallback(),1160,1160
-dmScript ▸ [section .symtab] ▸ dmScript::CreateCallback(),0,48
-dmScript ▸ [section .strtab] ▸ dmScript::CreateCallback(),0,42
 dmEngine ▸ [section .text] ▸ dmEngine::Step(),1160,1160
 dmEngine ▸ [section .symtab] ▸ dmEngine::Step(),0,48
 dmEngine ▸ [section .strtab] ▸ dmEngine::Step(),0,27
@@ -3984,7 +3983,6 @@ global_select ▸ engine/script/src/luasocket/select.c ▸ global_select,1160,12
 dmPhysics ▸ engine/physics/src/physics/physics.cpp ▸ dmPhysics::OverlapCacheAdd(),1092,1218
 btConvexPolyhedron ▸ btConvexPolyhedron.cpp ▸ btConvexPolyhedron::initialize(),1128,1214
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanContext::VulkanContext(),1008,1212
-dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::OutputGlyphVector(),1036,1211
 btSequentialImpulseConstraintSolver ▸ btSequentialImpulseConstraintSolver.cpp ▸ btSequentialImpulseConstraintSolver::setupTorsionalFrictionConstraint(),1000,1210
 btQuantizedBvh ▸ [section .text] ▸ btQuantizedBvh::reportAabbOverlappingNodex(),1088,1088
 btQuantizedBvh ▸ [section .strtab] ▸ btQuantizedBvh::reportAabbOverlappingNodex(),0,89
@@ -3996,6 +3994,9 @@ parse_residues ▸ engine/build/armv7-android/_deps/nogg-145b19612752/src/decode
 dmResource ▸ engine/resource/src/resource_preloader.cpp ▸ dmResource::WaitForWork(),1104,1203
 btDbvt ▸ btDbvtBroadphase.cpp ▸ btDbvt::rayTestInternal(),1056,1201
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_shape.cpp ▸ dmGameSystem::Shape_GetShape(),1040,1199
+dmSound ▸ [section .text] ▸ dmSound::NewSoundInstance(),1084,1084
+dmSound ▸ [section .strtab] ▸ dmSound::NewSoundInstance(),0,67
+dmSound ▸ [section .symtab] ▸ dmSound::NewSoundInstance(),0,48
 btConvexHullInternal ▸ btConvexHullComputer.cpp ▸ btConvexHullInternal::mergeProjection(),1080,1198
 FontTrueTypeCreate() ▸ engine/font/src/truetype/font_truetype.cpp ▸ FontTrueTypeCreate(),1136,1197
 LogInternal ▸ engine/dlib/src/dlib/log.cpp ▸ LogInternal,1136,1196
@@ -4009,6 +4010,7 @@ dmGraphics ▸ [section .strtab] ▸ dmGraphics::DestroyProgram(),0,46
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDispatchCompute(),1012,1190
 dmRender ▸ engine/render/src/render/render.cpp ▸ dmRender::CreateRenderContext(),996,1190
 dmSound ▸ engine/sound/src/dsp/sound_dsp_simd128.cpp ▸ dmSound::Dsp::MixAndResampleMonoToStereo_Polyphase_Simd128<>(),1056,1188
+dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ dmGameSystem::Sound_Play(),1096,1187
 dmGraphics ▸ [section .text] ▸ dmGraphics::CreateRenderPass(),1024,1024
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::CreateRenderPass(),0,115
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::CreateRenderPass(),0,48
@@ -4030,9 +4032,6 @@ dmGraphics ▸ [section .text] ▸ dmGraphics::RecreateSwapChainResources(),1016
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::RecreateSwapChainResources(),0,115
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::RecreateSwapChainResources(),0,48
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_private.cpp ▸ dmGameSystem::GetProperty(),860,1178
-dmSound ▸ [section .text] ▸ dmSound::NewSoundInstance(),1060,1060
-dmSound ▸ [section .strtab] ▸ dmSound::NewSoundInstance(),0,67
-dmSound ▸ [section .symtab] ▸ dmSound::NewSoundInstance(),0,48
 btPolyhedralContactClipping ▸ btPolyhedralContactClipping.cpp ▸ btPolyhedralContactClipping::clipFace(),1052,1173
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/box2d/v2/script_box2d_fixture_v2.cpp ▸ dmGameSystem::Fixture_SetShape(),1040,1169
 dmScript ▸ [section .text] ▸ dmScript::ResolveURL(),668,668
@@ -4071,6 +4070,7 @@ dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::Re
 dmRender ▸ [section .text] ▸ dmRender::NewRenderItem(),1056,1056
 dmRender ▸ [section .strtab] ▸ dmRender::NewRenderItem(),0,51
 dmRender ▸ [section .symtab] ▸ dmRender::NewRenderItem(),0,48
+dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::OutputGlyphVector(),980,1155
 btContinuousConvexCollision ▸ btContinuousConvexCollision.cpp ▸ btContinuousConvexCollision::computeClosestPoints(),1028,1153
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/cipher.c ▸ dm_mbedtls_cipher_update,1048,1153
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_http.cpp ▸ dmGameSystem::HttpResponseDecoder(),1028,1152
@@ -4140,6 +4140,7 @@ BlurVectorShadow() ▸ engine/font/src/render/glyph_gen.cpp ▸ BlurVectorShadow
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_script_util.cpp ▸ dmGameObject::LuaToPropertyOptions(),988,1122
 btRigidBody ▸ btRigidBody.cpp ▸ btRigidBody::setupRigidBody(),1004,1121
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_camera.cpp ▸ dmGameSystem::CompCameraLateUpdate(),960,1121
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::HandleEntryFinishedPlaying(),992,1121
 dmGui ▸ engine/gui/src/gui.cpp ▸ dmGui::PlayNodeParticlefx(),976,1121
 _mbedtls_* (library) ▸ [section .text] ▸ dm_mbedtls_ssl_parse_certificate,1040,1040
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_ssl_parse_certificate,0,48
@@ -4182,7 +4183,6 @@ dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::LoadRender
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::CopyBuffer(),1008,1008
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CopyBuffer(),0,48
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CopyBuffer(),0,43
-dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_sound.cpp ▸ dmGameSystem::Sound_Play(),1008,1099
 dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::RenderScriptConstantBuffer_newindex(),988,1099
 dmSys ▸ engine/dlib/src/dlib/sys_android.cpp ▸ dmSys::GetSystemInfo(),1008,1099
 dmGameObject ▸ [section .text] ▸ dmGameObject::AttachCollection(),980,980
@@ -4676,7 +4676,6 @@ dmGameSystem ▸ [section .text] ▸ dmGameSystem::CompGuiTypeDestroy(),748,748
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CompGuiTypeDestroy(),0,103
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CompGuiTypeDestroy(),0,48
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_collision_object.cpp ▸ dmGameSystem::ScriptBullet3DInitializeCollisionObject(),780,899
-dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::HandleEntryFinishedPlaying(),768,897
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::SetStreamValue<>(),0,387
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::SetStreamValue<>(),0,288
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::SetStreamValue<>(),220,220
@@ -5539,6 +5538,9 @@ dmGameObject ▸ [section .strtab] ▸ dmGameObject::DetachCollection(),0,55
 dmGameObject ▸ [section .symtab] ▸ dmGameObject::DetachCollection(),0,48
 dmGameObject ▸ engine/resource/src/resource.cpp ▸ dmGameObject::DetachCollection(),0,12
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanDeleteRenderTarget(),572,687
+dmSound ▸ [section .text] ▸ dmSound::Finalize(),616,616
+dmSound ▸ [section .symtab] ▸ dmSound::Finalize(),0,48
+dmSound ▸ [section .strtab] ▸ dmSound::Finalize(),0,23
 ExtendCubicAxisBounds() ▸ engine/font/src/font_outline.cpp ▸ ExtendCubicAxisBounds(),572,686
 SelectAndPopJob() ▸ [section .text] ▸ SelectAndPopJob(),572,572
 SelectAndPopJob() ▸ [section .strtab] ▸ SelectAndPopJob(),0,66
@@ -5564,6 +5566,9 @@ dmBuffer ▸ engine/dlib/src/dlib/buffer.cpp ▸ dmBuffer::SetMetaData(),588,683
 btGImpactMeshShapePart ▸ [section .text] ▸ btGImpactMeshShapePart::TrimeshPrimitiveManager::get_primitive_triangle(),548,548
 btGImpactMeshShapePart ▸ [section .strtab] ▸ btGImpactMeshShapePart::TrimeshPrimitiveManager::get_primitive_triangle(),0,102
 btGImpactMeshShapePart ▸ [section .symtab] ▸ btGImpactMeshShapePart::TrimeshPrimitiveManager::get_primitive_triangle(),0,32
+dmScript ▸ [section .text] ▸ dmScript::DestroyCallbackRef(),496,496
+dmScript ▸ [section .strtab] ▸ dmScript::DestroyCallbackRef(),0,106
+dmScript ▸ [section .symtab] ▸ dmScript::DestroyCallbackRef(),0,80
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::ApplyLayoutFromScript(),560,560
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::ApplyLayoutFromScript(),0,59
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::ApplyLayoutFromScript(),0,48
@@ -5647,9 +5652,6 @@ dmResource ▸ engine/resource/src/resource_preloader.cpp ▸ dmResource::Depend
 dmScript ▸ [section .text] ▸ dmScript::Lerp(),592,592
 dmScript ▸ [section .symtab] ▸ dmScript::Lerp(),0,48
 dmScript ▸ [section .strtab] ▸ dmScript::Lerp(),0,31
-dmSound ▸ [section .text] ▸ dmSound::Finalize(),600,600
-dmSound ▸ [section .symtab] ▸ dmSound::Finalize(),0,48
-dmSound ▸ [section .strtab] ▸ dmSound::Finalize(),0,23
 _tab_* (library) ▸ lj_tab.c ▸ lj_tab_get,628,671
 btSequentialImpulseConstraintSolver ▸ btSequentialImpulseConstraintSolver.cpp ▸ btSequentialImpulseConstraintSolver::initSolverBody(),528,670
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::CompGuiDestroy(),544,544
@@ -5822,9 +5824,6 @@ dmGui ▸ [section .text] ▸ dmGui::LuaSetSize(),564,564
 dmGui ▸ [section .symtab] ▸ dmGui::LuaSetSize(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaSetSize(),0,34
 dmResource ▸ engine/resource/src/resource_preloader.cpp ▸ dmResource::Push(),540,645
-dmScript ▸ [section .text] ▸ dmScript::DestroyCallback(),544,544
-dmScript ▸ [section .strtab] ▸ dmScript::DestroyCallback(),0,53
-dmScript ▸ [section .symtab] ▸ dmScript::DestroyCallback(),0,48
 BuildDistanceIndex() ▸ engine/font/src/text_curve.cpp ▸ BuildDistanceIndex(),556,644
 btDiscreteDynamicsWorld ▸ [section .text] ▸ btDiscreteDynamicsWorld::integrateTransforms(),544,544
 btDiscreteDynamicsWorld ▸ [section .strtab] ▸ btDiscreteDynamicsWorld::integrateTransforms(),0,52
@@ -5910,7 +5909,7 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_particlefx.cpp ▸ d
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::HitTestGuiLayoutObjects(),464,464
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::HitTestGuiLayoutObjects(),0,105
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::HitTestGuiLayoutObjects(),0,48
-dmGameSystem ▸ engine/physics/src/physics/physics_3d.cpp ▸ dmGameSystem::HitTestGuiLayoutObjects(),0,14
+dmGameSystem ▸ engine/script/src/script.cpp ▸ dmGameSystem::HitTestGuiLayoutObjects(),0,14
 _GlyphBank_* (library) ▸ engine/font/build/armv7-android/font/glyphbank_ddf.cpp ▸ dmFontDDF_GlyphBank_FIELDS_DESCRIPTOR,576,630
 dmGraphics ▸ engine/graphics/src/graphics.cpp ▸ dmGraphics::GetRenderTargetSize(),468,630
 dmRender ▸ engine/render/src/render/render.cpp ▸ dmRender::CullRenderListEntries(),472,630
@@ -6271,6 +6270,9 @@ btGeneric6DofSpringConstraint ▸ [section .strtab] ▸ btGeneric6DofSpringConst
 btGeneric6DofSpringConstraint ▸ [section .symtab] ▸ btGeneric6DofSpringConstraint::internalUpdateSprings(),0,32
 btHashedOverlappingPairCache ▸ btOverlappingPairCache.cpp ▸ btHashedOverlappingPairCache::sortOverlappingPairs(),472,576
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_shape.cpp ▸ dmGameSystem::Shape_SetLocalTransform(),472,576
+dmSound ▸ [section .text] ▸ dmSound::ResultToString(),456,456
+dmSound ▸ [section .symtab] ▸ dmSound::ResultToString(),0,80
+dmSound ▸ [section .strtab] ▸ dmSound::ResultToString(),0,40
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/ctr_drbg.c ▸ dm_mbedtls_ctr_drbg_random_with_add,492,576
 _GLOBAL_* (library) ▸ engine/gamesys/src/gamesys/components/comp_camera.cpp ▸ _GLOBAL__sub_I_comp_camera.cpp,496,575
 dmGameObject ▸ [section .text] ▸ dmGameObject::Spawn(),388,388
@@ -6399,6 +6401,7 @@ dmGraphics ▸ [section .symtab] ▸ dmGraphics::EndSingleTimeCommands(),0,48
 dmGui ▸ engine/gui/src/gui.cpp ▸ dmGui::ResetInternalNode(),452,561
 dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::DeleteRenderScriptInstance(),444,561
 dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::RenderScript_Dispatch(),464,561
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::CompSoundDeleteWorld(),424,560
 dmTrigLookup ▸ engine/dlib/src/dlib/trig_lookup.cpp ▸ dmTrigLookup::_COS_TABLE,512,560
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_comp.cpp ▸ dmGameObject::CompScriptcInit(),424,559
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::DestroyFenceResourcesImmediately(),408,559
@@ -6829,10 +6832,6 @@ dmGui ▸ [section .text] ▸ dmGui::LuaSetLayout(),428,428
 dmGui ▸ [section .symtab] ▸ dmGui::LuaSetLayout(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaSetLayout(),0,37
 dmHID ▸ engine/hid/src/native/hid_gamepad_driver_platform.cpp ▸ dmHID::PlatformGamepadDriverDetectDevices(),384,513
-dmScript ▸ [section .text] ▸ dmScript::Project(),424,424
-dmScript ▸ [section .symtab] ▸ dmScript::Project(),0,48
-dmScript ▸ [section .strtab] ▸ dmScript::Project(),0,34
-dmScript ▸ cxa_demangle.cpp ▸ dmScript::Project(),0,7
 std ▸ algorithm.cpp ▸ std::__ndk1::mersenne_twister_engine<>::operator()(),307,513
 (anonymous namespace) ▸ [section .bss] ▸ (anonymous namespace)::heap,512,0
 (anonymous namespace) ▸ [section .strtab] ▸ (anonymous namespace)::heap,0,24
@@ -6895,9 +6894,6 @@ dmRig ▸ [section .symtab] ▸ dmRig::AcquirePoseMatrixCacheEntry(),0,48
 dmScript ▸ [section .text] ▸ dmScript::ResolveParsedURL(),372,372
 dmScript ▸ [section .strtab] ▸ dmScript::ResolveParsedURL(),0,87
 dmScript ▸ [section .symtab] ▸ dmScript::ResolveParsedURL(),0,48
-dmSound ▸ [section .text] ▸ dmSound::GetOrCreateGroup(),424,424
-dmSound ▸ [section .symtab] ▸ dmSound::GetOrCreateGroup(),0,48
-dmSound ▸ [section .strtab] ▸ dmSound::GetOrCreateGroup(),0,35
 ProcessVBoundsAction ▸ [section .text] ▸ ProcessVBoundsAction::operator()(),392,392
 ProcessVBoundsAction ▸ [section .strtab] ▸ ProcessVBoundsAction::operator()(),0,66
 ProcessVBoundsAction ▸ [section .symtab] ▸ ProcessVBoundsAction::operator()(),0,48
@@ -6912,6 +6908,9 @@ dmExtension ▸ [section .symtab] ▸ dmExtension::AppInitialize(),0,48
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::Collection::~Collection(),440,506
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanSetStorageBufferData(),368,506
 dmPhysics ▸ engine/physics/src/physics/box2d_defold/box2d_defold_physics.cpp ▸ dmPhysics::DeleteWorld2D(),400,506
+dmScript ▸ [section .text] ▸ dmScript::Project(),424,424
+dmScript ▸ [section .symtab] ▸ dmScript::Project(),0,48
+dmScript ▸ [section .strtab] ▸ dmScript::Project(),0,34
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/bullet3d/comp_collision_object_bullet3d.cpp ▸ dmGameSystem::CompCollisionObjectBullet3DDeleteWorld(),352,505
 dmGameSystem ▸ engine/gamesys/src/gamesys/gamesys_private.cpp ▸ dmGameSystem::LogMessageError(),396,505
 dmGraphics ▸ engine/graphics/src/vulkan/android/graphics_vulkan_android.cpp ▸ dmGraphics::CreateWindowSurface(),388,505
@@ -6934,6 +6933,9 @@ dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::Op
 dmSocket ▸ [section .text] ▸ dmSocket::GetHostByNameT(),404,404
 dmSocket ▸ [section .strtab] ▸ dmSocket::GetHostByNameT(),0,51
 dmSocket ▸ [section .symtab] ▸ dmSocket::GetHostByNameT(),0,48
+dmSound ▸ [section .text] ▸ dmSound::GetOrCreateGroup(),420,420
+dmSound ▸ [section .symtab] ▸ dmSound::GetOrCreateGroup(),0,48
+dmSound ▸ [section .strtab] ▸ dmSound::GetOrCreateGroup(),0,35
 _mbedtls_* (library) ▸ [section .text] ▸ dm_mbedtls_pk_sign_ext,432,432
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_pk_sign_ext,0,48
 _mbedtls_* (library) ▸ [section .strtab] ▸ dm_mbedtls_pk_sign_ext,0,23
@@ -7041,6 +7043,7 @@ _meta_* (library) ▸ lj_meta.c ▸ lj_meta_equal_cd,428,493
 DeleteBlobPool() ▸ engine/datastore/src/data.cpp ▸ DeleteBlobPool(),404,492
 btDiscreteDynamicsWorld ▸ btDiscreteDynamicsWorld.cpp ▸ btDiscreteDynamicsWorld::synchronizeMotionStates(),404,492
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_constraint.cpp ▸ dmGameSystem::Constraint_GetJointAxes(),388,492
+dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ dmGameSystem::Load(),408,492
 _LabelDesc_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/label_ddf.pb.cc ▸ dmGameSystemDDF_LabelDesc_FIELDS_DESCRIPTOR,432,492
 dmGraphics ▸ [section .text] ▸ dmGraphics::CreateUniformLeafMembersCallback(),344,344
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::CreateUniformLeafMembersCallback(),0,100
@@ -7109,10 +7112,9 @@ meth_receivefrom ▸ [section .text] ▸ meth_receivefrom,420,420
 meth_receivefrom ▸ [section .symtab] ▸ meth_receivefrom,0,48
 meth_receivefrom ▸ [section .strtab] ▸ meth_receivefrom,0,17
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject_script.cpp ▸ dmGameObject::Script_WorldToLocalTransfrom(),376,484
-dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::CompSoundDeleteWorld(),348,484
-dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_resource.cpp ▸ dmGameSystem::Load(),400,484
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::FlushResourcesToDestroy(),340,484
 dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::CheckAssetHandle(),344,484
+dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::GetVectorGlyphPadding(),380,484
 _tls13_* (library) ▸ engine/dlib/src/mbedtls/library/ssl_tls13_client.c ▸ ssl_tls13_parse_new_session_ticket_exts,396,484
 InplaceSolverIslandCallback ▸ btDiscreteDynamicsWorld.cpp ▸ InplaceSolverIslandCallback::processConstraints(),396,483
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_label.cpp ▸ dmGameSystem::CompLabelDestroy(),356,483
@@ -7255,6 +7257,7 @@ dmGui ▸ [section .strtab] ▸ dmGui::LuaDeleteTexture(),0,41
 dmScript ▸ [section .text] ▸ dmScript::Matrix4_Scale(),384,384
 dmScript ▸ [section .symtab] ▸ dmScript::Matrix4_Scale(),0,48
 dmScript ▸ [section .strtab] ▸ dmScript::Matrix4_Scale(),0,41
+GetGlyphUnpaddedBounds() ▸ engine/font/src/render/layout_vertex.cpp ▸ GetGlyphUnpaddedBounds(),356,472
 b2RopeJoint ▸ b2RopeJoint.cpp ▸ b2RopeJoint::SolveVelocityConstraints(),364,472
 btTriangleMeshShape ▸ btTriangleMeshShape.cpp ▸ btTriangleMeshShape::recalcLocalAabb(),396,472
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::RemoveDynamicResourceHash(),364,472
@@ -7510,7 +7513,6 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collection_factory.c
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_model.cpp ▸ dmGameSystem::LuaModelComp_GetBlendWeights(),344,453
 dmLiveUpdate ▸ engine/liveupdate/src/liveupdate.cpp ▸ dmLiveUpdate::RemoveMountSync(),336,453
 jc ▸ engine/dlib/src/dlib/jobsystem.cpp ▸ jc::RingBuffer<>::SetCapacity(),368,453
-GetGlyphUnpaddedBounds() ▸ engine/font/src/render/layout_vertex.cpp ▸ GetGlyphUnpaddedBounds(),336,452
 TextToCodePoints() ▸ engine/font/src/text_layout.cpp ▸ TextToCodePoints(),368,452
 btConvexPolyhedron ▸ btConvexPolyhedron.cpp ▸ btConvexPolyhedron::~btConvexPolyhedron(),272,452
 btTypedConstraint ▸ btTypedConstraint.cpp ▸ btTypedConstraint::serialize(),352,452
@@ -8343,6 +8345,7 @@ gjkepa2_impl ▸ [section .text] ▸ gjkepa2_impl::EPA::getedgedist(),288,288
 gjkepa2_impl ▸ [section .strtab] ▸ gjkepa2_impl::EPA::getedgedist(),0,66
 gjkepa2_impl ▸ [section .symtab] ▸ gjkepa2_impl::EPA::getedgedist(),0,48
 _meta_* (library) ▸ lj_meta.c ▸ lj_meta_equal,340,402
+_GLOBAL_* (library) ▸ engine/script/src/script.cpp ▸ _GLOBAL__sub_I_script.cpp,320,401
 btCapsuleShape ▸ btCapsuleShape.cpp ▸ btCapsuleShape::localGetSupportingVertexWithoutMargin(),280,401
 btGImpactMeshShapePart ▸ btGImpactShape.cpp ▸ btGImpactMeshShapePart::calculateLocalInertia(),288,401
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_compute.cpp ▸ dmGameSystem::Compute_GetConstants(),300,401
@@ -8460,7 +8463,6 @@ _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/library/ssl_tls13_keys.c ▸ dm
 _cconv_* (library) ▸ lj_cconv.c ▸ lj_cconv_tv_ct,348,395
 socket_gaistrerror ▸ engine/script/src/luasocket/usocket.c ▸ socket_gaistrerror,296,395
 stbi__get16be() ▸ engine/dlib/src/dlib/image.cpp ▸ stbi__get16be(),328,395
-_GLOBAL_* (library) ▸ engine/script/src/script.cpp ▸ _GLOBAL__sub_I_script.cpp,320,394
 _GLOBAL_* (library) ▸ engine/script/src/script_ddf.cpp ▸ _GLOBAL__sub_I_script_ddf.cpp,316,394
 btGImpactQuantizedBvh ▸ btGImpactQuantizedBvh.cpp ▸ btGImpactQuantizedBvh::buildSet(),324,394
 btSphereSphereCollisionAlgorithm ▸ btSphereSphereCollisionAlgorithm.cpp ▸ btSphereSphereCollisionAlgorithm::~btSphereSphereCollisionAlgorithm(),156,394
@@ -8848,6 +8850,10 @@ dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::Op
 dmGui ▸ [section .text] ▸ dmGui::FreeNodeMemory(),284,284
 dmGui ▸ [section .strtab] ▸ dmGui::FreeNodeMemory(),0,58
 dmGui ▸ [section .symtab] ▸ dmGui::FreeNodeMemory(),0,32
+dmGui ▸ [section .text] ▸ dmGui::GetNodeEnabled(),272,272
+dmGui ▸ [section .symtab] ▸ dmGui::GetNodeEnabled(),0,48
+dmGui ▸ [section .strtab] ▸ dmGui::GetNodeEnabled(),0,40
+dmGui ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGui::GetNodeEnabled(),0,14
 dmGui ▸ [section .text] ▸ dmGui::LuaGetPieFillAngle(),276,276
 dmGui ▸ [section .symtab] ▸ dmGui::LuaGetPieFillAngle(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaGetPieFillAngle(),0,43
@@ -8878,10 +8884,6 @@ dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::Body_GetLinearVelocityFromW
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::Body_GetLinearVelocityFromWorldPoint(),0,48
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_label.cpp ▸ dmGameSystem::CompLabelOnReload(),244,373
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::BeginPendingRenderTargetClear(),256,373
-dmGui ▸ [section .text] ▸ dmGui::IsNodeEnabled(),272,272
-dmGui ▸ [section .symtab] ▸ dmGui::IsNodeEnabled(),0,48
-dmGui ▸ [section .strtab] ▸ dmGui::IsNodeEnabled(),0,39
-dmGui ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGui::IsNodeEnabled(),0,14
 dmGui ▸ [section .text] ▸ dmGui::LuaGetInnerRadius(),276,276
 dmGui ▸ [section .symtab] ▸ dmGui::LuaGetInnerRadius(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaGetInnerRadius(),0,42
@@ -8937,6 +8939,7 @@ dmScript ▸ [section .symtab] ▸ dmScript::InitializeModule(),0,48
 dmScript ▸ [section .strtab] ▸ dmScript::InitializeModule(),0,43
 wcsnrtombs ▸ wchar.cpp ▸ wcsnrtombs,312,371
 DataStoreContext ▸ engine/datastore/src/data.cpp ▸ DataStoreContext::~DataStoreContext(),312,370
+[LOAD #1 [RX]] ▸ Source unavailable ▸ [LOAD #1 [RX]],370,370
 btConvexConvexAlgorithm ▸ [section .strtab] ▸ btConvexConvexAlgorithm::processCollision()::btWithoutMarginResult::addContactPoint(),0,178
 btConvexConvexAlgorithm ▸ [section .text] ▸ btConvexConvexAlgorithm::processCollision()::btWithoutMarginResult::addContactPoint(),160,160
 btConvexConvexAlgorithm ▸ [section .symtab] ▸ btConvexConvexAlgorithm::processCollision()::btWithoutMarginResult::addContactPoint(),0,32
@@ -9112,7 +9115,6 @@ dmScript ▸ engine/script/src/script_timer.cpp ▸ dmScript::TimerCancel(),276,
 _lib_* (library) ▸ lib_base.c ▸ lj_lib_init_base,330,363
 wcstof ▸ wcstox.cpp ▸ wcstof,308,363
 FontCreateEffectCache() ▸ engine/font/src/render/font_effect.cpp ▸ FontCreateEffectCache(),256,362
-[LOAD #1 [RX]] ▸ Source unavailable ▸ [LOAD #1 [RX]],362,362
 btConvexPlaneCollisionAlgorithm ▸ btConvexPlaneCollisionAlgorithm.cpp ▸ btConvexPlaneCollisionAlgorithm::getAllContactManifolds(),220,362
 dmGraphics ▸ [section .text] ▸ dmGraphics::CountShaderResourceLeafMembers(),200,200
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::CountShaderResourceLeafMembers(),0,114
@@ -9155,6 +9157,7 @@ _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/s
 basist ▸ [section .text] ▸ basist::transcode_uastc_to_bc5(),252,252
 basist ▸ [section .strtab] ▸ basist::transcode_uastc_to_bc5(),0,60
 basist ▸ [section .symtab] ▸ basist::transcode_uastc_to_bc5(),0,48
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::CompSoundPostPlay(),196,360
 dmGameSystem ▸ engine/gamesys/src/gamesys/resources/res_skeleton.cpp ▸ dmGameSystem::CreateBoneIndexMap(),232,360
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_particlefx.cpp ▸ dmGameSystem::ParticleFX_ResetConstant(),256,360
 dmGui ▸ [section .text] ▸ dmGui::GetNodeParent(),260,260
@@ -10686,6 +10689,9 @@ dmRender ▸ [section .text] ▸ dmRender::DeleteComputeProgram(),196,196
 dmRender ▸ [section .strtab] ▸ dmRender::DeleteComputeProgram(),0,77
 dmRender ▸ [section .symtab] ▸ dmRender::DeleteComputeProgram(),0,32
 dmRender ▸ engine/render/src/render/render_frame_queue.cpp ▸ dmRender::EndRenderFrameMutation(),196,305
+dmScript ▸ [section .text] ▸ dmScript::DestroyCallback(),204,204
+dmScript ▸ [section .strtab] ▸ dmScript::DestroyCallback(),0,53
+dmScript ▸ [section .symtab] ▸ dmScript::DestroyCallback(),0,48
 dmScript ▸ [section .text] ▸ dmScript::Matrix4_RotationY(),212,212
 dmScript ▸ [section .symtab] ▸ dmScript::Matrix4_RotationY(),0,48
 dmScript ▸ [section .strtab] ▸ dmScript::Matrix4_RotationY(),0,45
@@ -11222,6 +11228,9 @@ dmGui ▸ [section .text] ▸ dmGui::LuaGetXAnchor(),204,204
 dmGui ▸ [section .symtab] ▸ dmGui::LuaGetXAnchor(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaGetXAnchor(),0,38
 dmRender ▸ engine/render/src/render/render_script_camera.cpp ▸ dmRender::RenderScriptCamera_SetOrthographicZoom(),176,290
+dmScript ▸ [section .text] ▸ dmScript::PostCallbackMessage(),140,140
+dmScript ▸ [section .strtab] ▸ dmScript::PostCallbackMessage(),0,102
+dmScript ▸ [section .symtab] ▸ dmScript::PostCallbackMessage(),0,48
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/utilities/oid.c ▸ dm_mbedtls_oid_get_ec_grp,216,290
 _cf_* (library) ▸ lib_base.c ▸ lj_cf_setfenv,244,290
 _tdefl_* (library) ▸ engine/dlib/src/zip/zip.c ▸ s_tdefl_len_extra,256,290
@@ -12711,6 +12720,9 @@ dmPhysics ▸ [section .symtab] ▸ dmPhysics::SetMaskBit3D(),0,32
 dmRender ▸ engine/render/src/render/render_script_camera.cpp ▸ dmRender::RenderScriptCamera_GetOrthographicMode(),124,238
 dmRender ▸ engine/render/src/render/render_script_camera.cpp ▸ dmRender::RenderScriptCamera_SetFarZ(),136,238
 dmRender ▸ engine/render/src/render/render_frame_queue.cpp ▸ dmRender::ServiceRenderFrameQueue(),128,238
+dmScript ▸ [section .text] ▸ dmScript::CreateCallback(),148,148
+dmScript ▸ [section .symtab] ▸ dmScript::CreateCallback(),0,48
+dmScript ▸ [section .strtab] ▸ dmScript::CreateCallback(),0,42
 dmScript ▸ [section .text] ▸ dmScript::Vector3_eq(),152,152
 dmScript ▸ [section .symtab] ▸ dmScript::Vector3_eq(),0,48
 dmScript ▸ [section .strtab] ▸ dmScript::Vector3_eq(),0,38
@@ -12756,6 +12768,7 @@ dmGui ▸ string.cpp ▸ dmGui::LuaSetInheritAlpha(),0,7
 dmRender ▸ engine/render/src/render/material.cpp ▸ dmRender::DisableRenderObjectUniformBuffers(),116,237
 dmRender ▸ engine/render/src/render/render_script_camera.cpp ▸ dmRender::RenderScriptCamera_SetFov(),136,237
 dmRender ▸ engine/render/src/render/render_frame_queue.cpp ▸ dmRender::SubmitRenderFrame(),124,237
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Update(),168,237
 _mbedtls_* (library) ▸ [section .text] ▸ dm_mbedtls_md_starts,152,152
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_md_starts,0,64
 _mbedtls_* (library) ▸ [section .strtab] ▸ dm_mbedtls_md_starts,0,21
@@ -13025,7 +13038,6 @@ dmGui ▸ [section .symtab] ▸ dmGui::LuaGetInheritAlpha(),0,48
 dmGui ▸ [section .strtab] ▸ dmGui::LuaGetInheritAlpha(),0,43
 dmGui ▸ basisu_transcoder.cpp ▸ dmGui::LuaGetInheritAlpha(),0,14
 dmScript ▸ engine/script/src/script_ddf.cpp ▸ dmScript::PushDDFNoDecoder(),112,229
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Update(),160,229
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/rsa.c ▸ dm_mbedtls_rsa_check_privkey,168,229
 _gc_* (library) ▸ lj_gc.c ▸ lj_gc_finalize_cdata,176,229
 rmtp_Gui() ▸ engine/gui/src/gui.cpp ▸ rmtp_Gui(),168,229
@@ -13445,7 +13457,7 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_col
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::CompGuiIterGetNext(),100,100
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::CompGuiIterGetNext(),0,76
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::CompGuiIterGetNext(),0,32
-dmGameSystem ▸ engine/particle/src/particle.cpp ▸ dmGameSystem::CompGuiIterGetNext(),0,7
+dmGameSystem ▸ engine/script/src/script.cpp ▸ dmGameSystem::CompGuiIterGetNext(),0,7
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/box2d/comp_collision_object_box2d.cpp ▸ dmGameSystem::GetCollisionMaskBitBox2D(),88,215
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ dmGameSystem::GetJointParams(),52,215
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_window.cpp ▸ dmGameSystem::SetSize(),128,215
@@ -14350,6 +14362,7 @@ dmHID ▸ [section .text] ▸ dmHID::GetMarkedTextPacket(),88,88
 dmHID ▸ [section .strtab] ▸ dmHID::GetMarkedTextPacket(),0,68
 dmHID ▸ [section .symtab] ▸ dmHID::GetMarkedTextPacket(),0,32
 dmPhysics ▸ engine/physics/src/physics/physics_3d.cpp ▸ dmPhysics::GetCollisionShapes3D(),112,188
+dmPhysics ▸ engine/physics/src/physics/physics_common.cpp ▸ dmPhysics::RayCastRequest::RayCastRequest(),72,188
 dmRender ▸ engine/render/src/render/material.cpp ▸ dmRender::GetMaterialAttributeIndex(),100,188
 _lua_* (library) ▸ lj_api.c ▸ dm_lua_insert,142,188
 _BC_* (library) ▸ lj_vm.S ▸ lj_BC_TGETS,160,188
@@ -14424,6 +14437,9 @@ dmRender ▸ [section .strtab] ▸ dmRender::GetComputeProgramConstantNameHash()
 dmRender ▸ [section .symtab] ▸ dmRender::GetComputeProgramConstantNameHash(),0,32
 _PbrSpecularGlossiness_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_PbrSpecularGlossiness_FIELDS_DESCRIPTOR,120,185
 dmScript ▸ engine/script/src/script.cpp ▸ dmScript::FixedUpdateScriptWorld(),96,185
+dmScript ▸ [section .text] ▸ dmScript::TakeMessageCallback(),80,80
+dmScript ▸ [section .strtab] ▸ dmScript::TakeMessageCallback(),0,57
+dmScript ▸ [section .symtab] ▸ dmScript::TakeMessageCallback(),0,48
 dmUtf8 ▸ [section .text] ▸ dmUtf8::NextChar(),112,112
 dmUtf8 ▸ [section .symtab] ▸ dmUtf8::NextChar(),0,48
 dmUtf8 ▸ [section .strtab] ▸ dmUtf8::NextChar(),0,25
@@ -14902,11 +14918,11 @@ btOptimizedBvh ▸ btOptimizedBvh.cpp ▸ btOptimizedBvh::~btOptimizedBvh(),20,1
 dmDDF ▸ engine/ddf/src/ddf/ddf_util.cpp ▸ dmDDF::ScalarTypeSize(),96,172
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collection_factory.cpp ▸ dmGameSystem::CompCollectionFactoryGetStatus(),56,172
 dmGameSystem ▸ engine/gamesys/src/gamesys/geometry.cpp ▸ dmGameSystem::GetSlice9Indices()::indices,108,172
+dmGui ▸ engine/gui/src/gui.cpp ▸ dmGui::DispatchMessage(),80,172
 dmHttpClient ▸ [section .text] ▸ dmHttpClient::ShutdownConnectionPool(),80,80
 dmHttpClient ▸ [section .symtab] ▸ dmHttpClient::ShutdownConnectionPool(),0,48
 dmHttpClient ▸ [section .strtab] ▸ dmHttpClient::ShutdownConnectionPool(),0,44
 dmParticle ▸ engine/particle/src/particle.cpp ▸ dmParticle::SpawnParticle()::_scope969,8,172
-dmPhysics ▸ engine/physics/src/physics/physics_common.cpp ▸ dmPhysics::RayCastRequest::RayCastRequest(),56,172
 dmRender ▸ engine/render/src/render/render_command.cpp ▸ dmRender::AppendRenderCommands(),64,172
 dmRender ▸ engine/render/src/render/material.cpp ▸ dmRender::GetMaterialConstantNameHash(),80,172
 dmScript ▸ [section .text] ▸ dmScript::GetScriptWorldContextValue(),80,80
@@ -17099,7 +17115,7 @@ dmResourceProvider ▸ [section .strtab] ▸ dmResourceProvider::GetFileSize(),0
 dmResourceProvider ▸ [section .text] ▸ dmResourceProvider::GetFileSize(),40,40
 dmResourceProvider ▸ [section .symtab] ▸ dmResourceProvider::GetFileSize(),0,32
 dmResourceProviderZip ▸ engine/resource/src/providers/provider_zip.cpp ▸ dmResourceProviderZip::GetManifest(),28,129
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Mix()::_scope1669,8,129
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Mix()::_scope1693,8,129
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_ssl_optimize_checksum,0,48
 _mbedtls_* (library) ▸ [section .text] ▸ dm_mbedtls_ssl_optimize_checksum,48,48
 _mbedtls_* (library) ▸ [section .strtab] ▸ dm_mbedtls_ssl_optimize_checksum,0,33
@@ -17119,7 +17135,7 @@ ComponentTypeLight237 ▸ engine/gamesys/src/gamesys/components/comp_light.cpp �
 ComponentTypeMesh1201 ▸ engine/gamesys/src/gamesys/components/comp_mesh.cpp ▸ ComponentTypeMesh1201,128,38
 ComponentTypeParticleFX1250 ▸ engine/gamesys/src/gamesys/components/comp_particlefx.cpp ▸ ComponentTypeParticleFX1250,128,44
 ComponentTypeScript66 ▸ engine/gameobject/src/gameobject/gameobject_comp.cpp ▸ ComponentTypeScript66,128,38
-ComponentTypeSound601 ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ ComponentTypeSound601,128,38
+ComponentTypeSound700 ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ ComponentTypeSound700,128,38
 ComponentTypeTileMap1065 ▸ engine/gamesys/src/gamesys/components/comp_tilegrid.cpp ▸ ComponentTypeTileMap1065,128,41
 LiveUpdateExt311 ▸ engine/liveupdate/src/liveupdate.cpp ▸ LiveUpdateExt311,128,33
 Particle_GetContextMaxParticleCount ▸ engine/particle/src/particle.cpp ▸ Particle_GetContextMaxParticleCount,60,128
@@ -17414,7 +17430,7 @@ dmRender ▸ [section .bss] ▸ dmRender::LightBufferBindingCallback()::__dmLogO
 dmRender ▸ [section .strtab] ▸ dmRender::RecordRenderScriptInstance()::_scope3937,0,109
 dmRender ▸ [section .symtab] ▸ dmRender::RecordRenderScriptInstance()::_scope3937,0,16
 dmRender ▸ [section .bss] ▸ dmRender::RecordRenderScriptInstance()::_scope3937,8,0
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResample()::_scope1601,8,125
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResample()::_scope1625,8,125
 dmTime ▸ engine/dlib/src/dlib/time_posix.cpp ▸ dmTime::GetTime(),72,125
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/bignum_core.c ▸ dm_mbedtls_mpi_core_montmul_init,60,125
 _psa_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/core/psa_crypto.c ▸ dm_psa_mac_abort,76,125
@@ -17449,6 +17465,9 @@ dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::RenderScri
 dmResourceProvider ▸ [section .strtab] ▸ dmResourceProvider::GetUri(),0,60
 dmResourceProvider ▸ [section .symtab] ▸ dmResourceProvider::GetUri(),0,32
 dmResourceProvider ▸ [section .text] ▸ dmResourceProvider::GetUri(),32,32
+dmScript ▸ [section .strtab] ▸ dmScript::DestroyMessageCallback(),0,60
+dmScript ▸ [section .symtab] ▸ dmScript::DestroyMessageCallback(),0,32
+dmScript ▸ [section .text] ▸ dmScript::DestroyMessageCallback(),32,32
 dmScript ▸ [section .symtab] ▸ dmScript::IsMatrix4(),0,48
 dmScript ▸ [section .text] ▸ dmScript::IsMatrix4(),40,40
 dmScript ▸ [section .strtab] ▸ dmScript::IsMatrix4(),0,36
@@ -17764,6 +17783,7 @@ btUnionFind ▸ [section .strtab] ▸ btUnionFind::btUnionFind(),0,42
 btUnionFind ▸ [section .text] ▸ btUnionFind::btUnionFind(),28,28
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_gui.cpp ▸ dmGameSystem::CalcVertexCount()::_scope2266,8,118
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ dmGameSystem::CompCollisionObjectGetIdentifier(),8,118
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::DestroyPlaySoundMessage(),20,118
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ dmGameSystem::GetPhysicsEngineType(),24,118
 dmGameSystem ▸ [section .strtab] ▸ dmGameSystem::GetTileCount(),0,58
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::GetTileCount(),0,32
@@ -17775,9 +17795,9 @@ dmGraphics ▸ [section .strtab] ▸ dmGraphics::SwizzleRGBAToBGRA(),0,46
 dmGraphics ▸ [section .text] ▸ dmGraphics::SwizzleRGBAToBGRA(),40,40
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::SwizzleRGBAToBGRA(),0,32
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanGetSupportedExtension(),16,118
-dmGui ▸ [section .strtab] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3766,0,102
-dmGui ▸ [section .symtab] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3766,0,16
-dmGui ▸ [section .bss] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3766,1,0
+dmGui ▸ [section .strtab] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3769,0,102
+dmGui ▸ [section .symtab] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3769,0,16
+dmGui ▸ [section .bss] ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3769,1,0
 dmPhysics ▸ [section .text] ▸ dmPhysics::ClearGridShapeHulls(),48,48
 dmPhysics ▸ [section .strtab] ▸ dmPhysics::ClearGridShapeHulls(),0,38
 dmPhysics ▸ [section .symtab] ▸ dmPhysics::ClearGridShapeHulls(),0,32
@@ -18058,7 +18078,7 @@ dmRender ▸ engine/render/src/render/font/fontmap.cpp ▸ dmRender::GetTextMetr
 dmRig ▸ [section .strtab] ▸ dmRig::HasPoseMatrixCacheAnimatedPose(),0,61
 dmRig ▸ [section .symtab] ▸ dmRig::HasPoseMatrixCacheAnimatedPose(),0,32
 dmRig ▸ [section .text] ▸ dmRig::HasPoseMatrixCacheAnimatedPose(),20,20
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::SkipToStartFrameNoLock()::_scope1427,8,113
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::SkipToStartFrameNoLock()::_scope1451,8,113
 _Struct_* (library) ▸ engine/ddf/build/armv7-android/ddf/ddf_struct.cpp ▸ dmStructDDF_Struct_FieldsEntry_FIELDS_DESCRIPTOR,48,113
 dmZip ▸ [section .strtab] ▸ dmZip::GetEntryIndex(),0,45
 dmZip ▸ [section .text] ▸ dmZip::GetEntryIndex(),36,36
@@ -18119,7 +18139,6 @@ dmGraphics ▸ [section .text] ▸ dmGraphics::Flip(),20,20
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLGetMaxTextureSize(),8,112
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanEnableVertexBuffer(),12,112
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanGetPipelineState(),16,112
-dmGui ▸ engine/gui/src/gui.cpp ▸ dmGui::DispatchMessage(),20,112
 _SceneDesc_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/gui_ddf.pb.cc ▸ dmGuiDDF_SceneDesc_LayoutDesc_FIELDS_DESCRIPTOR,48,112
 _VelocityResponse_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/physics_ddf.pb.cc ▸ dmPhysicsDDF_VelocityResponse_FIELDS_DESCRIPTOR,48,112
 _RenderPrototypeDesc_* (library) ▸ engine/render/build/armv7-android/render/render_ddf.cpp ▸ dmRenderDDF_RenderPrototypeDesc_MaterialDesc_DESCRIPTOR,40,112
@@ -18185,7 +18204,7 @@ dmScript ▸ engine/script/src/script_types.cpp ▸ dmScript::Types_IsVector4(),
 dmSound ▸ [section .strtab] ▸ dmSound::GetDecoderOutputSettings(),0,67
 dmSound ▸ [section .symtab] ▸ dmSound::GetDecoderOutputSettings(),0,32
 dmSound ▸ [section .text] ▸ dmSound::GetDecoderOutputSettings(),12,12
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResamplePolyphase()::_scope1570,8,111
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResamplePolyphase()::_scope1594,8,111
 dmSys ▸ [section .symtab] ▸ dmSys::GetEngineInfo(),0,48
 dmSys ▸ [section .strtab] ▸ dmSys::GetEngineInfo(),0,43
 dmSys ▸ [section .text] ▸ dmSys::GetEngineInfo(),20,20
@@ -18267,7 +18286,7 @@ dmResource ▸ engine/resource/src/resource_preloader.cpp ▸ dmResource::ReadRe
 dmResource ▸ engine/resource/src/resource.cpp ▸ dmResource::RunFactoryService(),24,110
 dmScript ▸ engine/script/src/script_types.cpp ▸ dmScript::Types_IsVector(),36,110
 dmScript ▸ engine/script/src/script_types.cpp ▸ dmScript::Types_methods,64,110
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResampleIdentity()::_scope1544,8,110
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixResampleIdentity()::_scope1568,8,110
 dmSound ▸ engine/sound/src/sound_android.cpp ▸ dmSound::PlatformIsAudioInterrupted(),20,110
 dmSound ▸ [section .strtab] ▸ dmSound::rmtp_InstanceCount()::n,0,78
 dmSound ▸ [section .symtab] ▸ dmSound::rmtp_InstanceCount()::n,0,32
@@ -18869,7 +18888,7 @@ dmPhysics ▸ [section .strtab] ▸ dmPhysics::SetAngularDamping3D(),0,39
 dmPhysics ▸ [section .symtab] ▸ dmPhysics::SetAngularDamping3D(),0,32
 dmPhysics ▸ [section .text] ▸ dmPhysics::SetAngularDamping3D(),32,32
 _Trigger_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/physics_ddf.pb.cc ▸ dmPhysicsDDF_Trigger_FIELDS_DESCRIPTOR,48,103
-dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::CreateFontVertexData()::_scope639,8,103
+dmRender ▸ engine/render/src/render/font/default/font_default_vertex.cpp ▸ dmRender::CreateFontVertexData()::_scope727,8,103
 dmRender ▸ engine/render/src/render/render.cpp ▸ dmRender::MakeSortBuffer()::_scope800,8,103
 _DisplayProfileQualifier_* (library) ▸ engine/render/build/armv7-android/render/render_ddf.cpp ▸ dmRenderDDF_DisplayProfileQualifier_DESCRIPTOR,40,103
 _DrawText_* (library) ▸ engine/render/build/armv7-android/render/render_ddf.cpp ▸ dmRenderDDF_DrawText_FIELDS_DESCRIPTOR,48,103
@@ -19092,7 +19111,7 @@ btHinge2Constraint ▸ btHinge2Constraint.cpp ▸ btHinge2Constraint::~btHinge2C
 btSliderConstraint ▸ btSliderConstraint.cpp ▸ btSliderConstraint::~btSliderConstraint(),24,100
 btTriangleMeshShape ▸ btTriangleMeshShape.cpp ▸ btTriangleMeshShape::getName(),16,100
 _SetTimeStep_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/collectionproxy_ddf.pb.cc ▸ dmCollectionProxyDDF_SetTimeStep_DESCRIPTOR,40,100
-dmDeviceOpenSL ▸ engine/sound/src/devices/device_opensl.cpp ▸ dmDeviceOpenSL::DefaultSoundDevice458,40,100
+dmDeviceOpenSL ▸ engine/sound/src/devices/device_opensl.cpp ▸ dmDeviceOpenSL::DefaultSoundDevice460,40,100
 dmDoubleLinkedList ▸ engine/dlib/src/dlib/double_linked_list.cpp ▸ dmDoubleLinkedList::ListInit(),24,100
 dmGameObject ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ dmGameObject::CompScriptOnMessage()::_scope404,8,100
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::DestroyComponents()::_scope1403,8,100
@@ -19215,6 +19234,9 @@ dmParticle ▸ [section .strtab] ▸ dmParticle::WriteAttributeToScratchBuffer()
 dmParticle ▸ [section .symtab] ▸ dmParticle::WriteAttributeToScratchBuffer()::__dmLogOnce2451,0,16
 dmParticle ▸ [section .bss] ▸ dmParticle::WriteAttributeToScratchBuffer()::__dmLogOnce2451,1,0
 _Modifier_* (library) ▸ engine/particle/build/armv7-android/particle/particle_ddf.cpp ▸ dmParticleDDF_Modifier_Property_DESCRIPTOR,40,99
+dmRender ▸ [section .strtab] ▸ dmRender::GetViewProjectionMatrix(),0,59
+dmRender ▸ [section .symtab] ▸ dmRender::GetViewProjectionMatrix(),0,32
+dmRender ▸ [section .text] ▸ dmRender::GetViewProjectionMatrix(),8,8
 _RenderPrototypeDesc_* (library) ▸ engine/render/build/armv7-android/render/render_ddf.cpp ▸ dmRenderDDF_RenderPrototypeDesc_DESCRIPTOR,40,99
 dmResource ▸ [section .symtab] ▸ dmResource::DecryptBuffer(),0,48
 dmResource ▸ [section .strtab] ▸ dmResource::DecryptBuffer(),0,35
@@ -19605,7 +19627,7 @@ dmResource ▸ [section .strtab] ▸ dmResource::GetEntryHashLength(),0,51
 dmResource ▸ [section .symtab] ▸ dmResource::GetEntryHashLength(),0,32
 dmResource ▸ [section .text] ▸ dmResource::GetEntryHashLength(),12,12
 dmScript ▸ engine/script/src/script.cpp ▸ dmScript::GetLuaRefCount(),16,95
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixInstance()::_scope1770,8,95
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixInstance()::_scope1794,8,95
 _ResumeRendering_* (library) ▸ engine/script/build/armv7-android/script/sys_ddf.cpp ▸ dmSystemDDF_ResumeRendering_DESCRIPTOR,40,95
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/ecp.c ▸ dm_mbedtls_ecp_mul,44,95
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/sha256.c ▸ dm_mbedtls_sha256_init,40,95
@@ -21288,8 +21310,8 @@ dmScript ▸ [section .text] ▸ dmScript::IsInstanceValid(),4,4
 dmSocket ▸ [section .strtab] ▸ dmSocket::SelectorZero(),0,42
 dmSocket ▸ [section .symtab] ▸ dmSocket::SelectorZero(),0,32
 dmSocket ▸ [section .text] ▸ dmSocket::SelectorZero(),4,4
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::UpdateInternal()::_scope2196,8,78
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::UpdateInternal()::_scope2360,8,78
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::UpdateInternal()::_scope2220,8,78
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::UpdateInternal()::_scope2384,8,78
 dmSys ▸ [section .strtab] ▸ dmSys::SetNetworkConnectivityHost(),0,42
 dmSys ▸ [section .symtab] ▸ dmSys::SetNetworkConnectivityHost(),0,32
 dmSys ▸ [section .text] ▸ dmSys::SetNetworkConnectivityHost(),4,4
@@ -21443,7 +21465,7 @@ dmRender ▸ engine/render/src/render/font/font_renderer.cpp ▸ dmRender::Flush
 dmRender ▸ engine/render/src/render/render_script.cpp ▸ dmRender::RENDER_SCRIPT_FUNCTION_NAMES,16,76
 dmRenderDDF ▸ engine/render/build/armv7-android/render/render_ddf.cpp ▸ dmRenderDDF::RenderPrototypeDesc::m_DDFDescriptor,4,76
 _CompiledStyle_* (library) ▸ engine/render/build/armv7-android/render/font_ddf.cpp ▸ dmRenderDDF_CompiledStyle_font_size_unit_DEFAULT_VALUE,5,76
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixInstances()::_scope2055,8,76
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::MixInstances()::_scope2079,8,76
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/chacha20.c ▸ dm_mbedtls_chacha20_setkey.EXPAND_32_BYTE_K,16,76
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/psa_crypto_mac.c ▸ dm_mbedtls_psa_mac_verify_setup,12,76
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_ssl_set_timer_cb,0,32
@@ -22118,7 +22140,7 @@ _Iridescence_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ 
 _TextureTransform_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_TextureTransform_scale_x_DEFAULT_VALUE,5,69
 _TextureTransform_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_TextureTransform_scale_y_DEFAULT_VALUE,5,69
 dmScript ▸ engine/script/src/script.cpp ▸ dmScript::INSTANCE_NAME,23,69
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Master()::_scope2111,8,69
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Master()::_scope2135,8,69
 dmSoundCodec ▸ engine/sound/src/decoders/decoder_wav.cpp ▸ dmSoundCodec::ima_index_table,16,69
 dmSys ▸ [section .strtab] ▸ dmSys::Stat(),0,33
 dmSys ▸ [section .symtab] ▸ dmSys::Stat(),0,32
@@ -23066,6 +23088,7 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_wor
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_constraint.cpp ▸ dmGameSystem::g_Bullet3DConstraints,32,59
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/box2d/script_box2d.cpp ▸ dmGameSystem::g_InvPhysicsScale,4,59
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_world.cpp ▸ dmGameSystem::g_NextBullet3DWorldId,8,59
+dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sound.cpp ▸ dmGameSystem::g_PlaySoundRequestTag,1,59
 _Animation_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/tile_ddf.pb.cc ▸ dmGameSystemDDF_Animation_id_DEFAULT_VALUE,2,59
 _SetText_* (library) ▸ engine/gamesys/build/armv7-android/gamesys/label_ddf.pb.cc ▸ dmGameSystemDDF_SetText_text_DEFAULT_VALUE,2,59
 _PathSettings_* (library) ▸ engine/graphics/build/armv7-android/graphics/graphics_ddf.cpp ▸ dmGraphics_PathSettings_path_DEFAULT_VALUE,2,59
@@ -23308,6 +23331,7 @@ _FontDesc_* (library) ▸ engine/render/build/armv7-android/render/font_ddf.cpp 
 _FontDesc_* (library) ▸ engine/render/build/armv7-android/render/font_ddf.cpp ▸ dmRenderDDF_FontDesc_size_DEFAULT_VALUE,5,56
 dmResource ▸ engine/resource/src/resource.cpp ▸ dmResource::MAX_RESOURCES_KEY,4,56
 _EventKey_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_EventKey_integer_DEFAULT_VALUE,5,56
+dmScript ▸ engine/script/src/script.cpp ▸ dmScript::CALLBACK_CONTEXT_ID_KEY,1,56
 dmScript ▸ engine/script/src/script_ddf.cpp ▸ dmScript::DDF_TYPE_NAME_HASH_QUAT,8,56
 dmScript ▸ engine/script/src/script_vmath.cpp ▸ dmScript::Matrix4_methods,8,56
 dmScript ▸ engine/gamesys/src/gamesys/scripts/script_buffer.cpp ▸ dmScript::SCRIPT_BUFFER_TYPE_HASH,4,56
@@ -23553,6 +23577,7 @@ _IK_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_
 _Material_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_Material_name_DEFAULT_VALUE,2,53
 _Model_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_Model_bone_id_DEFAULT_VALUE,9,53
 dmScript ▸ engine/script/src/script_vmath.cpp ▸ dmScript::Quat_methods,8,53
+dmScript ▸ engine/script/src/script.cpp ▸ dmScript::g_MessageCallbackTag,1,53
 _mbedtls_* (library) ▸ [section .strtab] ▸ dm_mbedtls_ecp_grp_id_list.init_done,0,37
 _mbedtls_* (library) ▸ [section .symtab] ▸ dm_mbedtls_ecp_grp_id_list.init_done,0,16
 _mbedtls_* (library) ▸ [section .bss] ▸ dm_mbedtls_ecp_grp_id_list.init_done,1,0
@@ -23646,7 +23671,7 @@ _Bone_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDD
 _IK_* (library) ▸ engine/rig/build/armv7-android/rig/rig_ddf.cpp ▸ dmRigDDF_IK_mix_DEFAULT_VALUE,5,51
 dmScript ▸ engine/script/src/script.cpp ▸ dmScript::INSTANCE_NAME_HASH,4,51
 dmScript ▸ engine/script/src/script.cpp ▸ dmScript::g_LuaReferenceCount,4,51
-dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Update()::_scope2393,8,51
+dmSound ▸ engine/sound/src/sound.cpp ▸ dmSound::Update()::_scope2417,8,51
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/platform/platform_util.c ▸ dm_mbedtls_platform_dev_random,4,51
 _mbedtls_* (library) ▸ engine/dlib/src/mbedtls/tf-psa-crypto/platform/threading.c ▸ dm_mbedtls_threading_readdir_mutex,8,51
 do_nothing ▸ engine/script/src/luasocket/except.c ▸ do_nothing,8,51
@@ -24220,4 +24245,4 @@ vkCmdDraw ▸ engine/graphics/src/vulkan/graphics_vulkan_dynamic.cpp ▸ vkCmdDr
 g_Window ▸ engine/gamesys/src/gamesys/scripts/window/script_window_android.cpp ▸ g_Window,20,25
 [LOAD #3 [RW]] ▸ Source unavailable ▸ [LOAD #3 [RW]],15,0
 [section .fini_array] ▸ Source unavailable ▸ [section .fini_array],8,8
-[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,7
+[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,6

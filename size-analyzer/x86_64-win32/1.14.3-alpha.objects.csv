@@ -1,14 +1,14 @@
 objects,filesize
 engine.rc.res,411536
-[Unattributed .pdata],340992
+[Unattributed .pdata],341504
 basisu_transcoder.cpp.obj,243127
-[Unattributed .text],228512
+[Unattributed .text],228612
 vector_algorithms.obj,209650
 input.obj,192520
 output.obj,158927
 gameobject.cpp.obj,117271
-graphics_dx12.cpp.obj,110975
-gui.cpp.obj,108316
+graphics_dx12.cpp.obj,111085
+gui.cpp.obj,108382
 undname.obj,97546
 lz4hc.c.obj,95077
 zip.c.obj,93024
@@ -30,7 +30,7 @@ script_vmath.cpp.obj,45539
 physics_3d.cpp.obj,45453
 btCollisionWorld.cpp.obj,44095
 btConvexHullComputer.cpp.obj,42062
-[Unattributed .rdata],41696
+[Unattributed .rdata],41724
 btSequentialImpulseConstraintSolver.cpp.obj,41312
 lj_parse.c.obj,41134
 script_bullet3d_world.cpp.obj,40825
@@ -38,18 +38,18 @@ btDiscreteDynamicsWorld.cpp.obj,40506
 script_box2d_joint_v2.cpp.obj,40229
 input.cpp.obj,40127
 ssl_tls.c.obj,39953
-script_resource.cpp.obj,39569
+script_resource.cpp.obj,39483
 comp_mesh.cpp.obj,39275
 graphics.cpp.obj,38748
 render_script.cpp.obj,38166
-sound.cpp.obj,37045
+sound.cpp.obj,37386
 btConeTwistConstraint.cpp.obj,36960
 resource_preloader.cpp.obj,36135
 data.cpp.obj,35748
 resource.cpp.obj,35124
 engine.cpp.obj,33890
+script.cpp.obj,32851
 lj_record.c.obj,32366
-script.cpp.obj,31985
 gameobject_script.cpp.obj,31632
 script_box2d_body_v2.cpp.obj,31393
 btQuantizedBvh.cpp.obj,31376
@@ -70,7 +70,7 @@ comp_label.cpp.obj,25541
 btGImpactCollisionAlgorithm.cpp.obj,25383
 material.cpp.obj,24965
 btGeneric6DofSpring2Constraint.cpp.obj,24869
-layout_vertex.cpp.obj,24656
+layout_vertex.cpp.obj,24689
 lj_ffrecord.c.obj,24238
 res_font.cpp.obj,23788
 btMiniSDF.cpp.obj,23679
@@ -114,6 +114,7 @@ btGjkPairDetector.cpp.obj,15765
 sound_dsp_simd512.cpp.obj,15757
 comp_model_pbr.cpp.obj,15407
 script_bullet3d_rigid_body.cpp.obj,15131
+font_default_vertex.cpp.obj,14981
 comp_collision_object_box2d.cpp.obj,14893
 framing.c.obj,14859
 http_client.cpp.obj,14583
@@ -141,7 +142,6 @@ comp_collection_proxy.cpp.obj,12461
 aes.c.obj,12456
 res_gui.cpp.obj,12437
 lcidtoname_downlevel.obj,12411
-font_default_vertex.cpp.obj,12402
 btPolyhedralContactClipping.cpp.obj,12383
 script_graphics.cpp.obj,12359
 script_sys.cpp.obj,12338
@@ -152,6 +152,7 @@ setup.c.obj,12065
 resource_mounts.cpp.obj,12031
 http_service.cpp.obj,11798
 script_model.cpp.obj,11763
+comp_sound.cpp.obj,11720
 lib_ffi.c.obj,11679
 [Headers and other bytes],11592
 res_model.cpp.obj,11571
@@ -170,10 +171,9 @@ script_box2d_fixture_v2.cpp.obj,10882
 text_layout_legacy.cpp.obj,10731
 lj_alloc.c.obj,10612
 btConvexPolyhedron.cpp.obj,10587
-comp_sound.cpp.obj,10563
 btCompoundShape.cpp.obj,10554
 component_render.cpp.obj,10531
-comp_script.cpp.obj,10451
+comp_script.cpp.obj,10445
 wsetlocale.obj,10360
 btOverlappingPairCache.cpp.obj,10334
 res_material.cpp.obj,10293
@@ -359,8 +359,8 @@ data_storage.cpp.obj,4605
 btBoxShape.cpp.obj,4603
 ctr_drbg.c.obj,4577
 lj_strscan.c.obj,4532
-script_sound.cpp.obj,4522
 fpexcept.obj,4516
+script_sound.cpp.obj,4445
 init.obj,4435
 btStridingMeshInterface.cpp.obj,4434
 ccm.c.obj,4398
@@ -787,9 +787,9 @@ array.cpp.obj,520
 trig_lookup.cpp.obj,520
 log_f_inv_dword_table.obj,516
 two_to_jby64_table.obj,512
+physics_common.cpp.obj,508
 fgetc.obj,502
 strtok_s.obj,500
-physics_common.cpp.obj,499
 engine_main.cpp.obj,495
 load_addrs_win32.cpp.obj,489
 lua_source_ddf.cpp.obj,487

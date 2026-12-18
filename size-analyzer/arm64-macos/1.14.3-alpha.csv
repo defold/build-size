@@ -1,23 +1,23 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1053724,1042876
-dmGameSystem,772216,770408
-dmScript,679800,155372
-dmGameObject,414548,414532
+[__LINKEDIT],1052337,1043777
+dmGameSystem,773048,771240
+dmScript,681376,156948
+dmGameObject,414562,414546
 _lj_* (library),265868,265868
-"_TEXT,_* (library)",211620,211620
-dmRender,186501,186365
-dmGui,151855,150887
+"_TEXT,_* (library)",211744,211744
+dmRender,188454,188318
+dmGui,151934,150966
 dmGraphics,141836,140916
 dmCrash,117061,12445
 basist,114828,99973
 MTL,110381,99677
-dmSound,109615,109599
-dmHID,90647,90647
+dmSound,110276,110260
+dmHID,91013,91013
 dmResource,72234,72234
 dmHashTable<>,69479,69479
 _GLOBAL_* (library),60040,60040
-dmPhysics,54182,54182
-_dm_* (library),48484,48484
+dmPhysics,54194,54194
+_dm_* (library),48496,48496
 dmParticle,45698,45698
 dmJson,39562,39562
 _recff_* (library),37211,37211
@@ -26,7 +26,6 @@ dmRig,33046,33046
 std,32920,32920
 _OUTLINED_* (library),31045,31045
 _parse_* (library),27027,27027
-[__TEXT],26930,26930
 btCollisionWorld,26602,26602
 _fold_* (library),25199,25199
 btConvexHullInternal,24846,24846
@@ -35,6 +34,7 @@ _ZNSt3_* (library),23712,23712
 _dmGameSystemDDF_* (library),23078,22634
 _libnogg_* (library),22888,22888
 dmInput,22717,21713
+[__TEXT],22624,22624
 _load_* (library),22392,22392
 dmEngine,22270,22254
 btSequentialImpulseConstraintSolver,21824,21824
@@ -74,7 +74,7 @@ btAxisSweep3Internal<>,8851,8851
 _DATA_* (library),8688,8688
 _create_* (library),8477,8477
 dmSocket,8439,8439
-__MergedGlobals,8424,7744
+__MergedGlobals,8416,7736
 _dmGameObjectDDF_* (library),8354,8254
 btHashedOverlappingPairCache,8175,8175
 btRigidBody,8174,8174
@@ -550,6 +550,7 @@ b2Timer,395,395
 GenerateGlyphByIndex(),394,394
 _imdct_* (library),394,394
 btActivatingCollisionAlgorithm,391,391
+_b2Vec2_* (library),389,389
 FontOutlineBoundsCubicTo(),386,386
 FieldsConflict(),383,383
 FontGetDecorationFaceColors(),382,382
@@ -579,6 +580,7 @@ _ConfigFileGetInt,358,358
 dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
 BoundsGlyph(),353,353
+GetGlyphUnpaddedBounds(),353,353
 dmEngineCreate(),352,352
 ParseIndex(),349,349
 _dmEngineDDF_* (library),347,347
@@ -586,7 +588,6 @@ InterpolateKnotProperties(),346,346
 ReleaseSlot(),346,346
 _ZN10dmGraphicsL9MetalFlipEPNS_* (library),346,346
 TextToCodePoints(),341,341
-_b2Vec2_* (library),341,341
 _newtab,340,340
 _ZN5dmHIDL16InstallObserversEPNS_* (library),340,340
 FontGenDestroyJobData(),336,336
@@ -598,7 +599,6 @@ JobThread(),334,334
 FontCreateGlyphBank(),332,332
 TextLayoutDecorationRequiresGlyphSegments(),331,331
 _zlength_* (library),331,331
-GetGlyphUnpaddedBounds(),329,329
 FontCreateEffectCache(),327,327
 _DataStoreSchedulerEvent,325,325
 _JobSystemCreateJob,324,324
@@ -792,7 +792,7 @@ FontGetGlyph(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
 _ComponentTypeScript66,167,39
-_ComponentTypeSound601,167,39
+_ComponentTypeSound700,167,39
 _ResourceTypeScript151,167,39
 _ComponentTypeGui4227,166,38
 _ResourceTypeFont1307,166,38

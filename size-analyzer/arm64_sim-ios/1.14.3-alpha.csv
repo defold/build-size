@@ -1,29 +1,29 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1043014,1034774
-dmGameSystem,768567,766935
-dmScript,679752,155324
-dmGameObject,414614,414598
-"_TEXT,_* (library)",199887,199887
-dmRender,186080,185944
+[__LINKEDIT],1041627,1035707
+dmGameSystem,769399,767767
+dmScript,681328,156900
+dmGameObject,414628,414612
+"_TEXT,_* (library)",200019,200019
+dmRender,188033,187897
 _lj_* (library),176851,176851
-dmGui,151855,150887
+dmGui,151934,150966
 dmGraphics,142350,141430
 basist,117838,102983
 dmCrash,117061,10453
-dmSound,110665,110497
+dmSound,111326,111158
 MTL,110381,99677
-dmHID,84600,84600
+dmHID,84966,84966
 dmResource,72097,72097
 dmHashTable<>,69479,69479
 _GLOBAL_* (library),59944,59944
-dmPhysics,54182,54062
-_dm_* (library),47836,47836
+dmPhysics,54194,54074
+_dm_* (library),47832,47832
 dmParticle,45698,45698
 dmJson,39746,39746
 dmRig,33046,33046
 std,32920,32920
-[__TEXT],31787,31787
 _OUTLINED_* (library),30133,30133
+[__TEXT],27489,27489
 _parse_* (library),27011,27011
 btCollisionWorld,26602,26590
 btConvexHullInternal,24846,24846
@@ -73,7 +73,7 @@ _dmGameObjectDDF_* (library),8354,8254
 btHashedOverlappingPairCache,8175,8175
 btRigidBody,8174,8174
 RefreshObjectStyles(),7884,7884
-__MergedGlobals,7840,5384
+__MergedGlobals,7832,5376
 btDbvt,7506,7506
 btSliderConstraint,7326,7326
 [__DATA],7292,12
@@ -582,6 +582,7 @@ dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
 jc,354,354
 BoundsGlyph(),353,353
+GetGlyphUnpaddedBounds(),353,353
 dmEngineCreate(),352,352
 ParseIndex(),349,349
 _dmEngineDDF_* (library),347,347
@@ -601,7 +602,6 @@ JobThread(),334,334
 FontCreateGlyphBank(),332,332
 TextLayoutDecorationRequiresGlyphSegments(),331,331
 _zlength_* (library),331,331
-GetGlyphUnpaddedBounds(),329,329
 FontCreateEffectCache(),327,327
 _UpdateWindowSize,326,326
 +[EAGLView createView:recreate:],325,325
@@ -622,6 +622,7 @@ BroadphaseAabbTester,312,312
 FontOutlineBoundsMerge(),310,310
 TextLayoutRelease(),310,310
 _cpparser,310,310
+_b2Vec2_* (library),309,309
 _close_* (library),309,309
 _dmHashBufferNoReverse64,309,309
 BroadphaseRayTester,308,308
@@ -675,7 +676,6 @@ _make_* (library),264,264
 DeleteStructStorage(),262,262
 _ContextRegistrySetByHash,262,262
 _ConfigFileGetString,261,261
-_b2Vec2_* (library),261,261
 FontGenAddGlyphByIndex(),260,260
 _FontGetTextClusterPivot,257,257
 EvaluateSegmentPoint(),254,254
@@ -824,7 +824,7 @@ FontGetGlyph(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
 _ComponentTypeScript66,167,39
-_ComponentTypeSound601,167,39
+_ComponentTypeSound700,167,39
 _ResourceTypeScript151,167,39
 -[BaseView textRangeFromPosition:toPosition:],166,166
 -[BaseView touchStart:withTouch:],166,166

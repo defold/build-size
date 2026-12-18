@@ -1,22 +1,22 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1353879,1339239
-dmGameSystem,947185,941609
-dmScript,692734,168102
-dmRender,308524,307548
+[__LINKEDIT],1352492,1339916
+dmGameSystem,948093,942509
+dmScript,694306,169674
+dmRender,312097,311121
 _lj_* (library),289997,289997
-dmGameObject,241830,241814
-dmGui,211699,210651
-"_TEXT,_* (library)",185279,185279
+dmGameObject,241190,241174
+dmGui,211752,210704
+"_TEXT,_* (library)",185383,185383
 dmGraphics,170849,169905
-dmSound,142144,141848
-basist,137151,122287
+dmSound,142713,142417
+basist,137153,122289
 dmCrash,117675,10995
 dmHashTable<>,113707,113707
 MTL,110393,99689
-dmHID,98483,98203
+dmHID,98849,98569
 dmResource,80604,80604
 dmParticle,76191,76007
-dmPhysics,64257,64137
+dmPhysics,64273,64153
 dmRig,61774,61750
 _GLOBAL_* (library),58896,58896
 _dm_* (library),53176,53176
@@ -40,9 +40,9 @@ _load_* (library),25285,25285
 btDiscreteDynamicsWorld,23701,23701
 _dmGameSystemDDF_* (library),23254,22810
 _cp_* (library),22289,22289
+[__TEXT],22109,22109
 btConeTwistConstraint,21020,21020
 btGeneric6DofSpring2Constraint,20737,20737
-[__TEXT],19605,19605
 btConvexConvexAlgorithm,18594,18594
 _dmRenderDDF_* (library),18137,17793
 _dmRigDDF_* (library),16715,16519
@@ -72,8 +72,8 @@ dmConfigFile,10085,10085
 _expr_* (library),10045,10045
 _dmPhysicsDDF_* (library),9859,9811
 btDbvt,9670,9670
+FontCreateLayoutVertices(),9644,9644
 btSliderConstraint,9584,9584
-FontCreateLayoutVertices(),9552,9552
 _crec_* (library),9447,9447
 dmConnectionPool,9438,9438
 _crc_* (library),9319,8295
@@ -113,7 +113,7 @@ _DATA_* (library),5760,5760
 btConvexPlaneCollisionAlgorithm,5734,5734
 _opt_* (library),5700,5700
 dmLiveUpdate,5688,5648
-_Register_* (library),5686,5598
+_Register_* (library),5678,5598
 dmDeviceAVAudio,5646,5646
 dmSys,5618,5534
 FontVectorPaintAddGlyph(),5508,5508
@@ -143,6 +143,7 @@ _trace_* (library),4649,4649
 btGImpactMeshShape,4639,4639
 _hdr_* (library),4591,4591
 btOptimizedBvh,4588,4588
+FontPrepareSpatialGradientBounds(),4531,4531
 b2WeldJoint,4502,4502
 b2PulleyJoint,4488,4488
 btGeneric6DofSpringConstraint,4445,4445
@@ -159,7 +160,6 @@ b2Island,4221,4221
 btCollisionDispatcher,4200,4200
 ParseOpeningTag(),4198,4198
 _dmModelDDF_* (library),4192,4112
-FontPrepareSpatialGradientBounds(),4159,4159
 _snap_* (library),4147,4147
 btGImpactQuantizedBvh,4134,4134
 _socket_* (library),4126,4126
@@ -290,11 +290,11 @@ btCompoundLeafCallback,1690,1690
 btCompoundCompoundLeafCallback,1671,1671
 b2TimeOfImpact(),1648,1648
 btUniversalConstraint,1641,1641
+_b2Vec2_* (library),1633,1633
 CloseCurveFrame(),1632,1632
 BlurVectorShadow(),1619,1619
 FontResolveGlyphLayerRenderData(),1597,1597
 _cpcparser,1595,1595
-_b2Vec2_* (library),1585,1585
 btDoSimplex3(),1561,1561
 _scalar_* (library),1558,1558
 _auxiliar_* (library),1538,1538
@@ -504,6 +504,7 @@ _loop_* (library),571,571
 DictGet(),565,565
 Engine,562,562
 _map_* (library),562,562
+GetGlyphUnpaddedBounds(),561,561
 PointCurveDistanceSquaredFromRoots(),561,561
 _dmHashFinal64,559,559
 FontPackEffect(),557,557
@@ -528,7 +529,6 @@ gResolveSingleConstraintRowGeneric_sse2(),518,518
 TestInternalObjects(),516,516
 _luaopen_* (library),516,516
 FontLoadFromMemoryTTF(),515,515
-GetGlyphUnpaddedBounds(),513,513
 _DataStoreCreate,513,513
 dmSystemDDF,513,513
 _dmHashBuffer64,512,512
@@ -803,7 +803,7 @@ GetANGLEDisplay(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
 _ComponentTypeScript66,167,39
-_ComponentTypeSound601,167,39
+_ComponentTypeSound700,167,39
 _ResourceTypeScript151,167,39
 _hookf,167,167
 _sload,167,167

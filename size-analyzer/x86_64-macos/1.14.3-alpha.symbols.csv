@@ -1,11 +1,11 @@
 symbol_path,vmsize,filesize
-[__LINKEDIT] ▸ Source unavailable ▸ [__LINKEDIT],1353879,1339239
+[__LINKEDIT] ▸ Source unavailable ▸ [__LINKEDIT],1352492,1339916
 dmScript ▸ Source unavailable ▸ dmScript::g_saveload,524331,43
-"_TEXT,_* (library) ▸ Source unavailable ▸ [__TEXT,__cstring]",133776,133776
+"_TEXT,_* (library) ▸ Source unavailable ▸ [__TEXT,__cstring]",133856,133856
 dmSound ▸ Source unavailable ▸ dmSound::_pfb,65619,65619
 dmRender ▸ Source unavailable ▸ dmRender::CreateVertexDeclarations(),63030,63030
 dmHashTable<> ▸ Source unavailable ▸ dmHashTable<>::SetCapacity(),60303,60303
-dmHID ▸ Source unavailable ▸ dmHID::EncodeGamepadGUID()::hex,57155,57155
+dmHID ▸ Source unavailable ▸ dmHID::EncodeGamepadGUID()::hex,57521,57521
 dmCrash ▸ Source unavailable ▸ dmCrash::g_PreviousAppState,51778,50
 dmCrash ▸ Source unavailable ▸ dmCrash::g_AppState,51770,42
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RenderListDispatch(),45262,45262
@@ -14,18 +14,19 @@ dmHashTable<> ▸ Source unavailable ▸ dmHashTable<>::Put(),35123,35123
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::AcquireResources(),32781,32781
 _GLOBAL_* (library) ▸ Source unavailable ▸ __GLOBAL__sub_I_metal_cpp.cpp,31326,31326
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResourceReloadedCallback(),25644,25644
-"_TEXT,_* (library) ▸ Source unavailable ▸ [__TEXT,__unwind_info]",24504,24504
+"_TEXT,_* (library) ▸ Source unavailable ▸ [__TEXT,__unwind_info]",24528,24528
 _load_* (library) ▸ Source unavailable ▸ stbi__load_main(),24368,24368
+[__TEXT] ▸ Source unavailable ▸ [__TEXT],22109,22109
 dmJson ▸ Source unavailable ▸ dmJson::(anonymous namespace)::DIGIT_PAIRS,21912,21912
 dmRender ▸ Source unavailable ▸ dmRender::DrawRenderList(),20935,20935
 _libnogg_* (library) ▸ Source unavailable ▸ __libnogg_vorbis_decode_packet,20415,20415
-[__TEXT] ▸ Source unavailable ▸ [__TEXT],19605,19605
 dmHashTable<> ▸ Source unavailable ▸ dmHashTable<>::Erase(),17560,17560
 std ▸ Source unavailable ▸ std::__1::__introsort<>(),15629,15629
 RefreshObjectStyles() ▸ Source unavailable ▸ RefreshObjectStyles(),15199,15199
 TextLayoutResolveMarkup() ▸ Source unavailable ▸ TextLayoutResolveMarkup(),15027,15027
 dmObjectPool<> ▸ Source unavailable ▸ dmObjectPool<>::Free(),14714,14714
 btConvexConvexAlgorithm ▸ Source unavailable ▸ btConvexConvexAlgorithm::processCollision(),14343,14343
+dmRender ▸ Source unavailable ▸ dmRender::CreateFontVertexDataFromTextLayout(),13136,13136
 dmGameObject ▸ Source unavailable ▸ dmGameObject::SpawnFromCollection(),12809,12809
 dmParticle ▸ Source unavailable ▸ dmParticle::UpdateEmitter(),12364,12364
 dmParticle ▸ Source unavailable ▸ dmParticle::DebugRender(),12159,12159
@@ -36,10 +37,9 @@ basist ▸ Source unavailable ▸ basist::g_astc_unquant,10797,45
 dmEasing ▸ Source unavailable ▸ dmEasing::EASING_LOOKUP,10710,10710
 dmObjectPool<> ▸ Source unavailable ▸ dmObjectPool<>::SetCapacity(),10563,10563
 basist ▸ Source unavailable ▸ basist::basisu_lowlevel_etc1s_transcoder::transcode_slice(),10557,10557
-dmRender ▸ Source unavailable ▸ dmRender::CreateFontVertexDataFromTextLayout(),10336,10336
 _lj_* (library) ▸ Source unavailable ▸ _lj_strfmt_wfnum,9889,9889
 dmSound ▸ Source unavailable ▸ dmSound::UpdateInternal(),9786,9786
-FontCreateLayoutVertices() ▸ Source unavailable ▸ FontCreateLayoutVertices(),9552,9552
+FontCreateLayoutVertices() ▸ Source unavailable ▸ FontCreateLayoutVertices(),9644,9644
 "_TEXT,_* (library) ▸ Source unavailable ▸ [__TEXT,__objc_methname]",9177,9177
 dmEngine ▸ Source unavailable ▸ dmEngine::Init(),9121,9121
 _parse_* (library) ▸ Source unavailable ▸ _parse_chunk,8941,8941
@@ -115,19 +115,19 @@ dmGraphics ▸ Source unavailable ▸ dmGraphics::NewRenderTarget(),4586,4586
 _parse_* (library) ▸ Source unavailable ▸ _parse_codebooks,4577,4577
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompTileGridRender(),4571,4571
 btPolyhedralConvexShape ▸ Source unavailable ▸ btPolyhedralConvexShape::initializePolyhedralFeatures(),4542,4542
+FontPrepareSpatialGradientBounds() ▸ Source unavailable ▸ FontPrepareSpatialGradientBounds(),4531,4531
 _recff_* (library) ▸ Source unavailable ▸ _recff_cdata_arith,4531,4531
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalNewRenderTarget(),4522,4522
 btGeneric6DofSpring2Constraint ▸ Source unavailable ▸ btGeneric6DofSpring2Constraint::get_limit_motor_info2(),4510,4510
 basist ▸ Source unavailable ▸ basist::basisu_lowlevel_uastc_ldr_4x4_transcoder::transcode_slice(),4506,4506
 _expr_* (library) ▸ Source unavailable ▸ _expr_binop,4428,4428
 dmGui ▸ Source unavailable ▸ dmGui::InitializeScript(),4331,4331
+dmSound ▸ Source unavailable ▸ dmSound::Initialize(),4319,4319
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompParticleFXOnMessage(),4315,4315
 dmRender ▸ Source unavailable ▸ dmRender::DrawText(),4263,4263
 btCompoundCompoundCollisionAlgorithm ▸ Source unavailable ▸ btCompoundCompoundCollisionAlgorithm::processCollision(),4244,4244
 ParseOpeningTag() ▸ Source unavailable ▸ ParseOpeningTag(),4198,4198
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalSetRenderTargetSize(),4179,4179
-dmSound ▸ Source unavailable ▸ dmSound::Initialize(),4175,4175
-FontPrepareSpatialGradientBounds() ▸ Source unavailable ▸ FontPrepareSpatialGradientBounds(),4159,4159
 dmPhysics ▸ Source unavailable ▸ dmPhysics::StepWorld3D(),4132,4132
 MarkupCreateInternal() ▸ Source unavailable ▸ MarkupCreateInternal(),4113,4113
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalNewContext(),4089,4089
@@ -259,6 +259,7 @@ dmGameObject ▸ Source unavailable ▸ dmGameObject::PropertyContainerCreateFro
 btGeneric6DofSpring2Constraint ▸ Source unavailable ▸ btGeneric6DofSpring2Constraint::serialize(),2770,2770
 _cploop_* (library) ▸ Source unavailable ▸ _cploop_opt,2748,2748
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SetRenderConstant(),2747,2747
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundOnMessage(),2745,2745
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SetMaterial(),2742,2742
 gridRaycast<>() ▸ Source unavailable ▸ gridRaycast<>(),2735,2735
 dmParticle ▸ Source unavailable ▸ dmParticle::Update(),2729,2729
@@ -270,7 +271,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompParticleFXUpdate(),268
 dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_MOUSE_BUTTON_8,2679,2679
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetModelPBRContext()::context,2674,138
 b2World ▸ Source unavailable ▸ b2World::DrawShape(),2668,2668
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundOnMessage(),2665,2665
 _dmHashBuffer32.cold.1 ▸ Source unavailable ▸ _dmHashBuffer32.cold.1,2662,2662
 FontGetLayoutVertexMetrics() ▸ Source unavailable ▸ FontGetLayoutVertexMetrics(),2660,2660
 dmHttpService ▸ Source unavailable ▸ dmHttpService::HandleRequest(),2656,2656
@@ -280,7 +280,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Shape_SetShape(),2645,2645
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CheckAtlasArguments(),2641,2641
 dmGameObject ▸ Source unavailable ▸ dmGameObject::GetProperty(),2637,2637
 "_DATA,_* (library) ▸ Source unavailable ▸ [__DATA,__la_symbol_ptr]",2632,2632
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CreateTextureAsync(),2629,2629
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSpriteUpdate(),2627,2627
 dmRender ▸ Source unavailable ▸ dmRender::SetDisplayProfiles(),2622,2622
 dmInput ▸ Source unavailable ▸ dmInput::GetGamepadConfig(),2617,2617
@@ -289,6 +288,7 @@ _tdefl_* (library) ▸ Source unavailable ▸ _tdefl_compress_normal,2599,2599
 basist ▸ Source unavailable ▸ basist::huffman_decoding_table::init(),2589,2589
 _find_* (library) ▸ Source unavailable ▸ _find_quantized_collision_pairs_recursive(),2584,2584
 dmGameObject ▸ Source unavailable ▸ dmGameObject::SetParent(),2583,2583
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CreateTextureAsync(),2581,2581
 dmGui ▸ Source unavailable ▸ dmGui::DeleteNode(),2565,2565
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RunBatchedEventCallback(),2547,2547
 _GLOBAL_* (library) ▸ Source unavailable ▸ __GLOBAL__sub_I_gui.cpp,2520,2520
@@ -345,7 +345,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RenderTextNodes(),2174,217
 dmGui ▸ Source unavailable ▸ dmGui::UpdateScene(),2169,2169
 btPrimitiveTriangle ▸ Source unavailable ▸ btPrimitiveTriangle::clip_triangle(),2168,2168
 btMinkowskiPenetrationDepthSolver ▸ Source unavailable ▸ btMinkowskiPenetrationDepthSolver::calcPenDepth(),2166,2166
-dmGameObject ▸ Source unavailable ▸ dmGameObject::GetEulerRotation(),2164,2164
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CreateVertexData(),2157,2157
 dmGameObject ▸ Source unavailable ▸ dmGameObject::InitInstance(),2145,2145
 dmGameObject ▸ Source unavailable ▸ dmGameObject::UpdateTransformsForInstance(),2145,2145
@@ -439,6 +438,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResRenderTargetRecreate(),
 btSequentialImpulseConstraintSolver ▸ Source unavailable ▸ btSequentialImpulseConstraintSolver::getOrInitSolverBody(),1845,1845
 dmGameObject ▸ Source unavailable ▸ dmGameObject::RegisterPrototype(),1825,1825
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Material_SetVertexAttributes(),1822,1822
+dmGameObject ▸ Source unavailable ▸ dmGameObject::CompScriptOnMessage(),1817,1817
 dmWindowState ▸ Source unavailable ▸ dmWindowState::Load(),1816,1816
 ReverseHashContainer ▸ Source unavailable ▸ ReverseHashContainer::Enable(),1814,1814
 btOptimizedBvh ▸ Source unavailable ▸ btOptimizedBvh::build(),1814,1814
@@ -463,10 +463,10 @@ b2GearJoint ▸ Source unavailable ▸ b2GearJoint::SolvePositionConstraints(),1
 _lj_* (library) ▸ Source unavailable ▸ _lj_snap_restore,1761,1761
 _cp_* (library) ▸ Source unavailable ▸ _cp_decl_spec,1758,1758
 btManifoldResult ▸ Source unavailable ▸ btManifoldResult::addContactPoint(),1753,1753
-dmGameObject ▸ Source unavailable ▸ dmGameObject::CompScriptOnMessage(),1753,1753
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::LuaModelComp_AnimationLayer(),1749,1749
 btSequentialImpulseConstraintSolver ▸ Source unavailable ▸ btSequentialImpulseConstraintSolver::setupContactConstraint(),1748,1748
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SetTexture(),1746,1746
+dmScript ▸ Source unavailable ▸ dmScript::CreateCallbackRef(),1745,1745
 dmResource ▸ Source unavailable ▸ dmResource::SelectDependencies(),1743,1743
 Layout<>() ▸ Source unavailable ▸ Layout<>(),1742,1742
 dmResource ▸ Source unavailable ▸ dmResource::CommitResourceRecreate(),1738,1738
@@ -513,10 +513,12 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetConstantValuesFromLua()
 dmGui ▸ Source unavailable ▸ dmGui::PlayNodeParticlefx(),1643,1643
 dmGameObject ▸ Source unavailable ▸ dmGameObject::UpdateTransforms(),1642,1642
 ReverseHashContainer ▸ Source unavailable ▸ ReverseHashContainer::FinalizeReverseHashState<>(),1636,1636
+_b2Vec2_* (library) ▸ Source unavailable ▸ _b2Vec2_zero,1633,1633
 CloseCurveFrame() ▸ Source unavailable ▸ CloseCurveFrame(),1632,1632
 dmScript ▸ Source unavailable ▸ dmScript::AddTimer(),1630,1630
 b2WheelJoint ▸ Source unavailable ▸ b2WheelJoint::InitVelocityConstraints(),1629,1629
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::LuaTableToArray<>(),1627,1627
+dmSound ▸ Source unavailable ▸ dmSound::NewSoundInstance(),1627,1627
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollectionFactoryUpdate(),1625,1625
 BlurVectorShadow() ▸ Source unavailable ▸ BlurVectorShadow(),1619,1619
 b2PrismaticJoint ▸ Source unavailable ▸ b2PrismaticJoint::InitVelocityConstraints(),1617,1617
@@ -528,6 +530,7 @@ btGeneric6DofSpring2Constraint ▸ Source unavailable ▸ btGeneric6DofSpring2Co
 dmRender ▸ Source unavailable ▸ dmRender::CreateFontVertexData(),1608,1608
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RequestGuiTextPrewarm(),1607,1607
 btQuantizedBvhTree ▸ Source unavailable ▸ btQuantizedBvhTree::_build_sub_tree(),1602,1602
+dmGameObject ▸ Source unavailable ▸ dmGameObject::GetEulerRotation(),1600,1600
 FontResolveGlyphLayerRenderData() ▸ Source unavailable ▸ FontResolveGlyphLayerRenderData(),1597,1597
 dmGameObject ▸ Source unavailable ▸ dmGameObject::NewInstance(),1596,1596
 _cpcparser ▸ Source unavailable ▸ _cpcparser,1595,1595
@@ -537,10 +540,8 @@ _ZNSt3_* (library) ▸ Source unavailable ▸ __ZNSt3__127__insertion_sort_incom
 btDbvtBroadphase ▸ Source unavailable ▸ btDbvtBroadphase::btDbvtBroadphase(),1590,1590
 dmRig ▸ Source unavailable ▸ dmRig::PlayAnimation(),1589,1589
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CheckCreateTextureResourceParams(),1588,1588
-_b2Vec2_* (library) ▸ Source unavailable ▸ _b2Vec2_zero,1585,1585
 dmGui ▸ Source unavailable ▸ dmGui::LuaGetLayoutObjects(),1585,1585
 _cp_* (library) ▸ Source unavailable ▸ _cp_decl_struct,1584,1584
-dmSound ▸ Source unavailable ▸ dmSound::NewSoundInstance(),1579,1579
 btCollisionWorld ▸ Source unavailable ▸ btCollisionWorld::AllHitsRayResultCallback::addSingleResult(),1577,1577
 dmScript ▸ Source unavailable ▸ dmScript::Graphics_GetAdapterInfo(),1572,1572
 dmDeviceAVAudio ▸ Source unavailable ▸ dmDeviceAVAudio::DeviceAVAudioOpen(),1570,1570
@@ -612,6 +613,7 @@ btVoronoiSimplexSolver ▸ Source unavailable ▸ btVoronoiSimplexSolver::closes
 _asm_* (library) ▸ Source unavailable ▸ _asm_tvptr,1419,1419
 dmParticle ▸ Source unavailable ▸ dmParticle::DestroyInstance(),1417,1417
 dmRig ▸ Source unavailable ▸ dmRig::InitializeLayerMask(),1416,1416
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::HandleEntryFinishedPlaying(),1414,1414
 dmGameObject ▸ Source unavailable ▸ dmGameObject::Delete(),1413,1413
 dmPlatform ▸ Source unavailable ▸ dmPlatform::OpenGLCreateContexts(),1410,1410
 _lj_* (library) ▸ Source unavailable ▸ _lj_lib_register,1409,1409
@@ -626,7 +628,6 @@ dmScript ▸ Source unavailable ▸ dmScript::SetupCallback(),1398,1398
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalDispatchCompute(),1394,1394
 dmSoundCodec ▸ Source unavailable ▸ dmSoundCodec::WavOpenStream(),1394,1394
 dmGameObject ▸ Source unavailable ▸ dmGameObject::ReparentChildNodes(),1393,1393
-dmScript ▸ Source unavailable ▸ dmScript::CreateCallback(),1393,1393
 btCompoundCompoundLeafCallback ▸ Source unavailable ▸ btCompoundCompoundLeafCallback::Process(),1391,1391
 dmHID ▸ Source unavailable ▸ dmHID::GetSemanticState(),1391,1391
 dmResource ▸ Source unavailable ▸ dmResource::GetRaw(),1391,1391
@@ -736,7 +737,6 @@ b2RevoluteJoint ▸ Source unavailable ▸ b2RevoluteJoint::SolvePositionConstra
 stbi__process_marker() ▸ Source unavailable ▸ stbi__process_marker()::tag,1248,1248
 dmSound ▸ Source unavailable ▸ dmSound::Dsp::MixAndResampleMonoToStereo_Polyphase_Simd256(),1246,1246
 b2DynamicTree ▸ Source unavailable ▸ b2DynamicTree::RayCast<>(),1245,1245
-dmGameObject ▸ Source unavailable ▸ dmGameObject::GetEulerProperty(),1245,1245
 btQuantizedBvh ▸ Source unavailable ▸ btQuantizedBvh::walkStacklessQuantizedTreeAgainstRay(),1244,1244
 dmResource ▸ Source unavailable ▸ dmResource::DependsOn(),1244,1244
 dmArray<> ▸ Source unavailable ▸ dmArray<>::SetSize(),1243,1243
@@ -783,7 +783,6 @@ dmGameObject ▸ Source unavailable ▸ dmGameObject::Animate(),1205,1205
 b2PrismaticJoint ▸ Source unavailable ▸ b2PrismaticJoint::SolveVelocityConstraints(),1202,1202
 dmRender ▸ Source unavailable ▸ dmRender::InitializeDebugRenderer(),1201,1201
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RegisterExtension(),1200,1200
-dmRender ▸ Source unavailable ▸ dmRender::OutputGlyphVector(),1200,1200
 dmResource ▸ Source unavailable ▸ dmResource::CallComplete(),1200,1200
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompMeshDeleteWorld(),1199,1199
 _asm_* (library) ▸ Source unavailable ▸ _asm_fuseload,1198,1198
@@ -792,7 +791,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollisionObjectBox2DOn
 dmConnectionPool ▸ Source unavailable ▸ dmConnectionPool::CreateSSLSocket(),1194,1194
 _DataStoreSchedulerBegin ▸ Source unavailable ▸ _DataStoreSchedulerBegin,1193,1193
 btGeneric6DofSpring2Constraint ▸ Source unavailable ▸ btGeneric6DofSpring2Constraint::getInfo1(),1192,1192
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::HandleEntryFinishedPlaying(),1190,1190
 btGeneric6DofConstraint ▸ Source unavailable ▸ btGeneric6DofConstraint::calculateAngleInfo(),1188,1188
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::BroadCast<>(),1186,1186
 b2RevoluteJoint ▸ Source unavailable ▸ b2RevoluteJoint::SolveVelocityConstraints(),1185,1185
@@ -848,11 +846,13 @@ dmGui ▸ Source unavailable ▸ dmGui::CancelAnimationHash(),1138,1138
 dmRender ▸ Source unavailable ▸ dmRender::ValidateRenderObjectUniformBuffers(),1137,1137
 btSequentialImpulseConstraintSolver ▸ Source unavailable ▸ btSequentialImpulseConstraintSolver::setupFrictionConstraint(),1136,1136
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetTextMetrics(),1136,1136
+dmRender ▸ Source unavailable ▸ dmRender::OutputGlyphVector(),1136,1136
 btGeneric6DofConstraint ▸ Source unavailable ▸ btGeneric6DofConstraint::buildJacobian(),1135,1135
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::FillAttributeInfos(),1135,1135
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetRenderTargetParams(),1135,1135
 dmRender ▸ Source unavailable ▸ dmRender::GetOptimalDisplayProfile(),1135,1135
 _lj_* (library) ▸ Source unavailable ▸ _lj_meta_cat,1133,1133
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Sound_Play(),1132,1132
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CreateJobResourceInfo(),1131,1131
 dmScript ▸ Source unavailable ▸ dmScript::Matrix4_LookAt(),1131,1131
 dmEngineService ▸ Source unavailable ▸ dmEngineService::GetWebServer(),1130,1130
@@ -883,6 +883,7 @@ dmScript ▸ Source unavailable ▸ dmScript::PushDDFFields(),1108,1108
 dmDDF ▸ Source unavailable ▸ dmDDF::DoLoadMessage(),1107,1107
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Fixture_SetShape(),1106,1106
 btPerturbedContactResult ▸ Source unavailable ▸ btPerturbedContactResult::addContactPoint(),1105,1105
+dmGameObject ▸ Source unavailable ▸ dmGameObject::GetEulerProperty(),1105,1105
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SetProgram(),1105,1105
 _lj_* (library) ▸ Source unavailable ▸ _lj_cdata_index,1104,1104
 btPolyhedralContactClipping ▸ Source unavailable ▸ btPolyhedralContactClipping::clipHullAgainstHull(),1104,1104
@@ -963,7 +964,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::FillPBRData(),1054,1054
 _crec_* (library) ▸ Source unavailable ▸ _crec_tv_ct,1052,1052
 btPersistentManifold ▸ Source unavailable ▸ btPersistentManifold::serialize(),1052,1052
 dmEngine ▸ Source unavailable ▸ dmEngine::Step(),1052,1052
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Sound_Play(),1052,1052
 _crc_* (library) ▸ Source unavailable ▸ _crc_table,1051,27
 dmGameObject ▸ Source unavailable ▸ dmGameObject::SetScale(),1051,1051
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::NewComponentRenderWorld(),1049,1049
@@ -1111,6 +1111,7 @@ dmScript ▸ Source unavailable ▸ dmScript::IsCallbackInstanceValid(),955,955
 dmRender ▸ Source unavailable ▸ dmRender::NewRenderCamera(),954,954
 _narrow_* (library) ▸ Source unavailable ▸ _narrow_stripov_backprop,953,953
 _ZNSt3_* (library) ▸ Source unavailable ▸ __ZNSt3__17__sort5B9nqn220106INS_17_ClassicAlgPolicyERN5dmGui27RenderEntrySortDisabledPredEPNS2_11RenderEntryELi0EEEvT1_S7_S7_S7_S7_T0_,952,952
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundNewWorld(),951,951
 dmGui ▸ Source unavailable ▸ dmGui::LuaSetRotation(),951,951
 dmRender ▸ Source unavailable ▸ dmRender::RecordRenderCommand(),950,950
 basist ▸ Source unavailable ▸ basist::g_pvrtc_alpha,949,949
@@ -1137,7 +1138,6 @@ dmGui ▸ Source unavailable ▸ dmGui::LuaPlayFlipbook(),937,937
 btConvexHullInternal ▸ Source unavailable ▸ btConvexHullInternal::newEdgePair(),936,936
 dmRender ▸ Source unavailable ▸ dmRender::RenderScript_Clear(),936,936
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompMeshLateUpdate(),935,935
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundNewWorld(),935,935
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Joint_CreateDistance(),934,934
 dmSound ▸ Source unavailable ▸ dmSound::Dsp::DeinterleaveFromS8_Simd512(),934,934
 dmGui ▸ Source unavailable ▸ dmGui::GetFirstChildNode(),933,933
@@ -1186,10 +1186,10 @@ _mz_* (library) ▸ Source unavailable ▸ _mz_zip_file_stat_internal,907,907
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CaptureComponentRenderWorld(),907,907
 dmGameObject ▸ Source unavailable ▸ dmGameObject::Update(),905,905
 dmSSLSocket ▸ Source unavailable ▸ dmSSLSocket::SetSslPublicKeys(),905,905
+basist ▸ Source unavailable ▸ basist::bc1_find_sels_2()::s_sels,904,904
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_CreateHinge(),904,904
 ResolveGlyphColorEffect() ▸ Source unavailable ▸ ResolveGlyphColorEffect(),903,903
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::World_ContactPairTest(),903,903
-basist ▸ Source unavailable ▸ basist::bc1_find_sels_2()::s_sels,902,902
 _lj_* (library) ▸ Source unavailable ▸ _lj_record_mm_lookup,901,901
 dmBuffer ▸ Source unavailable ▸ dmBuffer::SetMetaData(),901,901
 dmDDF ▸ Source unavailable ▸ dmDDF::Message::ReadScalarField(),901,901
@@ -1405,6 +1405,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RigidBody_functions,794,79
 dmResource ▸ Source unavailable ▸ dmResource::LoadManifest(),794,794
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompModelPoseCallback(),793,793
 dmParticle ▸ Source unavailable ▸ dmParticle::Context::Context(),792,792
+dmScript ▸ Source unavailable ▸ dmScript::DestroyCallbackRef(),792,792
 _ZNSt3_* (library) ▸ Source unavailable ▸ __ZNSt3__19__sift_upB9nqn220106INS_17_ClassicAlgPolicyERN10dmParticle8SortPredEPNS2_8ParticleEEEvT1_S7_OT0_NS_15iterator_traitsIS7_E15difference_typeE,791,791
 dmSound ▸ Source unavailable ▸ dmSound::Dsp::Deinterleave_Simd128<>(),791,791
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CheckFixtureDef(),790,790
@@ -1536,7 +1537,6 @@ b2FrictionJoint ▸ Source unavailable ▸ b2FrictionJoint::SolveVelocityConstra
 btHashedOverlappingPairCache ▸ Source unavailable ▸ btHashedOverlappingPairCache::removeOverlappingPair(),737,737
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CollisionCallback(),737,737
 "_DATA_* (library) ▸ Source unavailable ▸ [__DATA_CONST,__got]",736,736
-dmScript ▸ Source unavailable ▸ dmScript::DestroyCallback(),736,736
 dmSound ▸ Source unavailable ▸ dmSound::Dsp::ConvertFromS8_Simd512(),736,736
 btDbvtBroadphase ▸ Source unavailable ▸ btDbvtBroadphase::performDeferredRemoval(),735,735
 btPoint2PointConstraint ▸ Source unavailable ▸ btPoint2PointConstraint::buildJacobian(),735,735
@@ -1552,6 +1552,7 @@ _dmGameSystemDDF_* (library) ▸ Source unavailable ▸ _dmGameSystemDDF_TileSet
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_SetSliderMotor(),731,731
 dmGui ▸ Source unavailable ▸ dmGui::SetNodeLayer(),730,730
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::OnWorldDeleted(),729,729
+dmRender ▸ Source unavailable ▸ dmRender::GetVectorGlyphPadding(),729,729
 dmGameObject ▸ Source unavailable ▸ dmGameObject::DetachCollection(),727,727
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollectionProxyUpdate(),727,727
 dmRender ▸ Source unavailable ▸ dmRender::GetRenderContextTextures(),726,726
@@ -1601,6 +1602,7 @@ dmSocket ▸ Source unavailable ▸ dmSocket::NativeToResult(),708,708
 _dm_* (library) ▸ Source unavailable ▸ _dm_luaJIT_setmode,707,707
 dmCrypt ▸ Source unavailable ▸ dmCrypt::EncryptXTeaCTR(),707,707
 dmGameObject ▸ Source unavailable ▸ dmGameObject::AcquireInputFocus(),707,707
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SoundSetParameter(),707,707
 dmGraphics ▸ Source unavailable ▸ dmGraphics::ReplaceMetalRenderTargetTexture(),707,707
 dmRender ▸ Source unavailable ▸ dmRender::SetProgramRenderConstant(),707,707
 _parse_* (library) ▸ Source unavailable ▸ _parse_assignment,706,706
@@ -1636,6 +1638,7 @@ _dmGraphics_* (library) ▸ Source unavailable ▸ _dmGraphics_ShaderDesc_Resour
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSpriteAddToUpdate(),697,697
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ScriptHttpInitialize(),697,697
 dmGui ▸ Source unavailable ▸ dmGui::CancelNodeFlipbookAnim(),697,697
+dmGui ▸ Source unavailable ▸ dmGui::GetNodeEnabled(),697,697
 btCollisionObject ▸ Source unavailable ▸ btCollisionObject::btCollisionObject(),696,696
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalSetSampler(),696,696
 dmDDF ▸ Source unavailable ▸ dmDDF::DoResolvePointers(),695,695
@@ -1645,10 +1648,8 @@ _dmPhysicsDDF_* (library) ▸ Source unavailable ▸ _dmPhysicsDDF_ContactPointR
 _expr_* (library) ▸ Source unavailable ▸ _expr_toreg_nobranch,693,693
 btBvhTriangleMeshShape ▸ Source unavailable ▸ btBvhTriangleMeshShape::performConvexcast()::MyNodeOverlapCallback::processNode(),693,693
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::HasCustomVertexAttributes(),693,693
-dmGui ▸ Source unavailable ▸ dmGui::IsNodeEnabled(),692,692
 btCompoundShape ▸ Source unavailable ▸ btCompoundShape::serialize(),691,691
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RigidBody_SetMass(),691,691
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SoundSetParameter(),691,691
 dmGraphics ▸ Source unavailable ▸ dmGraphics::EndRenderPass(),691,691
 dmGui ▸ Source unavailable ▸ dmGui::GetNodeLayerIndex(),691,691
 dmGui ▸ Source unavailable ▸ dmGui::LuaNewParticlefxNode(),691,691
@@ -1839,6 +1840,7 @@ dmRender ▸ Source unavailable ▸ dmRender::DeleteLightInstance(),633,633
 dmScript ▸ Source unavailable ▸ dmScript::Sys_SetVsyncSwapInterval(),633,633
 _de_* (library) ▸ Source unavailable ▸ stbi__de_iphone(),633,633
 dmRender ▸ Source unavailable ▸ dmRender::DispatchCallback(),632,632
+dmSound ▸ Source unavailable ▸ dmSound::Finalize(),632,632
 _lj_* (library) ▸ Source unavailable ▸ _lj_cf_package_require,631,631
 btCollisionObject ▸ Source unavailable ▸ btCollisionObject::setIgnoreCollisionCheck(),631,631
 dmRender ▸ Source unavailable ▸ dmRender::UpdateVectorSdfGlyphTexture(),631,631
@@ -1867,6 +1869,7 @@ dmParticle ▸ Source unavailable ▸ dmParticle::StopInstance(),619,619
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_SetHingeMotor(),618,618
 dmInput ▸ Source unavailable ▸ dmInput::DeleteBinding(),618,618
 _ra_* (library) ▸ Source unavailable ▸ _ra_left,617,617
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundDeleteWorld(),617,617
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::FactoryMakeLuaError(),617,617
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Fixture_GetAABB(),617,617
 dmGui ▸ Source unavailable ▸ dmGui::CalculateNodeExtents(),617,617
@@ -1876,7 +1879,6 @@ dmScript ▸ Source unavailable ▸ dmScript::InitializeSys(),617,617
 dmScript ▸ Source unavailable ▸ dmScript::TimerTrigger(),617,617
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetSamplerParametersFromLua(),616,616
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::LoadComplete(),616,616
-dmSound ▸ Source unavailable ▸ dmSound::Finalize(),616,616
 btGImpactMeshShapePart ▸ Source unavailable ▸ btGImpactMeshShapePart::TrimeshPrimitiveManager::get_primitive_triangle(),615,615
 dmDDF ▸ Source unavailable ▸ dmDDF::DoLoadDefaultField(),615,615
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompMeshOnMessage(),615,615
@@ -2124,6 +2126,7 @@ dmScript ▸ Source unavailable ▸ dmScript::WriteLuaTraceback(),563,563
 Engine ▸ Source unavailable ▸ Engine::Engine(),562,562
 btSphereTriangleCollisionAlgorithm ▸ Source unavailable ▸ btSphereTriangleCollisionAlgorithm::getAllContactManifolds(),562,562
 dmPhysics ▸ Source unavailable ▸ dmPhysics::BvhTriangleMeshShape::~BvhTriangleMeshShape(),562,562
+GetGlyphUnpaddedBounds() ▸ Source unavailable ▸ GetGlyphUnpaddedBounds(),561,561
 PointCurveDistanceSquaredFromRoots() ▸ Source unavailable ▸ PointCurveDistanceSquaredFromRoots(),561,561
 _zip_* (library) ▸ Source unavailable ▸ __zip_entry_open,561,561
 dmGraphics ▸ Source unavailable ▸ dmGraphics::CreateUniformLeafMembersCallback(),561,561
@@ -2259,7 +2262,6 @@ dmGui ▸ Source unavailable ▸ dmGui::LuaSetFont(),538,538
 dmCrash ▸ Source unavailable ▸ dmCrash::Init(),537,537
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompLabelIterProperties(),537,537
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompModelIterProperties(),537,537
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundDeleteWorld(),537,537
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::FetchTextureSetAnimCallback(),537,537
 dmGui ▸ Source unavailable ▸ dmGui::GetNodeParticlefx(),537,537
 dmGui ▸ Source unavailable ▸ dmGui::SetNodeEnabled(),537,537
@@ -2382,7 +2384,6 @@ btSphereTriangleCollisionAlgorithm ▸ Source unavailable ▸ btSphereTriangleCo
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResMeshSetRecreate(),514,514
 dmRender ▸ Source unavailable ▸ dmRender::StopRenderFrameQueue(),514,514
 dmScript ▸ Source unavailable ▸ dmScript::UnrefInInstance(),514,514
-GetGlyphUnpaddedBounds() ▸ Source unavailable ▸ GetGlyphUnpaddedBounds(),513,513
 _DataStoreCreate ▸ Source unavailable ▸ _DataStoreCreate,513,513
 _dm_* (library) ▸ Source unavailable ▸ _dm_lua_getlocal,513,513
 dmGameObject ▸ Source unavailable ▸ dmGameObject::DeleteBones(),513,513
@@ -2555,7 +2556,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_Destroy(),484,4
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::TileMap_SetVisible(),484,484
 dmHID ▸ Source unavailable ▸ dmHID::GetMouseButtonValue(),484,484
 dmRender ▸ Source unavailable ▸ dmRender::RenderScript_DrawDebug3d(),484,484
-dmSound ▸ Source unavailable ▸ dmSound::GetOrCreateGroup(),484,484
 _dm_* (library) ▸ Source unavailable ▸ _dm_luaL_loadfilex,483,483
 _opt_* (library) ▸ Source unavailable ▸ _opt_setmembership,483,483
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ScriptSysGameSysRegister(),483,483
@@ -2668,6 +2668,7 @@ FontCollectionAddFont() ▸ Source unavailable ▸ FontCollectionAddFont(),468,4
 _lj_* (library) ▸ Source unavailable ▸ _lj_cf_ffi_offsetof,468,468
 _lj_* (library) ▸ Source unavailable ▸ _lj_ffh_string_byte,468,468
 dmHttpCache ▸ Source unavailable ▸ dmHttpCache::ContentFilePath(),468,468
+dmSound ▸ Source unavailable ▸ dmSound::GetOrCreateGroup(),468,468
 _lj_* (library) ▸ Source unavailable ▸ _lj_opt_dse_fstore,467,467
 dmCrash ▸ Source unavailable ▸ dmCrash::Crash_GetBacktrace(),467,467
 dmGameObject ▸ Source unavailable ▸ dmGameObject::Collection::~Collection(),467,467
@@ -2870,6 +2871,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ReleaseTextures(),431,431
 dmGui ▸ Source unavailable ▸ dmGui::LuaGetFlipbookPlaybackRate(),431,431
 dmGui ▸ Source unavailable ▸ dmGui::LuaSetFlipbookPlaybackRate(),431,431
 dmHttpService ▸ Source unavailable ▸ dmHttpService::DirectRequestHeader(),431,431
+dmRender ▸ Source unavailable ▸ dmRender::RenderScriptPredicate_methods,431,431
 dmSound ▸ Source unavailable ▸ dmSound::Dsp::ApplyGain_Simd256(),431,431
 btHashedOverlappingPairCache ▸ Source unavailable ▸ btHashedOverlappingPairCache::btHashedOverlappingPairCache(),430,430
 btHashedOverlappingPairCache ▸ Source unavailable ▸ btHashedOverlappingPairCache::~btHashedOverlappingPairCache(),430,430
@@ -2973,7 +2975,6 @@ _lj_* (library) ▸ Source unavailable ▸ _lj_ir_knumint,415,415
 btTriangleMeshShape ▸ Source unavailable ▸ btTriangleMeshShape::processAllTriangles()::FilteredCallback::internalProcessTriangleIndex(),415,415
 dmGameObject ▸ Source unavailable ▸ dmGameObject::ReleaseEulerRotation(),415,415
 dmRender ▸ Source unavailable ▸ dmRender::RenderScriptCamera_ScreenXYToWorld(),415,415
-dmRender ▸ Source unavailable ▸ dmRender::RenderScriptPredicate_methods,415,415
 b2MouseJoint ▸ Source unavailable ▸ b2MouseJoint::SolveVelocityConstraints(),414,414
 btDiscreteDynamicsWorld ▸ Source unavailable ▸ btDiscreteDynamicsWorld::internalSingleStepSimulation(),414,414
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_GetSliderPosition(),414,414
@@ -3276,6 +3277,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Shape_GetLocalTransform(),
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::SpriteComp_ResetConstant(),377,377
 dmPhysics ▸ Source unavailable ▸ dmPhysics::NewWorld3D(),377,377
 dmRender ▸ Source unavailable ▸ dmRender::DebugRenderListDispatch(),377,377
+dmSound ▸ Source unavailable ▸ dmSound::ResultToString(),377,377
 btSimulationIslandManager ▸ Source unavailable ▸ btSimulationIslandManager::~btSimulationIslandManager(),376,376
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::AddFont(),376,376
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Constraint_GetUseLinearReferenceFrameA(),376,376
@@ -3313,6 +3315,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Sound_GetPeak(),373,373
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::TileMap_ResetConstant(),373,373
 dmRender ▸ Source unavailable ▸ dmRender::SetMaterialSampler(),373,373
 dmRender ▸ Source unavailable ▸ dmRender::SetOrder(),373,373
+dmScript ▸ Source unavailable ▸ dmScript::PostCallbackMessage(),373,373
 _ConfigFileGetFloat ▸ Source unavailable ▸ _ConfigFileGetFloat,372,372
 _gc_* (library) ▸ Source unavailable ▸ _gc_traverse_thread,372,372
 btHashedSimplePairCache ▸ Source unavailable ▸ btHashedSimplePairCache::btHashedSimplePairCache(),372,372
@@ -4277,6 +4280,7 @@ b2Fixture ▸ Source unavailable ▸ b2Fixture::SynchronizeSingle(),277,277
 btGImpactShapeInterface ▸ Source unavailable ▸ btGImpactShapeInterface::getAabb(),277,277
 dmGameObject ▸ Source unavailable ▸ dmGameObject::ScriptInstanceIsValid(),277,277
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Body_DestroyFixture(),277,277
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompSoundPostPlay(),277,277
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GraphicsTextureTypeToImageType(),277,277
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalNewStorageBuffer(),277,277
 dmGui ▸ Source unavailable ▸ dmGui::GetFontPath(),277,277
@@ -4849,7 +4853,7 @@ dmGameObject ▸ Source unavailable ▸ dmGameObject::ScriptInstance_meta,234,23
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetLightPrototype(),234,234
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetNativeCollisionObject(),234,234
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResDisplayProfilesRecreate(),234,234
-dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResourceReloadedCallback()::sprite_ext_hash,234,234
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResourceReloadedCallback()::sprite_ext_hash,234,226
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RigidBody_GetTotalTorque(),234,234
 dmRender ▸ Source unavailable ▸ dmRender::DisableRenderObjectUniformBuffers(),234,234
 dmScript ▸ Source unavailable ▸ dmScript::Context::~Context(),234,234
@@ -4915,6 +4919,7 @@ btBvhTriangleMeshShape ▸ Source unavailable ▸ btBvhTriangleMeshShape,230,230
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollisionObjectBox2DPostUpdate(),230,230
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RegisterResourceType_Light(),230,230
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResTexturePostCreate(),230,230
+dmScript ▸ Source unavailable ▸ dmScript::DestroyCallback(),230,230
 -[DMInputView performDragOperation:] ▸ Source unavailable ▸ -[DMInputView performDragOperation:],229,229
 _GLOBAL_* (library) ▸ Source unavailable ▸ __GLOBAL__sub_I_script_bullet3d_collision_object.cpp,229,229
 btCollisionDispatcher ▸ Source unavailable ▸ btCollisionDispatcher::releaseManifold(),229,229
@@ -6009,6 +6014,7 @@ dmHID ▸ Source unavailable ▸ dmHID::AddKeyboardChar(),171,171
 dmLog ▸ Source unavailable ▸ dmLog::SetLogFile(),171,171
 dmParticle ▸ Source unavailable ▸ dmParticle::GenerateVertexDataInternal()::_scope706,171,163
 dmResource ▸ Source unavailable ▸ dmResource::FindEntry(),171,171
+dmScript ▸ Source unavailable ▸ dmScript::CreateCallback(),171,171
 dmScript ▸ Source unavailable ▸ dmScript::ModuleLoaded(),171,171
 dmZip ▸ Source unavailable ▸ dmZip::OpenArchive(),171,171
 g_EGL ▸ Source unavailable ▸ g_EGL,171,27
@@ -6085,7 +6091,7 @@ GetANGLEDisplay() ▸ Source unavailable ▸ GetANGLEDisplay(),167,167
 _ComponentTypeLight237 ▸ Source unavailable ▸ _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201 ▸ Source unavailable ▸ _ComponentTypeMesh1201,167,39
 _ComponentTypeScript66 ▸ Source unavailable ▸ _ComponentTypeScript66,167,39
-_ComponentTypeSound601 ▸ Source unavailable ▸ _ComponentTypeSound601,167,39
+_ComponentTypeSound700 ▸ Source unavailable ▸ _ComponentTypeSound700,167,39
 _ResourceTypeScript151 ▸ Source unavailable ▸ _ResourceTypeScript151,167,39
 _OBJC_* (library) ▸ Source unavailable ▸ __OBJC_$_PROP_LIST_DMInputView,167,167
 _auxiliar_* (library) ▸ Source unavailable ▸ _auxiliar_checkboolean,167,167
@@ -6378,6 +6384,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResCollisionObjectBox2DDes
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResMeshDestroy(),157,157
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ScriptFontInitialize(),157,157
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalDeleteVertexBuffer(),157,157
+dmGui ▸ Source unavailable ▸ dmGui::DispatchMessage(),157,157
 dmImage ▸ Source unavailable ▸ dmImage::GetAstcDimensions(),157,157
 dmPlatform ▸ Source unavailable ▸ dmPlatform::EGLGetConfigParam(),157,157
 dmRender ▸ Source unavailable ▸ dmRender::AppendRenderCommands(),157,157
@@ -6471,6 +6478,7 @@ dmPlatform ▸ Source unavailable ▸ dmPlatform::WindowPlacementSizeRequested()
 dmRender ▸ Source unavailable ▸ dmRender::RenderScriptConstantBuffer_gc(),154,154
 dmScript ▸ Source unavailable ▸ dmScript::Quat_meta,154,154
 dmScript ▸ Source unavailable ▸ dmScript::Quat_tostring(),154,154
+dmScript ▸ Source unavailable ▸ dmScript::TakeMessageCallback(),154,154
 dmSound ▸ Source unavailable ▸ dmSound::AddGroup(),154,154
 dmSoundCodec ▸ Source unavailable ▸ dmSoundCodec::VorbisResetStream(),154,154
 _dmInputDDF_* (library) ▸ Source unavailable ▸ _dmInputDDF_KeyTrigger_FIELDS_DESCRIPTOR,153,153
@@ -6798,7 +6806,7 @@ btConvexConvexAlgorithm ▸ Source unavailable ▸ btConvexConvexAlgorithm::Crea
 btEmptyAlgorithm ▸ Source unavailable ▸ btEmptyAlgorithm::CreateFunc::~CreateFunc(),142,142
 btTetrahedronShapeEx ▸ Source unavailable ▸ btTetrahedronShapeEx::~btTetrahedronShapeEx(),142,142
 btTriangleConvexcastCallback ▸ Source unavailable ▸ btTriangleConvexcastCallback::~btTriangleConvexcastCallback(),142,142
-dmDeviceAVAudio ▸ Source unavailable ▸ dmDeviceAVAudio::DefaultSoundDevice513,142,142
+dmDeviceAVAudio ▸ Source unavailable ▸ dmDeviceAVAudio::DefaultSoundDevice512,142,142
 dmGameObject ▸ Source unavailable ▸ dmGameObject::GetCollectionFromHandle(),142,142
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollectionFactoryIsDynamicPrototype(),142,142
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompCollisionObjectSetBullet3DWorldGravity(),142,142
@@ -6929,7 +6937,7 @@ dmGraphics ▸ Source unavailable ▸ dmGraphics::SetSwapInterval(),138,138
 dmRender ▸ Source unavailable ▸ dmRender::GetMaterialSamplerNameHash(),138,138
 dmRender ▸ Source unavailable ▸ dmRender::RenderScriptInstance_tostring(),138,138
 dmScript ▸ Source unavailable ▸ dmScript::GetComponentFromLua(),138,138
-dmSound ▸ Source unavailable ▸ dmSound::Mix()::_scope1669,138,130
+dmSound ▸ Source unavailable ▸ dmSound::Mix()::_scope1693,138,130
 dmSound ▸ Source unavailable ▸ dmSound::rmtp_InstanceBufferSize()::n,138,122
 FontGenInitialize() ▸ Source unavailable ▸ FontGenInitialize(),137,137
 ProcessFunction() ▸ Source unavailable ▸ ProcessFunction(),137,137
@@ -7105,7 +7113,7 @@ dmRender ▸ Source unavailable ▸ dmRender::DrawDebug3d(),134,134
 dmRender ▸ Source unavailable ▸ dmRender::RecordRenderScriptInstance()::_scope3937,134,126
 dmRender ▸ Source unavailable ▸ dmRender::SetMaterialProgramConstant(),134,134
 dmScript ▸ Source unavailable ▸ dmScript::TIMER_COMP_FUNCTIONS,134,134
-dmSound ▸ Source unavailable ▸ dmSound::MixResample()::_scope1601,134,126
+dmSound ▸ Source unavailable ▸ dmSound::MixResample()::_scope1625,134,126
 _Register_* (library) ▸ Source unavailable ▸ g_Register_ddf_math_DESCRIPTORS,134,134
 _GLOBAL_* (library) ▸ Source unavailable ▸ __GLOBAL__sub_I_comp_anim.cpp.cold.1,133,133
 _GLOBAL_* (library) ▸ Source unavailable ▸ __GLOBAL__sub_I_comp_mesh.cpp.cold.1,133,133
@@ -7259,6 +7267,7 @@ dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalIsIndexBufferFormatSuppor
 dmGui ▸ Source unavailable ▸ dmGui::LuaGetSize(),131,131
 dmPhysics ▸ Source unavailable ▸ dmPhysics::RayCast2D()::_scope1464,131,123
 dmPhysics ▸ Source unavailable ▸ dmPhysics::RayCast3D()::_scope1697,131,123
+dmPhysics ▸ Source unavailable ▸ dmPhysics::RayCastRequest::RayCastRequest(),131,131
 dmPlatform ▸ Source unavailable ▸ dmPlatform::DeleteWindowPlacement(),131,131
 dmRender ▸ Source unavailable ▸ dmRender::GetRenderContextTextures()::__dmLogOnce1665,131,123
 dmRig ▸ Source unavailable ▸ dmRig::FindAnimationLayer(),131,131
@@ -7587,6 +7596,7 @@ dmPlatform ▸ Source unavailable ▸ dmPlatform::CalculateDisplayDensity(),125,
 dmPlatform ▸ Source unavailable ▸ dmPlatform::GetMouseButton(),125,125
 dmRender ▸ Source unavailable ▸ dmRender::ClearRenderResourceBindings(),125,125
 dmResourceProvider ▸ Source unavailable ▸ dmResourceProvider::GetManifest(),125,125
+dmScript ▸ Source unavailable ▸ dmScript::DestroyMessageCallback(),125,125
 dmSocket ▸ Source unavailable ▸ dmSocket::Receive(),125,125
 dmSocket ▸ Source unavailable ▸ dmSocket::SetNoDelay(),125,125
 BroadphaseAabbTester ▸ Source unavailable ▸ BroadphaseAabbTester,124,124
@@ -7679,7 +7689,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::GetTileCount(),123,123
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::TTF_Destroy(),123,123
 dmGraphics ▸ Source unavailable ▸ dmGraphics::GetVertexDeclarationStreamCount(),123,123
 dmGraphics ▸ Source unavailable ▸ dmGraphics::Transcode()::_scope318,123,115
-dmGui ▸ Source unavailable ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3766,123,119
+dmGui ▸ Source unavailable ▸ dmGui::PlayNodeParticlefx()::__dmLogOnce3769,123,119
 dmPlatform ▸ Source unavailable ▸ dmPlatform::GetMouseWheel(),123,123
 dmRender ▸ Source unavailable ▸ dmRender::DeleteFontMap(),123,123
 dmRender ▸ Source unavailable ▸ dmRender::GetProgramSampler(),123,123
@@ -7735,7 +7745,7 @@ dmRender ▸ Source unavailable ▸ dmRender::FinalizeRenderScriptContext(),122,
 dmRender ▸ Source unavailable ▸ dmRender::GetTextMetrics()::_scope544,122,114
 dmResourceProviderArchive ▸ Source unavailable ▸ dmResourceProviderArchive::GetManifest(),122,122
 dmScript ▸ Source unavailable ▸ dmScript::SetInstanceRaw(),122,122
-dmSound ▸ Source unavailable ▸ dmSound::SkipToStartFrameNoLock()::_scope1427,122,114
+dmSound ▸ Source unavailable ▸ dmSound::SkipToStartFrameNoLock()::_scope1451,122,114
 dmUtf8 ▸ Source unavailable ▸ dmUtf8::NextChar(),122,122
 _Register_* (library) ▸ Source unavailable ▸ g_Register_particle_ddf_DESCRIPTORS,122,122
 jc ▸ Source unavailable ▸ jc::RingBuffer<>::~RingBuffer(),122,122
@@ -7816,7 +7826,7 @@ dmRender ▸ Source unavailable ▸ dmRender::StencilTestParams::Init(),120,120
 dmScript ▸ Source unavailable ▸ dmScript::Hash_concat(),120,120
 dmScript ▸ Source unavailable ▸ dmScript::LuaLoad(),120,120
 dmScript ▸ Source unavailable ▸ dmScript::ToUserType(),120,120
-dmSound ▸ Source unavailable ▸ dmSound::MixResamplePolyphase()::_scope1570,120,112
+dmSound ▸ Source unavailable ▸ dmSound::MixResamplePolyphase()::_scope1594,120,112
 rmtp_GuiActiveAnimations() ▸ Source unavailable ▸ rmtp_GuiActiveAnimations()::n,120,104
 rmtp_ParticleVertexCount() ▸ Source unavailable ▸ rmtp_ParticleVertexCount()::n,120,104
 rmtp_RenderDispatchCount() ▸ Source unavailable ▸ rmtp_RenderDispatchCount()::n,120,104
@@ -7850,7 +7860,7 @@ dmRender ▸ Source unavailable ▸ dmRender::FrustumCulling()::_scope1427,119,1
 dmRender ▸ Source unavailable ▸ dmRender::RenderContextParams::RenderContextParams(),119,119
 dmScript ▸ Source unavailable ▸ dmScript::SetInstance(),119,119
 dmScript ▸ Source unavailable ▸ dmScript::Sys_Exists(),119,119
-dmSound ▸ Source unavailable ▸ dmSound::MixResampleIdentity()::_scope1544,119,111
+dmSound ▸ Source unavailable ▸ dmSound::MixResampleIdentity()::_scope1568,119,111
 dmSoundCodec ▸ Source unavailable ▸ dmSoundCodec::WavResetStream(),119,119
 dmZip ▸ Source unavailable ▸ dmZip::GetEntryDataOffset(),119,119
 _Register_* (library) ▸ Source unavailable ▸ g_Register_model_ddf_DESCRIPTORS,119,119
@@ -8034,6 +8044,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Bullet3DConvexQueryCallbac
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::Bullet3DRayQueryCallback::needsCollision(),115,115
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompFactoryGetComponent(),115,115
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::CompLabelRender()::_scope653,115,115
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::DestroyPlaySoundMessage(),115,115
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::IsEnabledBox2D(),115,115
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RayCastMissedDecoder()::_scope142,115,115
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::ResDestroyGuiScript(),115,115
@@ -8048,7 +8059,6 @@ dmParticle ▸ Source unavailable ▸ dmParticle::CreateContext(),115,115
 dmPhysics ▸ Source unavailable ▸ dmPhysics::ContactListener,115,115
 dmPhysics ▸ Source unavailable ▸ dmPhysics::DeleteHullSet2D(),115,115
 dmPhysics ▸ Source unavailable ▸ dmPhysics::NewWorldParams::NewWorldParams(),115,115
-dmPhysics ▸ Source unavailable ▸ dmPhysics::RayCastRequest::RayCastRequest(),115,115
 dmRender ▸ Source unavailable ▸ dmRender::ClearNamedConstantBuffer(),115,115
 dmRender ▸ Source unavailable ▸ dmRender::RenderScript_meta,115,115
 dmScript ▸ Source unavailable ▸ dmScript::Hash_eq(),115,115
@@ -8198,7 +8208,7 @@ dmGraphics ▸ Source unavailable ▸ dmGraphics::GetAdapterVersion(),112,112
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalGetPipelineState(),112,112
 dmHID ▸ Source unavailable ▸ dmHID::GetKey(),112,112
 dmLiveUpdate ▸ Source unavailable ▸ dmLiveUpdate::Finalize(),112,112
-dmRender ▸ Source unavailable ▸ dmRender::CreateFontVertexData()::_scope639,112,104
+dmRender ▸ Source unavailable ▸ dmRender::CreateFontVertexData()::_scope727,112,104
 dmRender ▸ Source unavailable ▸ dmRender::GetFontMapMaterial(),112,112
 dmRender ▸ Source unavailable ▸ dmRender::GetFontMapUserData(),112,112
 dmRender ▸ Source unavailable ▸ dmRender::GetMaterialHasMorphTargetsSampler(),112,112
@@ -8329,7 +8339,6 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::UnpackLuaBuffer(),109,109
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::g_BodyToHandle,109,53
 dmGraphics ▸ Source unavailable ▸ dmGraphics::MetalSetDepthMask(),109,109
 dmGraphics ▸ Source unavailable ▸ dmGraphics::NewIndexBuffer(),109,109
-dmGui ▸ Source unavailable ▸ dmGui::DispatchMessage(),109,109
 dmGui ▸ Source unavailable ▸ dmGui::GuiScript_meta,109,109
 dmRender ▸ Source unavailable ▸ dmRender::DeleteConstant(),109,109
 dmRender ▸ Source unavailable ▸ dmRender::GetRenderFrameUsage(),109,109
@@ -8575,7 +8584,7 @@ dmPlatform ▸ Source unavailable ▸ dmPlatform::ShowWindow(),104,104
 dmRender ▸ Source unavailable ▸ dmRender::LightPrototypeParams::LightPrototypeParams(),104,104
 dmScript ▸ Source unavailable ▸ dmScript::CheckBuffer(),104,104
 dmScript ▸ Source unavailable ▸ dmScript::Types_IsUrl(),104,104
-dmSound ▸ Source unavailable ▸ dmSound::MixInstance()::_scope1770,104,96
+dmSound ▸ Source unavailable ▸ dmSound::MixInstance()::_scope1794,104,96
 _Register_* (library) ▸ Source unavailable ▸ g_Register_sprite_ddf_DESCRIPTORS,104,104
 rmtp_GOInstances() ▸ Source unavailable ▸ rmtp_GOInstances()::n,104,104
 rmtp_GuiTextures() ▸ Source unavailable ▸ rmtp_GuiTextures()::n,104,88
@@ -9256,6 +9265,7 @@ dmGui ▸ Source unavailable ▸ dmGui::CompareCustomProperties(),92,92
 dmHttpClient ▸ Source unavailable ▸ dmHttpClient::HandleVersion(),92,92
 dmPhysics ▸ Source unavailable ▸ dmPhysics::IsWorldLocked(),92,92
 dmRender ▸ Source unavailable ▸ dmRender::GetRenderFrameView(),92,92
+dmRender ▸ Source unavailable ▸ dmRender::GetViewProjectionMatrix(),92,92
 dmRender ▸ Source unavailable ▸ dmRender::LogVertexWarning()::has_warned,92,84
 dmResource ▸ Source unavailable ▸ dmResource::HasManifestExcludedEntries(),92,92
 dmResource ▸ Source unavailable ▸ dmResource::IsLoadProfilingEnabled(),92,92
@@ -9664,8 +9674,8 @@ dmRender ▸ Source unavailable ▸ dmRender::GetRenderExecution(),87,87
 dmResource ▸ Source unavailable ▸ dmResource::UpdateFactory()::_scope604,87,87
 dmScript ▸ Source unavailable ▸ dmScript::ScriptTypesFinalize(),87,87
 dmScript ▸ Source unavailable ▸ dmScript::TIMER_WORLD_VALUE_KEY,87,87
-dmSound ▸ Source unavailable ▸ dmSound::UpdateInternal()::_scope2196,87,79
-dmSound ▸ Source unavailable ▸ dmSound::UpdateInternal()::_scope2360,87,79
+dmSound ▸ Source unavailable ▸ dmSound::UpdateInternal()::_scope2220,87,79
+dmSound ▸ Source unavailable ▸ dmSound::UpdateInternal()::_scope2384,87,79
 dmUtf8 ▸ Source unavailable ▸ dmUtf8::StrLen(),87,87
 MTL ▸ Source unavailable ▸ MTL::Private::Class::s_kMTLIntersectionFunctionDescriptor,86,78
 MTL ▸ Source unavailable ▸ MTL::Private::Class::s_kMTLRasterizationRateMapDescriptor,86,78
@@ -9845,7 +9855,7 @@ dmScript ▸ Source unavailable ▸ dmScript::SCRIPT_METATABLE_TYPE_HASH_KEY_NAM
 dmScript ▸ Source unavailable ▸ dmScript::ToMatrix4(),85,85
 dmScript ▸ Source unavailable ▸ dmScript::ToVector3(),85,85
 dmScript ▸ Source unavailable ▸ dmScript::ToVector4(),85,85
-dmSound ▸ Source unavailable ▸ dmSound::MixInstances()::_scope2055,85,77
+dmSound ▸ Source unavailable ▸ dmSound::MixInstances()::_scope2079,85,77
 MTL ▸ Source unavailable ▸ MTL::Private::Class::s_kMTLMeshRenderPipelineDescriptor,84,76
 MTL ▸ Source unavailable ▸ MTL::Private::Class::s_kMTLRasterizationRateSampleArray,84,76
 MTL ▸ Source unavailable ▸ MTL::Private::Class::s_kMTLTileRenderPipelineDescriptor,84,76
@@ -10591,7 +10601,7 @@ dmPhysicsDDF ▸ Source unavailable ▸ dmPhysicsDDF::RayCastResponse::m_DDFDesc
 dmPhysicsDDF ▸ Source unavailable ▸ dmPhysicsDDF::RequestVelocity::m_DDFDescriptor,78,78
 dmPhysicsDDF ▸ Source unavailable ▸ dmPhysicsDDF::TriggerResponse::m_DDFDescriptor,78,78
 dmRender ▸ Source unavailable ▸ dmRender::RenderScriptInstance_methods,78,78
-dmSound ▸ Source unavailable ▸ dmSound::Master()::_scope2111,78,70
+dmSound ▸ Source unavailable ▸ dmSound::Master()::_scope2135,78,70
 dmSound ▸ Source unavailable ▸ dmSound::OnWindowFocus(),78,78
 _zdefault_* (library) ▸ Source unavailable ▸ stbi__zdefault_distance,78,78
 -[DMInputView mouseDragged:] ▸ Source unavailable ▸ -[DMInputView mouseDragged:],77,77
@@ -11050,7 +11060,6 @@ dmParticleDDF ▸ Source unavailable ▸ dmParticleDDF::ParticleFX::m_DDFDescrip
 dmPhysics ▸ Source unavailable ▸ dmPhysics::OverlapCachePruneData::OverlapCachePruneData(),74,74
 dmPhysicsDDF ▸ Source unavailable ▸ dmPhysicsDDF::ConvexShape::m_DDFDescriptor,74,74
 dmRenderDDF ▸ Source unavailable ▸ dmRenderDDF::MaterialDesc::m_DDFDescriptor,74,74
-dmScript ▸ Source unavailable ▸ dmScript::GenerateUniqueScriptId()::counter,74,66
 dmSocket ▸ Source unavailable ▸ dmSocket::Address::Address(),74,74
 dmSoundCodec ▸ Source unavailable ▸ dmSoundCodec::(anonymous namespace)::g_FirstDecoder,74,66
 dmSys ▸ Source unavailable ▸ dmSys::GetApplicationSavePath(),74,74
@@ -11551,6 +11560,7 @@ dmParticle ▸ Source unavailable ▸ dmParticle::MAX_PARTICLE_GPU_COUNT_KEY,70,
 dmParticle ▸ Source unavailable ▸ dmParticle::VORTEX_LOCAL_AXIS,70,54
 dmRender ▸ Source unavailable ▸ dmRender::RenderScript_methods,70,70
 dmRig ▸ Source unavailable ▸ dmRig::GetPose(),70,70
+dmScript ▸ Source unavailable ▸ dmScript::GenerateUniqueScriptId()::counter,70,66
 dmScript ▸ Source unavailable ▸ dmScript::INSTANCE_NAME,70,70
 _Register_* (library) ▸ Source unavailable ▸ g_Register_data_ddf_DESCRIPTORS,70,70
 _Register_* (library) ▸ Source unavailable ▸ g_Register_http_ddf_DESCRIPTORS,70,70
@@ -11778,6 +11788,7 @@ dmGameSystem ▸ Source unavailable ▸ dmGameSystem::PROP_ANIMATION,68,52
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::PROP_MATERIALS,68,52
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::RENDER_TARGET_EXT_HASH,68,60
 dmGameSystem ▸ Source unavailable ▸ dmGameSystem::g_Bullet3DInvPhysicsScale,68,68
+dmGameSystem ▸ Source unavailable ▸ dmGameSystem::g_PlaySoundRequestTag,68,68
 dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_MOUSE_BUTTON_MIDDLE,68,68
 dmRender ▸ Source unavailable ▸ dmRender::VERTEX_STREAM_NORMAL_MATRIX,68,60
 dmRenderDDF ▸ Source unavailable ▸ dmRenderDDF::FontMap::m_DDFDescriptor,68,68
@@ -12477,8 +12488,9 @@ dmRender ▸ Source unavailable ▸ dmRender::CURVE_TEXTURE_HASH,60,52
 dmRender ▸ Source unavailable ▸ dmRender::EFFECT_BITMAP_HASH,60,52
 dmRender ▸ Source unavailable ▸ dmRender::VERTEX_STREAM_COLOR,60,52
 dmRender ▸ Source unavailable ▸ dmRender::g_CurveTextureHash,60,52
+dmScript ▸ Source unavailable ▸ dmScript::CALLBACK_CONTEXT_ID_KEY,60,57
 dmScript ▸ Source unavailable ▸ dmScript::g_LuaReferenceCount,60,52
-dmSound ▸ Source unavailable ▸ dmSound::Update()::_scope2393,60,52
+dmSound ▸ Source unavailable ▸ dmSound::Update()::_scope2417,60,52
 dmSysPosix ▸ Source unavailable ▸ dmSysPosix::GetEnv(),60,60
 BoundsEndComposite() ▸ Source unavailable ▸ BoundsEndComposite(),59,59
 CA ▸ Source unavailable ▸ CA::Private::Selector::s_klayer,59,51
@@ -12733,6 +12745,7 @@ dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_KEY_F7,55,55
 dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_KEY_F8,55,55
 dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_KEY_F9,55,55
 dmPlatform ▸ Source unavailable ▸ dmPlatform::PLATFORM_KEY_UP,55,55
+dmScript ▸ Source unavailable ▸ dmScript::g_MessageCallbackTag,55,54
 _Register_* (library) ▸ Source unavailable ▸ g_Register_glyphbank_ddf,55,47
 _Register_* (library) ▸ Source unavailable ▸ g_Register_liveupdate_ddf,55,55
 _Register_* (library) ▸ Source unavailable ▸ g_Register_render_target_ddf,55,51
@@ -12753,7 +12766,6 @@ dmSys ▸ Source unavailable ▸ dmSys::Unlink(),54,54
 dmTrigLookup ▸ Source unavailable ▸ dmTrigLookup::COS_TABLE,54,54
 _Register_* (library) ▸ Source unavailable ▸ g_Register_collectionproxy_ddf,54,53
 _Register_* (library) ▸ Source unavailable ▸ g_Register_graphics_ddf,54,46
-_Register_* (library) ▸ Source unavailable ▸ g_Register_http_ddf,54,42
 _Register_* (library) ▸ Source unavailable ▸ g_Register_particle_ddf,54,46
 JobThread() ▸ Source unavailable ▸ JobThread()::_scope634,53,45
 _CommonCounterFragmentCycles ▸ Source unavailable ▸ _CommonCounterFragmentCycles,53,45
@@ -12901,6 +12913,7 @@ _timeout_* (library) ▸ Source unavailable ▸ _timeout_init,46,46
 dmResource ▸ Source unavailable ▸ dmResource::KEY,46,46
 _Register_* (library) ▸ Source unavailable ▸ g_Register_compute_ddf,46,45
 _Register_* (library) ▸ Source unavailable ▸ g_Register_gamesys_ddf,46,45
+_Register_* (library) ▸ Source unavailable ▸ g_Register_http_ddf,46,42
 _Register_* (library) ▸ Source unavailable ▸ g_Register_physics_ddf,46,45
 ATTRIBUTE_BLUR ▸ Source unavailable ▸ ATTRIBUTE_BLUR,45,37
 ATTRIBUTE_LEFT ▸ Source unavailable ▸ ATTRIBUTE_LEFT,45,37

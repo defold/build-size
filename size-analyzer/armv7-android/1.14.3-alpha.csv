@@ -1,27 +1,27 @@
 symbol_group_name,vmsize,filesize
-dmScript,663771,176971
-dmGameSystem,643327,850924
-[section .rodata],423064,423064
+dmScript,664461,178503
+dmGameSystem,644028,851945
+[section .rodata],423704,423704
 dmGraphics,292418,387495
 _mbedtls_* (library),176054,214457
-dmRender,153897,208939
-dmGameObject,145194,195019
-dmGui,121924,157793
+dmRender,155817,211086
+dmGameObject,145198,195023
+dmGui,121984,157854
 dmCrash,112182,11767
 basist,112036,110332
 std,108786,157801
-dmSound,102124,112170
+dmSound,102424,112590
 [section .rel.dyn],80720,80720
-[section .ARM.exidx],69472,69472
+[section .ARM.exidx],69560,69560
 dmHashTable<>,61540,76768
 dmResource,47316,63311
 (anonymous namespace),45236,103800
 dmParticle,43225,53450
-dmPhysics,41248,60578
+dmPhysics,41264,60594
 _cf_* (library),33060,42889
 btConvexHullInternal,32348,34121
 dmRig,28844,35315
-_GLOBAL_* (library),27424,35495
+_GLOBAL_* (library),27424,35502
 dmEngine,22122,27397
 dmInput,21857,23508
 _lua_* (library),20934,25465
@@ -120,7 +120,7 @@ btVoronoiSimplexSolver,4356,5373
 btDbvtBroadphase,4340,6132
 parse_codebooks,4304,4432
 btCompoundCompoundCollisionAlgorithm,4292,5747
-dmDeviceOpenSL,4244,5501
+dmDeviceOpenSL,4256,5513
 btPersistentManifold,4200,5171
 dmMessage,4156,6119
 _process_* (library),4124,4306
@@ -234,11 +234,11 @@ b2Distance(),1956,2106
 fs_finish,1952,2010
 btTriangleMeshShape,1940,3627
 strscan_dec,1928,1988
+[section .bss],1923,0
 _strscan_* (library),1904,2065
 _ShaderDesc_* (library),1904,4072
 btDefaultCollisionConfiguration,1900,2803
 _stream_* (library),1896,2270
-[section .bss],1894,0
 FontPackGlyphVertices(),1880,2036
 _scalar_* (library),1880,2283
 _ccallback_* (library),1876,2153
@@ -272,7 +272,7 @@ _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
 btUniversalConstraint,1628,1945
 ConvertGlyphBitmap(),1624,1784
-[section .text],1623,1623
+[section .text],1615,1615
 dmOpaqueHandleContainer<>,1608,2576
 astc_helpers,1608,335
 FontResolveGlyphLayerRenderData(),1600,1804
@@ -660,6 +660,7 @@ ProcessOneJob(),380,467
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
+[LOAD #1 [RX]],370,370
 TextToCodePoints(),368,452
 _malloc_* (library),368,545
 _SpriteDesc_* (library),365,943
@@ -668,13 +669,13 @@ PointCurveDistanceSquaredFromRoots(),364,476
 _cur_* (library),364,429
 strscan_bin,364,408
 _JNIEnv,364,967
-[LOAD #1 [RX]],362,362
 IsScheduleBusy(),360,447
 dmNativeAndroidPlatformOpenWindow,360,442
 socket_recvfrom,360,424
 _branch_* (library),360,408
 _struct_* (library),360,407
 gola_resolve,360,405
+GetGlyphUnpaddedBounds(),356,472
 dmNativeParseGLVersion,356,427
 collect_fd,356,415
 fscope_end,356,399
@@ -705,7 +706,6 @@ TextLayoutGetLineOriginX(),340,431
 dmNativeWaitForAndroidWindow,340,417
 dmNativeShowKeyboard,340,409
 _ctx_* (library),340,819
-GetGlyphUnpaddedBounds(),336,452
 BuildDistancePolynomial(),336,435
 FontGetTextArcTransform,336,408
 auxiliar_tostring,336,402
@@ -1162,7 +1162,7 @@ ComponentTypeLight237,128,38
 ComponentTypeMesh1201,128,38
 ComponentTypeParticleFX1250,128,44
 ComponentTypeScript66,128,38
-ComponentTypeSound601,128,38
+ComponentTypeSound700,128,38
 ComponentTypeTileMap1065,128,41
 LiveUpdateExt311,128,33
 ResourceTypeAnim35,128,35
@@ -2320,13 +2320,13 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9112203
-[section .debug_loc],0,5115892
-[section .debug_line],0,3895389
-[section .debug_str],0,2852815
-[section .debug_ranges],0,1605352
-[section .debug_abbrev],0,625710
-[section .debug_frame],0,412536
+[section .debug_info],0,9117955
+[section .debug_loc],0,5120802
+[section .debug_line],0,3898338
+[section .debug_str],0,2854912
+[section .debug_ranges],0,1607632
+[section .debug_abbrev],0,625955
+[section .debug_frame],0,412796
 [section .symtab],0,43168
 [section .strtab],0,19262
 [ELF Headers],0,1440
@@ -2334,4 +2334,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,7
+[Unmapped],0,6

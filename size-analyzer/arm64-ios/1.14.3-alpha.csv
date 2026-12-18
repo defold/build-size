@@ -1,23 +1,23 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],917492,914692
-dmGameSystem,768303,766495
-dmScript,679292,154864
-dmGameObject,421591,421575
-"_TEXT,_* (library)",201841,201841
-dmRender,184564,184428
+[__LINKEDIT],916105,915585
+dmGameSystem,769135,767327
+dmScript,680868,156440
+dmGameObject,421605,421589
+"_TEXT,_* (library)",201965,201965
+dmRender,186589,186453
 _lj_* (library),175863,175863
 dmGraphics,157439,156479
-dmGui,150683,149715
+dmGui,150762,149794
 dmCrash,117061,10389
 basist,116969,102114
-dmSound,108957,108789
+dmSound,109610,109442
 dmResource,71800,71800
 dmHashTable<>,70197,70197
-[__TEXT],56926,56926
-dmPhysics,53326,53206
-_dm_* (library),47564,47564
+dmPhysics,53338,53218
+[__TEXT],52604,52604
+_dm_* (library),47560,47560
+dmHID,44517,44517
 dmParticle,44246,44246
-dmHID,44151,44151
 dmJson,39650,39650
 std,31064,31064
 _OUTLINED_* (library),30769,30769
@@ -70,7 +70,7 @@ _dmGameObjectDDF_* (library),8354,8254
 _create_* (library),8189,8189
 btRigidBody,8174,8174
 btHashedOverlappingPairCache,8031,8031
-__MergedGlobals,7840,5384
+__MergedGlobals,7832,5376
 btDbvt,7538,7538
 btSliderConstraint,7420,7420
 dmConfigFile,7113,7113
@@ -580,6 +580,7 @@ dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
 jc,354,354
 BoundsGlyph(),353,353
+GetGlyphUnpaddedBounds(),353,353
 dmEngineCreate(),352,352
 ParseIndex(),349,349
 _dmEngineDDF_* (library),347,347
@@ -598,7 +599,6 @@ JobThread(),334,334
 FontCreateGlyphBank(),332,332
 TextLayoutDecorationRequiresGlyphSegments(),331,331
 _zlength_* (library),331,331
-GetGlyphUnpaddedBounds(),329,329
 FontCreateEffectCache(),327,327
 _UpdateWindowSize,326,326
 +[EAGLView createView:recreate:],325,325
@@ -619,6 +619,7 @@ BroadphaseAabbTester,312,312
 FontOutlineBoundsMerge(),310,310
 TextLayoutRelease(),310,310
 _cpparser,310,310
+_b2Vec2_* (library),309,309
 _close_* (library),309,309
 _dmHashBufferNoReverse64,309,309
 BroadphaseRayTester,308,308
@@ -639,7 +640,6 @@ _priority,298,298
 TextLayoutAcquire(),294,294
 TextLayoutLegacyCreateMarkup(),294,294
 TextLayoutSetObjectStyle(),293,293
-_b2Vec2_* (library),293,293
 CompleteFunction(),291,291
 _HttpAddHeader,291,291
 _dmResourceDDF_* (library),291,287
@@ -822,7 +822,7 @@ FontGetGlyph(),167,167
 _ComponentTypeLight237,167,39
 _ComponentTypeMesh1201,167,39
 _ComponentTypeScript66,167,39
-_ComponentTypeSound601,167,39
+_ComponentTypeSound700,167,39
 _ResourceTypeScript151,167,39
 -[BaseView textRangeFromPosition:toPosition:],166,166
 -[BaseView touchStart:withTouch:],166,166

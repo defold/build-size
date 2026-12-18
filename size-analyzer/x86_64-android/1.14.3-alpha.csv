@@ -1,21 +1,21 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,833160,1005982
-dmScript,701283,206145
+dmGameSystem,834063,1007181
+dmScript,702462,208069
 dmGraphics,352441,415157
 _mbedtls_* (library),230926,259021
-dmRender,206678,254004
-dmGameObject,189310,229435
-std,187423,214673
-dmGui,157292,184271
+dmRender,208992,256497
+dmGameObject,189322,229447
+std,187411,214661
+dmGui,157367,184347
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
-dmSound,103562,110391
+dmSound,103887,110780
 dmHashTable<>,90577,102430
-[section .text],81130,81130
+[section .text],81265,81265
 dmParticle,61804,70166
 dmResource,61697,75311
-dmPhysics,58355,75229
+dmPhysics,58359,75233
 _cf_* (library),43505,50750
 dmRig,39667,45066
 btCollisionWorld,30610,38976
@@ -25,7 +25,7 @@ btSequentialImpulseConstraintSolver,29805,33563
 dmEngine,28513,32451
 dmInput,28094,29257
 _lua_* (library),26938,30557
-_GLOBAL_* (library),25355,30933
+_GLOBAL_* (library),25347,30925
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
@@ -42,7 +42,7 @@ __cxxabiv1,16071,23960
 btIDebugDraw,15765,17218
 btGImpactCollisionAlgorithm,15245,18066
 _luaL_* (library),14998,16843
-dmSoundCodec,14975,18006
+dmSoundCodec,14906,17937
 dmJson,14531,15328
 btGeneric6DofConstraint,14081,16475
 btSliderConstraint,13344,14682
@@ -327,7 +327,7 @@ FontCacheEffect(),1724,1807
 dmResourceProviderFile,1719,2371
 _clib_* (library),1713,1867
 ConvertGlyphBitmap(),1705,1793
-[section .bss],1690,0
+[section .bss],1703,0
 dmImage,1690,1937
 gc_onestep,1689,1724
 _TextureImage_* (library),1676,2249
@@ -614,11 +614,11 @@ GIM_ShapeRetriever,683,1458
 _YCbCr_* (library),682,748
 _ctx_* (library),675,1074
 JobSystemUpdate,671,759
-[LOAD #1 [RX]],670,670
 _toreg_* (library),669,713
 FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
 poly1305_process,662,703
+[LOAD #1 [RX]],662,662
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
@@ -797,6 +797,7 @@ btDbvtTreeCollider,445,691
 TestInternalObjects(),441,548
 _ktabk_* (library),441,491
 dmStrError(),441,484
+GetGlyphUnpaddedBounds(),438,530
 ParseIndex(),437,505
 _ManifestFile_* (library),437,642
 _SplinePoint_* (library),437,634
@@ -863,7 +864,6 @@ _Cue_* (library),391,626
 FontGetDecorationFaceColors(),390,503
 FontGenerateGlyph(),390,476
 btSingleSweepCallback,390,578
-GetGlyphUnpaddedBounds(),389,481
 IsScheduleBusy(),389,452
 dmNativeAndroidVerifySurfaceError,389,447
 _malloc_* (library),389,542
@@ -1366,7 +1366,7 @@ ComponentTypeLight237,128,46
 ComponentTypeMesh1201,128,46
 ComponentTypeParticleFX1250,128,52
 ComponentTypeScript66,128,46
-ComponentTypeSound601,128,46
+ComponentTypeSound700,128,46
 ComponentTypeTileMap1065,128,49
 LiveUpdateExt311,128,41
 ResourceTypeAnim35,128,43
@@ -2294,12 +2294,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10021305
-[section .debug_loc],0,8501733
-[section .debug_line],0,3799026
-[section .debug_str],0,2858170
-[section .debug_ranges],0,1516176
-[section .debug_abbrev],0,613807
+[section .debug_info],0,10027714
+[section .debug_loc],0,8509220
+[section .debug_line],0,3801117
+[section .debug_str],0,2860267
+[section .debug_ranges],0,1516448
+[section .debug_abbrev],0,614033
 [section .symtab],0,28872
 [section .strtab],0,19115
 [ELF Headers],0,2304
@@ -2307,4 +2307,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,10
+[Unmapped],0,12
