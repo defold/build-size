@@ -3,13 +3,13 @@ dmGameSystem,718921
 [section .rodata],604811
 dmGraphics,275337
 _mbedtls_* (library),260655
-dmRender,189777
-dmGameObject,171406
+dmRender,189991
+dmGameObject,171415
 dmScript,152899
-dmGui,147228
+dmGui,147275
 basist,137758
 dmSound,133086
-[section .text],99506
+[section .text],99606
 dmHashTable<>,65939
 dmParticle,58846
 dmResource,55124
@@ -17,8 +17,8 @@ dmPhysics,52479
 dmRig,47539
 _cf_* (library),45080
 _asm_* (library),43625
-astc_helpers,42682
-std,39707
+std,43258
+astc_helpers,42698
 _psa_* (library),38142
 _mz_* (library),36565
 btConeTwistConstraint,33056
@@ -33,7 +33,7 @@ btGeneric6DofSpring2Constraint,23727
 _lua_* (library),22581
 _libnogg_* (library),22163
 btQuantizedBvh,21225
-_GLOBAL_* (library),20799
+_GLOBAL_* (library),20803
 dmDDF,18978
 _load_* (library),18465
 dmJson,18021
@@ -63,9 +63,9 @@ dmEasing,11134
 dmHttpClient,11132
 dmHttpService,10840
 _zip_* (library),10537
-[section .dynsym],10368
+[section .dynsym],10440
+[section .rela.plt],10176
 dmCrash,10162
-[section .rela.plt],10104
 _snap_* (library),10093
 btGjkPairDetector,9998
 [section .rela.dyn],9912
@@ -103,8 +103,8 @@ dmConfigFile,7299
 basisu,7218
 _ctype_* (library),7126
 btConvexPlaneCollisionAlgorithm,6867
+[section .plt],6800
 btPolyhedralConvexShape,6778
-[section .plt],6752
 btHashedOverlappingPairCache,6739
 _meta_* (library),6693
 btCompoundShape,6674
@@ -117,8 +117,8 @@ dmArray<>,6404
 btConvexConcaveCollisionAlgorithm,6279
 _ShaderDesc_* (library),6248
 _tdefl_* (library),6197
+[section .dynstr],6145
 btCompoundCompoundCollisionAlgorithm,6116
-[section .dynstr],6076
 dmResourceMounts,6062
 b2RevoluteJoint,5999
 btDbvtBroadphase,5868
@@ -177,7 +177,7 @@ _residue_* (library),4212
 btGImpactQuantizedBvh,4125
 btGImpactMeshShape,4118
 TextLayoutLegacyCreateInternal(),4105
-_hdr_* (library),4079
+_hdr_* (library),4090
 dmLog,4037
 expr_binop,4026
 lex_scan,4022
@@ -213,10 +213,10 @@ dmResourceProviderZip,3456
 btPoint2PointConstraint,3436
 dmExtension,3427
 btHashedSimplePairCache,3419
+[section .got.plt],3416
 EncodeCurves(),3411
 _mm_* (library),3408
 dmResourceArchive,3402
-[section .got.plt],3392
 FontPackDecorationVertices(),3352
 b2Fixture,3351
 _mpi_* (library),3331
@@ -316,6 +316,7 @@ btCollisionObject,2240
 DataStoreQueryTryBegin,2233
 btCompoundLeafCallback,2208
 _cipher_* (library),2182
+b2BroadPhase,2167
 PaintColor(),2162
 FontTextCurveGetTransform(),2156
 _FontDesc_* (library),2151
@@ -335,7 +336,6 @@ serialize_put,2046
 btConvexTriangleCallback,2044
 expr_table,2043
 SelectCmap(),2022
-b2BroadPhase,2021
 _surface_* (library),2016
 _sig_* (library),2003
 [ELF Headers],1984
@@ -361,8 +361,8 @@ wayland_types,1864
 gc_onestep,1849
 btSdfCollisionShape,1838
 b2CollidePolygons(),1833
+_info_* (library),1830
 _LabelDesc_* (library),1824
-_info_* (library),1824
 dmFileDescriptor,1822
 btConvexInternalAabbCachingShape,1817
 dmResourceProvider,1779
@@ -609,11 +609,11 @@ findValidMapping,888
 strscan_hex,877
 _prf_* (library),876
 resizeWindow,872
+[section .gnu.version],870
 btRotationalLimitMotor,869
 RemoveHeader(),867
 _verify_* (library),867
 BoundsRectangle(),864
-[section .gnu.version],864
 _glfwSetWindowMonitorWayland,864
 capsuleCapsuleDistance(),864
 _cse_* (library),862
@@ -704,11 +704,11 @@ setCursorImage,706
 DataStoreFieldGetMatrix4Batch,703
 ResizeEffectCache(),702
 ResetRow(),701
+[LOAD #2 [R]],701
 _MeshDesc_* (library),701
 _SetCamera_* (library),701
 _glfwAllocJoystick,699
 StoreOwnedValue(),697
-[LOAD #2 [R]],696
 _Cubemap_* (library),696
 _EmbeddedComponentDesc_* (library),696
 _ResourceEntry_* (library),696
@@ -901,6 +901,7 @@ dmHashReverse64,519
 _array_* (library),518
 _TextureView_* (library),514
 DictGet(),512
+[section .gnu.version_r],512
 _glfwSelectPlatform,511
 _Quat_* (library),509
 _Specular_* (library),509
@@ -947,7 +948,6 @@ b2PolygonAndCircleContact,481
 b2PolygonContact,481
 cpluaopen,481
 glfwExtensionSupported,481
-[section .gnu.version_r],480
 _EventKey_* (library),480
 _GamepadMapRuntime_* (library),480
 _GamepadMap_* (library),480
@@ -2898,13 +2898,13 @@ field_ofs,26
 _ZZN10dmGraphicsL17GetExtProcAddressEPKcS1_* (library),24
 offsets.0,24
 asm_compmap,22
+[LOAD #4 [RW]],20
 hookf.hooknames.rel,20
 template.0,20
 stbi__compute_huffman_codes(),19
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
-[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
 [section .eh_frame_hdr],12
@@ -2927,9 +2927,9 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
+[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
-[LOAD #4 [RW]],4
 [section .tdata],4
 _custom_* (library),4
 _interruptible_* (library),4
