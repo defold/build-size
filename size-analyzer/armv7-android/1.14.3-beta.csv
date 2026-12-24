@@ -2,7 +2,7 @@ symbol_group_name,vmsize,filesize
 dmScript,664461,178503
 dmGameSystem,643512,851247
 [section .rodata],428120,428120
-dmGraphics,297557,396691
+dmGraphics,297749,396883
 dmRender,178097,236545
 _mbedtls_* (library),176054,214457
 dmGameObject,145198,195005
@@ -269,7 +269,7 @@ TextLayoutCompileStyleFragment(),1684,1885
 btHinge2Constraint,1676,1979
 btPrimitiveTriangle,1676,1989
 _neon_* (library),1672,1757
-[section .text],1643,1643
+[section .text],1659,1659
 bcwrite_proto,1636,1682
 _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
@@ -1773,6 +1773,7 @@ socket_open,24,68
 gcm_incr,24,65
 zip_open,24,65
 package_global,24,55
+[LOAD #3 [RW]],23,0
 _CONTEXT_* (library),21,101
 dmNativeIsMouseLeftButtonFromTouch,20,103
 _reset_* (library),20,102
@@ -2066,7 +2067,6 @@ TAG_SIZE,8,29
 TAG_WAVE,8,29
 TAG_UL,8,27
 [section .fini_array],8,8
-[LOAD #3 [RW]],7,0
 btInternalTriangleIndexCallback,4,134
 TextLayoutCreateMarkup(),4,123
 btTriangleCallback,4,108
@@ -2337,12 +2337,12 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9191025
-[section .debug_loc],0,5146432
-[section .debug_line],0,3921878
+[section .debug_info],0,9191153
+[section .debug_loc],0,5146519
+[section .debug_line],0,3921985
 [section .debug_str],0,2876178
-[section .debug_ranges],0,1616888
-[section .debug_abbrev],0,628624
+[section .debug_ranges],0,1616944
+[section .debug_abbrev],0,628631
 [section .debug_frame],0,414968
 [section .symtab],0,43200
 [section .strtab],0,19317
@@ -2351,4 +2351,4 @@ disableCcd,1,27
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,12
+[Unmapped],0,11

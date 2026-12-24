@@ -1,15 +1,15 @@
 groups,filesize
-dmGameSystem,718213
-[section .rodata],609124
-dmGraphics,281785
+dmGameSystem,718296
+[section .rodata],610276
+dmGraphics,292942
 _mbedtls_* (library),260655
-dmRender,212628
+dmRender,212602
 dmGameObject,171415
 dmScript,152899
 dmGui,147275
 basist,137758
 dmSound,133086
-[section .text],100153
+[section .text],100227
 dmHashTable<>,65935
 dmParticle,58846
 _INSTANCES_* (library),58085
@@ -64,8 +64,8 @@ dmEasing,11134
 dmHttpClient,11132
 dmHttpService,10840
 _zip_* (library),10537
-[section .dynsym],10464
-[section .rela.plt],10200
+[section .dynsym],10512
+[section .rela.plt],10248
 dmCrash,10162
 _snap_* (library),10093
 btGjkPairDetector,9998
@@ -105,7 +105,7 @@ basisu,7218
 _ctype_* (library),7126
 btConvexPlaneCollisionAlgorithm,6867
 dmArray<>,6867
-[section .plt],6816
+[section .plt],6848
 btPolyhedralConvexShape,6778
 btHashedOverlappingPairCache,6739
 _meta_* (library),6693
@@ -117,8 +117,8 @@ btVoronoiSimplexSolver,6440
 dmConnectionPool,6413
 _ShaderDesc_* (library),6392
 btConvexConcaveCollisionAlgorithm,6279
+[section .dynstr],6200
 _tdefl_* (library),6197
-[section .dynstr],6168
 btCompoundCompoundCollisionAlgorithm,6116
 dmResourceMounts,6062
 b2RevoluteJoint,5999
@@ -210,9 +210,9 @@ b2RopeJoint,3474
 _meth_* (library),3463
 _crt_* (library),3458
 dmResourceProviderZip,3456
+[section .got.plt],3440
 btPoint2PointConstraint,3436
 dmExtension,3427
-[section .got.plt],3424
 btHashedSimplePairCache,3419
 EncodeCurves(),3411
 _mm_* (library),3408
@@ -608,8 +608,8 @@ _HttpResponse_* (library),888
 _Reboot_* (library),888
 findValidMapping,888
 strscan_hex,877
+[section .gnu.version],876
 _prf_* (library),876
-[section .gnu.version],872
 resizeWindow,872
 btRotationalLimitMotor,869
 RemoveHeader(),867
@@ -682,8 +682,8 @@ libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
 _glfwCreateContextOSMesa,735
-[LOAD #2 [R]],732
 _zbuild_* (library),730
+[LOAD #2 [R]],728
 lj_bcread,728
 InitializeRowStorage(),725
 _glfwSetWindowFloatingX11,725
@@ -2908,6 +2908,7 @@ stbi__compute_huffman_codes(),19
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
+[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
 [LOAD #4 [RW]],12
@@ -2931,7 +2932,6 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
-[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
 [section .tdata],4

@@ -3,7 +3,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ cxa_demangle.cpp ▸ [section .debug_info],0,202107
 [section .debug_info] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_info],0,166302
 [section .debug_info] ▸ engine/gui/src/gui.cpp ▸ [section .debug_info],0,160534
-[section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_info],0,155699
+[section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_info],0,155726
 [section .debug_info] ▸ engine/render/src/render/render.cpp ▸ [section .debug_info],0,142667
 [section .debug_info] ▸ string.cpp ▸ [section .debug_info],0,139048
 [section .debug_info] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_info],0,111852
@@ -475,11 +475,11 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/utilities/constant_time.c ▸ [section .debug_info],0,3842
 [section .debug_info] ▸ engine/dlib/src/dlib/sys_posix.cpp ▸ [section .debug_info],0,3823
 [section .debug_info] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/utilities/pkcs5.c ▸ [section .debug_info],0,3775
+[section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ [section .debug_info],0,3774
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_label.cpp ▸ [section .debug_info],0,3753
 [section .debug_info] ▸ engine/ddf/src/ddf/ddf_outputstream.cpp ▸ [section .debug_info],0,3746
 [section .debug_info] ▸ engine/gamesys/src/gamesys/scripts/script_sprite.cpp ▸ [section .debug_info],0,3698
 [section .debug_info] ▸ engine/dlib/src/mbedtls/tf-psa-crypto/drivers/builtin/src/ecdsa.c ▸ [section .debug_info],0,3687
-[section .debug_info] ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ [section .debug_info],0,3679
 [section .debug_info] ▸ engine/ddf/build/x86_64-android/ddf/ddf_math.cpp ▸ [section .debug_info],0,3635
 [section .debug_info] ▸ engine/gamesys/build/x86_64-android/gamesys/texture_set_ddf.pb.cc ▸ [section .debug_info],0,3624
 [section .debug_info] ▸ engine/script/src/luasocket/inet.c ▸ [section .debug_info],0,3618
@@ -669,7 +669,7 @@ symbol_path,vmsize,filesize
 [section .debug_info] ▸ lj_mcode.c ▸ [section .debug_info],0,102
 [section .debug_info] ▸ engine/platform/src/native/enable.c ▸ [section .debug_info],0,95
 [section .debug_info] ▸ engine/engine/build/x86_64-android/__exported_symbols_dmengine_release.cpp ▸ [section .debug_info],0,73
-[section .debug_loc] ▸ [section .debug_loc] ▸ [section .debug_loc],0,8047056
+[section .debug_loc] ▸ [section .debug_loc] ▸ [section .debug_loc],0,8047278
 [section .debug_loc] ▸ cxa_demangle.cpp ▸ [section .debug_loc],0,194255
 [section .debug_loc] ▸ string.cpp ▸ [section .debug_loc],0,142222
 [section .debug_loc] ▸ algorithm.cpp ▸ [section .debug_loc],0,133044
@@ -693,7 +693,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ lz4hc.c ▸ [section .debug_line],0,60200
 [section .debug_line] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_line],0,51145
 [section .debug_line] ▸ engine/dlib/src/zip/zip.c ▸ [section .debug_line],0,47044
-[section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_line],0,46369
+[section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_line],0,46419
 [section .debug_line] ▸ lz4.c ▸ [section .debug_line],0,42523
 [section .debug_line] ▸ algorithm.cpp ▸ [section .debug_line],0,41736
 [section .debug_line] ▸ engine/render/src/render/render.cpp ▸ [section .debug_line],0,39808
@@ -1165,12 +1165,12 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/gamesys/src/gamesys/resources/bullet3d/res_convex_shape_bullet3d.cpp ▸ [section .debug_line],0,1946
 [section .debug_line] ▸ engine/gamesys/src/gamesys/resources/res_gui_script.cpp ▸ [section .debug_line],0,1931
 [section .debug_line] ▸ engine/dlib/src/dlib/dstrings.cpp ▸ [section .debug_line],0,1929
+[section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ [section .debug_line],0,1918
 [section .debug_line] ▸ engine/ddf/src/ddf/ddf_inputbuffer.cpp ▸ [section .debug_line],0,1907
 [section .debug_line] ▸ engine/ddf/src/ddf/ddf_load.cpp ▸ [section .debug_line],0,1904
 [section .debug_line] ▸ engine/resource/src/resource_util.cpp ▸ [section .debug_line],0,1899
 [section .debug_line] ▸ lj_profile.c ▸ [section .debug_line],0,1893
 [section .debug_line] ▸ btSphereShape.cpp ▸ [section .debug_line],0,1879
-[section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ [section .debug_line],0,1875
 [section .debug_line] ▸ engine/crash/src/backtrace_signal_posix.cpp ▸ [section .debug_line],0,1858
 [section .debug_line] ▸ engine/liveupdate/src/script_liveupdate.cpp ▸ [section .debug_line],0,1855
 [section .debug_line] ▸ btQuickprof.cpp ▸ [section .debug_line],0,1832
@@ -2034,7 +2034,7 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ string.cpp ▸ [section .debug_ranges],0,27680
 [section .debug_ranges] ▸ algorithm.cpp ▸ [section .debug_ranges],0,24800
 [section .debug_ranges] ▸ basisu_transcoder.cpp ▸ [section .debug_ranges],0,20800
-[section .debug_ranges] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_ranges],0,19376
+[section .debug_ranges] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_ranges],0,19424
 [section .debug_ranges] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_ranges],0,19168
 [section .debug_ranges] ▸ engine/particle/src/particle.cpp ▸ [section .debug_ranges],0,17936
 [section .debug_ranges] ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_constraint.cpp ▸ [section .debug_ranges],0,16672
@@ -2675,10 +2675,10 @@ symbol_path,vmsize,filesize
 [section .debug_ranges] ▸ lj_vmmath.c ▸ [section .debug_ranges],0,48
 [section .debug_ranges] ▸ btDispatcher.cpp ▸ [section .debug_ranges],0,48
 [section .debug_ranges] ▸ btConvexCast.cpp ▸ [section .debug_ranges],0,48
-[section .debug_abbrev] ▸ engine/engine/src/common/main.cpp ▸ [section .debug_abbrev],0,616586
+[section .debug_abbrev] ▸ engine/engine/src/common/main.cpp ▸ [section .debug_abbrev],0,616593
 [section .debug_abbrev] ▸ [section .debug_abbrev] ▸ [section .debug_abbrev],0,74
 dmScript ▸ engine/script/src/script_sys.cpp ▸ dmScript::g_saveload,524288,50
-[section .text] ▸ [section .text] ▸ [section .text],80175,80175
+[section .text] ▸ [section .text] ▸ [section .text],80176,80176
 [section .text] ▸ engine/gamesys/src/gamesys/gamesys.cpp ▸ [section .text],189,189
 [section .text] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .text],140,140
 [section .text] ▸ engine/script/src/script_msg.cpp ▸ [section .text],131,131
@@ -4925,6 +4925,7 @@ dmParticle ▸ [section .eh_frame] ▸ dmParticle::SetRenderConstantInternal(),8
 dmParticle ▸ [section .symtab] ▸ dmParticle::SetRenderConstantInternal(),0,24
 dmParticle ▸ [section .eh_frame_hdr] ▸ dmParticle::SetRenderConstantInternal(),8,8
 dmResource ▸ engine/resource/src/resource_preloader.cpp ▸ dmResource::SelectDependencies(),1235,1316
+dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::EnsureSwapChainReady(),1232,1315
 btOptimizedBvh ▸ [section .text] ▸ btOptimizedBvh::build()::QuantizedNodeTriangleCallback::internalProcessTriangleIndex(),1066,1066
 btOptimizedBvh ▸ [section .strtab] ▸ btOptimizedBvh::build()::QuantizedNodeTriangleCallback::internalProcessTriangleIndex(),0,140
 btOptimizedBvh ▸ [section .eh_frame] ▸ btOptimizedBvh::build()::QuantizedNodeTriangleCallback::internalProcessTriangleIndex(),72,72
@@ -5128,7 +5129,6 @@ dmGui ▸ engine/gui/src/gui_script.cpp ▸ dmGui::LuaGet(),8,8
 dmGui ▸ [section .eh_frame_hdr] ▸ dmGui::LuaGet(),8,8
 dmRender ▸ engine/render/src/render/font/font_renderer.cpp ▸ dmRender::InitializeTextContext(),1158,1241
 btConvexConvexAlgorithm ▸ btConvexConvexAlgorithm.cpp ▸ btConvexConvexAlgorithm::calculateTimeOfImpact(),1100,1239
-dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::EnsureSwapChainReady(),1155,1238
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/bullet3d/script_bullet3d_constraint.cpp ▸ dmGameSystem::Constraint_Set6DofMotor(),1156,1236
 dmScript ▸ engine/script/src/script_vmath.cpp ▸ dmScript::InitializeVmath()::result_methods,1152,1236
 btGImpactQuantizedBvh ▸ btGImpactQuantizedBvh.cpp ▸ btGImpactQuantizedBvh::rayQuery(),1132,1235
@@ -8681,6 +8681,7 @@ btConeTwistConstraint ▸ [section .eh_frame] ▸ btConeTwistConstraint::GetPoin
 btConeTwistConstraint ▸ [section .symtab] ▸ btConeTwistConstraint::GetPointForAngle(),0,24
 btConeTwistConstraint ▸ [section .eh_frame_hdr] ▸ btConeTwistConstraint::GetPointForAngle(),8,8
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_particlefx.cpp ▸ dmGameSystem::ParticleFX_Stop(),562,633
+dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ dmGraphics::NativeInitializeContext(),545,633
 dmGui ▸ [section .text] ▸ dmGui::DeleteDynamicTexture(),476,476
 dmGui ▸ [section .eh_frame] ▸ dmGui::DeleteDynamicTexture(),80,80
 dmGui ▸ [section .strtab] ▸ dmGui::DeleteDynamicTexture(),0,45
@@ -9506,7 +9507,6 @@ b2Body ▸ b2Body.cpp ▸ b2Body::b2Body(),449,567
 btGImpactShapeInterface ▸ engine/physics/src/physics/physics_3d.cpp ▸ btGImpactShapeInterface::getChildAabb(),468,567
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_sprite.cpp ▸ dmGameSystem::CompSpriteDeleteWorld(),455,567
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_device.cpp ▸ dmGraphics::DescriptorAllocator::Allocate(),432,567
-dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ dmGraphics::NativeInitializeContext(),479,567
 dmGui ▸ [section .text] ▸ dmGui::DeleteScene(),367,367
 dmGui ▸ engine/dlib/src/mbedtls/library/x509_oid.c ▸ dmGui::DeleteScene(),69,69
 dmGui ▸ [section .eh_frame] ▸ dmGui::DeleteScene(),64,64
@@ -29586,5 +29586,6 @@ vkCmdDraw ▸ engine/graphics/src/vulkan/graphics_vulkan_dynamic.cpp ▸ vkCmdDr
 [section .note.gnu.build-id] ▸ Source unavailable ▸ [section .note.gnu.build-id],32,32
 [section .rela.plt] ▸ Source unavailable ▸ [section .rela.plt],24,24
 [section .eh_frame_hdr] ▸ Source unavailable ▸ [section .eh_frame_hdr],20,20
+[LOAD #3 [RW]] ▸ Source unavailable ▸ [LOAD #3 [RW]],16,0
 [section .fini_array] ▸ Source unavailable ▸ [section .fini_array],16,16
-[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,7
+[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,3

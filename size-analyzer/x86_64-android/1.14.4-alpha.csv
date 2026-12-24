@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,833399,1006513
+dmGameSystem,833374,1006488
 dmScript,702473,208080
-dmGraphics,359105,425385
-dmRender,235135,285275
+dmGraphics,368674,435880
+dmRender,235116,285256
 _mbedtls_* (library),230926,259021
 dmGameObject,189322,229447
-std,187442,214692
+std,187491,214741
 dmGui,157367,184347
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103887,110780
 dmHashTable<>,90577,102430
-[section .text],81665,81665
+[section .text],81707,81707
 _INSTANCES_* (library),69868,69965
 dmParticle,61804,70166
 dmResource,61687,75301
@@ -60,13 +60,13 @@ dmArray<>,10627,13610
 dmHttpCache,10598,12114
 FontCreateLayoutVertices(),10445,10570
 btGjkPairDetector,10299,11239
-[section .plt],10208,10208
-[section .dynsym],10200,10200
+[section .dynsym],10248,10248
+[section .plt],10240,10240
 btConvexConvexAlgorithm,9966,12166
 btDbvt,9831,11360
 dmSocket,9677,12105
 _create_* (library),9624,9699
-[section .hash],9592,9592
+[section .hash],9608,9608
 TextLayoutResolveMarkup(),9591,9706
 _compress_* (library),9512,9603
 btPolyhedralContactClipping,9359,10076
@@ -117,8 +117,8 @@ _tls13_* (library),6108,6723
 _cconv_* (library),5973,6252
 FontSDFGenerate(),5946,6045
 [section .gnu.hash],5928,5928
+[section .dynstr],5895,5895
 btDbvtBroadphase,5882,7418
-[section .dynstr],5863,5863
 GenerateDistanceField(),5743,5855
 InterpretCharString(),5701,5796
 btGImpactMeshShapePart,5604,8462
@@ -130,8 +130,8 @@ FontVectorPaintAddGlyph(),5350,5436
 dmMessage,5221,6784
 CreateEffect(),5215,5313
 _ff_* (library),5137,7421
+[section .got.plt],5136,5136
 _ffh_* (library),5124,6332
-[section .got.plt],5120,5120
 _expr_* (library),5072,5266
 lex_scan,5065,5098
 b2Body,4985,5872
@@ -262,7 +262,7 @@ btConvexInternalShape,2419,3491
 _file_* (library),2416,2606
 _stream_* (library),2406,2708
 _x509_* (library),2405,2502
-[section .gnu.version],2396,2396
+[section .gnu.version],2400,2400
 btTypedConstraint,2368,2654
 btGjkEpaSolver2,2362,2605
 btPrimitiveTriangle,2362,2635
@@ -326,8 +326,8 @@ _calc_* (library),1733,2043
 bcwrite_proto,1730,1768
 dmResourceProviderFile,1719,2371
 _clib_* (library),1713,1867
-[section .bss],1708,0
 ConvertGlyphBitmap(),1705,1793
+[section .bss],1700,0
 dmImage,1690,1937
 gc_onestep,1689,1724
 _TextureImage_* (library),1676,2249
@@ -616,13 +616,13 @@ JobSystemUpdate,671,759
 _toreg_* (library),669,713
 FreeJob(),668,724
 FontTrueTypeGetGlyphIndex(),665,735
-[LOAD #1 [RX]],665,665
 poly1305_process,662,703
 _prng_* (library),662,779
 socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
 _Value_* (library),654,884
 touchById,653,687
+[LOAD #1 [RX]],653,653
 FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
 RemoveTable(),648,725
@@ -2298,17 +2298,17 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10110193
-[section .debug_loc],0,8552317
-[section .debug_line],0,3823804
-[section .debug_str],0,2881601
-[section .debug_ranges],0,1529936
-[section .debug_abbrev],0,617002
-[section .symtab],0,28920
-[section .strtab],0,19172
+[section .debug_info],0,10127094
+[section .debug_loc],0,8577005
+[section .debug_line],0,3830892
+[section .debug_str],0,2885289
+[section .debug_ranges],0,1532192
+[section .debug_abbrev],0,617071
+[section .symtab],0,28968
+[section .strtab],0,19204
 [ELF Headers],0,2304
 [section .shstrtab],0,389
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,10
+[Unmapped],0,2

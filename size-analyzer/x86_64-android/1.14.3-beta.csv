@@ -1,7 +1,7 @@
 symbol_group_name,vmsize,filesize
 dmGameSystem,833399,1006513
 dmScript,702462,208069
-dmGraphics,359105,425385
+dmGraphics,359248,425528
 dmRender,235135,285275
 _mbedtls_* (library),230926,259021
 dmGameObject,189322,229447
@@ -12,7 +12,7 @@ basist,123661,119931
 dmCrash,119344,15449
 dmSound,103887,110780
 dmHashTable<>,90577,102430
-[section .text],81692,81692
+[section .text],81693,81693
 _INSTANCES_* (library),69868,69965
 dmParticle,61804,70166
 dmResource,61687,75301
@@ -2040,6 +2040,7 @@ TAG_LINK,16,61
 _RADIUS_* (library),16,96
 _PIVOT_* (library),16,94
 _vec3_* (library),16,45
+[LOAD #3 [RW]],16,0
 [section .fini_array],16,16
 _init_* (library),13,122
 ApplySpatialGradientFallback(),12,137
@@ -2310,12 +2311,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10103809
-[section .debug_loc],0,8553293
-[section .debug_line],0,3824179
+[section .debug_info],0,10103931
+[section .debug_loc],0,8553515
+[section .debug_line],0,3824272
 [section .debug_str],0,2881534
-[section .debug_ranges],0,1529936
-[section .debug_abbrev],0,616660
+[section .debug_ranges],0,1529984
+[section .debug_abbrev],0,616667
 [section .symtab],0,28920
 [section .strtab],0,19170
 [ELF Headers],0,2304
@@ -2323,4 +2324,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,7
+[Unmapped],0,3

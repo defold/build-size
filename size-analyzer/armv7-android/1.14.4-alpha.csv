@@ -1,8 +1,8 @@
 symbol_group_name,vmsize,filesize
 dmScript,664461,178503
-dmGameSystem,643512,851247
-[section .rodata],427961,427961
-dmGraphics,297557,396691
+dmGameSystem,643476,851211
+[section .rodata],428857,428857
+dmGraphics,307197,408294
 dmRender,178097,236545
 _mbedtls_* (library),176054,214457
 dmGameObject,145198,195005
@@ -12,21 +12,21 @@ basist,112036,110290
 std,108786,157801
 dmSound,102424,112590
 [section .rel.dyn],80648,80648
-[section .ARM.exidx],69984,69984
+[section .ARM.exidx],70072,70072
 _INSTANCES_* (library),69868,69949
 dmHashTable<>,61540,76768
 dmResource,47316,63343
-(anonymous namespace),45236,103863
+(anonymous namespace),45236,103807
 dmParticle,43225,53450
 dmPhysics,41356,60686
 _cf_* (library),33356,43233
 btConvexHullInternal,32348,34121
-_GLOBAL_* (library),29840,38004
+_GLOBAL_* (library),29840,38018
 dmRig,28844,35315
 dmEngine,22178,27541
 dmInput,21857,23508
 _lua_* (library),20934,25465
-[section .ARM.extab],20792,20792
+[section .ARM.extab],20820,20820
 btSequentialImpulseConstraintSolver,20760,25174
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
@@ -44,12 +44,12 @@ btGeneric6DofSpring2Constraint,13048,16979
 dmHID,12860,19409
 btIDebugDraw,11900,13745
 _luaL_* (library),11573,13978
-[section .plt],11536,11536
+[section .plt],11568,11568
 dmNativeJoy,11520,28
 dmEasing,11108,11316
 btHingeConstraint,11088,13113
 btGImpactCollisionAlgorithm,10328,13393
-[section .hash],10160,10160
+[section .hash],10176,10176
 dmHttpClient,9840,12645
 dmHttpService,9836,12120
 gjkepa2_impl,9796,11375
@@ -76,7 +76,7 @@ _decl_* (library),6896,7342
 btAxisSweep3Internal<>,6740,9029
 b2DynamicTree,6732,8115
 _ctype_* (library),6684,7654
-[section .dynsym],6608,6608
+[section .dynsym],6640,6640
 btGjkPairDetector,6588,7752
 btConvexConvexAlgorithm,6544,8944
 _get_* (library),6460,8183
@@ -92,8 +92,8 @@ btPolyhedralContactClipping,6108,6969
 _tab_* (library),6068,6835
 CreateEffect(),5900,6246
 dmConnectionPool,5856,7459
-[section .rel.plt],5752,5752
-[section .dynstr],5696,5696
+[section .rel.plt],5768,5768
+[section .dynstr],5728,5728
 dmPlatform,5656,16701
 btAlignedObjectArray<>,5640,7691
 _debug_* (library),5632,6454
@@ -177,7 +177,7 @@ btSimulationIslandManager,2916,4079
 _flush_* (library),2908,3064
 b2Fixture,2904,3812
 TextLayoutHitTestObject(),2896,3076
-[section .got.plt],2888,2888
+[section .got.plt],2896,2896
 _err_* (library),2888,4285
 btConvexHullComputer,2868,2975
 b2PulleyJoint,2820,4062
@@ -193,7 +193,7 @@ HitTestLayoutClusters(),2612,2824
 FontPrepareSpatialGradientBounds(),2592,2735
 _mpi_* (library),2588,3086
 _mod_* (library),2564,2744
-[section .gnu.version],2538,2538
+[section .gnu.version],2542,2542
 btConvexShape,2532,3300
 parse_floors,2484,2577
 ApplyStyleNode(),2480,2658
@@ -226,7 +226,7 @@ FontGetGlyphTTF(),2068,2255
 FontPackDecorationVertices(),2052,2218
 expr_table,2032,2123
 dmResourceArchive,2012,2843
-[section .bss],1988,0
+[section .bss],1992,0
 gridRaycast<>(),1984,2316
 btSubsimplexConvexCast,1964,2469
 btManifoldResult,1964,3245
@@ -269,7 +269,7 @@ TextLayoutCompileStyleFragment(),1684,1885
 btHinge2Constraint,1676,1979
 btPrimitiveTriangle,1676,1989
 _neon_* (library),1672,1757
-[section .text],1643,1643
+[section .text],1651,1651
 bcwrite_proto,1636,1682
 _aeabi_* (library),1636,3225
 dmHashFinal64,1634,1696
@@ -651,7 +651,6 @@ ConfigFileGetInt,392,457
 dmHashBufferNoReverse64,388,476
 inet_pushresolved,388,454
 dmPPrint,388,649
-[LOAD #1 [RX]],385,385
 ParseIndex(),384,460
 FontPrepareTextArc,384,451
 _lookup_* (library),384,444
@@ -669,6 +668,7 @@ PointCurveDistanceSquaredFromRoots(),364,476
 _cur_* (library),364,429
 strscan_bin,364,408
 _JNIEnv,364,967
+[LOAD #1 [RX]],361,361
 IsScheduleBusy(),360,447
 dmNativeAndroidPlatformOpenWindow,360,442
 socket_recvfrom,360,424
@@ -1760,6 +1760,7 @@ socket_open,24,68
 gcm_incr,24,65
 zip_open,24,65
 package_global,24,55
+[LOAD #3 [RW]],23,0
 _CONTEXT_* (library),21,101
 dmNativeIsMouseLeftButtonFromTouch,20,103
 _reset_* (library),20,102
@@ -2053,7 +2054,6 @@ TAG_SIZE,8,29
 TAG_WAVE,8,29
 TAG_UL,8,27
 [section .fini_array],8,8
-[LOAD #3 [RW]],7,0
 btInternalTriangleIndexCallback,4,134
 TextLayoutCreateMarkup(),4,123
 btTriangleCallback,4,108
@@ -2324,18 +2324,18 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9197254
-[section .debug_loc],0,5145378
-[section .debug_line],0,3921663
-[section .debug_str],0,2876244
-[section .debug_ranges],0,1617192
-[section .debug_abbrev],0,628968
-[section .debug_frame],0,414752
-[section .symtab],0,43232
-[section .strtab],0,19319
+[section .debug_info],0,9212273
+[section .debug_loc],0,5163099
+[section .debug_line],0,3928506
+[section .debug_str],0,2879864
+[section .debug_ranges],0,1620392
+[section .debug_abbrev],0,629067
+[section .debug_frame],0,415232
+[section .symtab],0,43328
+[section .strtab],0,19351
 [ELF Headers],0,1440
 [section .shstrtab],0,383
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,11
+[Unmapped],0,16
