@@ -1,10 +1,10 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],930861,921101
-dmGameSystem,769079,764751
+[__LINKEDIT],930933,921133
+dmGameSystem,769264,764936
 dmScript,681180,156544
-dmGameObject,430667,430451
+dmGameObject,430363,430147
 dmRender,208068,207156
-"_TEXT,_* (library)",204219,204219
+"_TEXT,_* (library)",204156,204156
 _lj_* (library),177903,177903
 dmGraphics,170460,169404
 dmGui,150762,149734
@@ -14,14 +14,14 @@ dmSound,109610,109442
 dmResource,72517,72397
 dmHashTable<>,70197,70197
 _CULLING_* (library),58171,58171
-dmPhysics,53414,53294
-[__TEXT],53320,53320
-_dm_* (library),47404,47404
+dmPhysics,53406,53294
+[__TEXT],53085,53085
+_dm_* (library),47396,47396
 dmHID,45285,45285
 dmParticle,44246,44062
 dmJson,39650,39650
 std,31064,31064
-_OUTLINED_* (library),30917,30917
+_OUTLINED_* (library),30880,30880
 _GLOBAL_* (library),30383,30383
 dmRig,28886,28862
 _parse_* (library),26543,26543
@@ -57,13 +57,13 @@ btGImpactCollisionAlgorithm,11407,11407
 dmEasing,11187,11187
 dmHttpClient,11137,11121
 btHingeConstraint,11046,11046
-[__DATA],10460,20
-dmHttpService,10316,10308
+[__DATA],10476,20
 gjkepa2_impl,9975,9975
 _expr_* (library),9901,9901
 _dmPhysicsDDF_* (library),9819,9771
 btGeneric6DofConstraint,9785,9785
-dmHttpCache,9523,9523
+dmHttpService,9740,9740
+dmHttpCache,9501,9501
 _crc_* (library),9283,8255
 btAxisSweep3Internal<>,8823,8823
 b2World,8670,8670
@@ -98,9 +98,9 @@ dmResourceMounts,5644,5644
 _opt_* (library),5616,5616
 FontCreateLayoutVertices(),5578,5578
 btPolyhedralConvexShape,5566,5566
-dmMessage,5551,5515
 _Register_* (library),5546,5446
 dmLiveUpdate,5536,5488
+dmMessage,5470,5434
 b2ContactSolver,5418,5418
 dmDeviceAVAudio,5406,5406
 _meth_* (library),5362,5362
@@ -144,11 +144,11 @@ _serialize_* (library),3874,3874
 b2WheelJoint,3873,3873
 b2Body,3847,3847
 btConvexHullShape,3779,3779
+dmExtension,3709,3709
 _ogg_* (library),3607,3607
 btOptimizedBvh,3600,3600
 b2Island,3589,3589
 dmSSLSocket,3546,3546
-dmExtension,3501,3501
 btGImpactQuantizedBvh,3434,3434
 _decode_* (library),3425,3425
 b2Fixture,3417,3417
@@ -299,6 +299,7 @@ b2CollidePolygons(),1243,1243
 _dmHttpDDF_* (library),1242,1230
 btUniversalConstraint,1233,1233
 DebugDrawcallback,1219,1219
+JobSystemDispatchCompleted(),1209,1209
 Layout<>(),1208,1208
 b2FindMaxSeparation(),1199,1199
 _timeout_* (library),1199,1199
@@ -309,7 +310,6 @@ b2CircleShape,1192,1192
 GetObjectPosition(),1185,1185
 FontTrueTypeCreate(),1170,1170
 Gradient(),1165,1165
-JobSystemDispatchCompleted(),1148,1148
 btDoSimplex3(),1141,1141
 _dmLuaDDF_* (library),1136,1120
 _debug_* (library),1128,1128
@@ -349,6 +349,7 @@ _LogInternal,921,921
 IsBoundaryPoint(),900,900
 TextLayoutInitializeObjectStyles(),883,883
 dmCrypt,882,882
+jc,881,881
 btGjkEpaPenetrationDepthSolver,879,879
 Glyph(),876,876
 btBoxBoxDetector,873,873
@@ -578,7 +579,6 @@ stbi__get16be(),360,360
 _ConfigFileGetInt,358,358
 dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
-jc,354,354
 BoundsGlyph(),353,353
 GetGlyphUnpaddedBounds(),353,353
 dmEngineCreate(),352,352
@@ -693,6 +693,7 @@ _setjitmode,244,244
 -[AppDelegateProxy application:didFinishLaunchingWithOptions:],243,243
 _index2adr,243,243
 IndexGet(),241,241
+_HttpStopServiceInternal,241,241
 -[BaseView touchesBegan:withEvent:],240,240
 -[EAGLView swapBuffers],240,240
 ParseFloat(),240,240
@@ -711,6 +712,7 @@ rmtp_CollectionProxy(),225,225
 CurveTo(),224,224
 FontVectorPaintCache,223,223
 MoveTo(),223,223
+HttpService,222,222
 ResourceRegisterTypeCreatorDesc(),222,222
 -[AppDelegate appUpdate],221,221
 _dmHashBufferNoReverse32,221,221
@@ -745,7 +747,6 @@ _JobSystemGetWorkerCount,208,208
 _protected_* (library),208,208
 dmEngineGetResult(),207,207
 rmtp_Graphics(),207,207
-HttpService,206,206
 _dmNativeAppBootstrap,206,206
 FontDeleteEffectCache(),205,205
 PushTransform(),205,205
@@ -864,6 +865,7 @@ btConstraintSolver,156,156
 dmLiveUpdateDDF,156,156
 _DataStoreEventAdd,155,155
 btAlignedAllocDefault(),154,154
+_HttpNewServiceWithCacheInternal,153,153
 _HttpSetResponsePath,153,153
 _ContextRegistryGet,152,152
 btTripleCross(),152,152
@@ -878,7 +880,6 @@ _HttpSetProxy,146,146
 DeletePayloads(),145,145
 FontCollectionGetNamedStyleDecoration(),145,145
 FontGenInitialize(),145,145
-_HttpNewServiceWithCacheInternal,145,145
 _error_* (library),145,145
 TextLayoutRefreshObjectStyles(),144,144
 ResourceChunkCacheCreate(),143,143

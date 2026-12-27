@@ -1,6 +1,6 @@
 groups,filesize
-dmGameSystem,718296
-[section .rodata],610276
+dmGameSystem,718587
+[section .rodata],610340
 dmGraphics,292942
 _mbedtls_* (library),260655
 dmRender,212602
@@ -9,7 +9,7 @@ dmScript,152899
 dmGui,147275
 basist,137758
 dmSound,133086
-[section .text],100227
+[section .text],100250
 dmHashTable<>,65935
 dmParticle,58846
 _INSTANCES_* (library),58085
@@ -62,9 +62,9 @@ _internal_* (library),11706
 btSliderConstraint,11445
 dmEasing,11134
 dmHttpClient,11132
-dmHttpService,10840
 _zip_* (library),10537
 [section .dynsym],10512
+dmHttpService,10292
 [section .rela.plt],10248
 dmCrash,10162
 _snap_* (library),10093
@@ -607,6 +607,7 @@ _InstanceDesc_* (library),893
 _HttpResponse_* (library),888
 _Reboot_* (library),888
 findValidMapping,888
+jc,886
 strscan_hex,877
 [section .gnu.version],876
 _prf_* (library),876
@@ -1021,7 +1022,6 @@ _ZL17ResolveTypedFieldIL18DataStoreValueType6EE15DataStoreResultP16DataStoreCont
 _ZL17ResolveTypedFieldIL18DataStoreValueType7EE15DataStoreResultP16DataStoreContextmmPP14DataStoreTablePPKh,430
 _ZL17ResolveTypedFieldIL18DataStoreValueType9EE15DataStoreResultP16DataStoreContextmmPP14DataStoreTablePPKh,430
 _x86_* (library),429
-jc,429
 meth_receivefrom,429
 dmSpinlock,428
 InterpolateKnotProperties(),427
@@ -1198,6 +1198,7 @@ _gather_* (library),341
 ProcessVBoundsAction,340
 dataDeviceHandleSelection,340
 vidmodeFromModeInfo.isra.0,340
+HttpService,339
 cpwriter,339
 btPointCollector,338
 stbi__get16be(),337
@@ -1214,7 +1215,6 @@ DataStoreDestroy,325
 FontLoadFromMemory(),325
 asm_fuseloadk64,325
 EvaluateSegmentPoint(),324
-HttpService,324
 RecvTimeout(),324
 _glfwSetWindowMousePassthroughWayland,324
 meth_connect,324
@@ -1531,6 +1531,7 @@ _SoundEvent_* (library),216
 _StopParticleFX_* (library),216
 glfwGetTime,216
 _barrier_* (library),215
+HttpStopServiceInternal,214
 LZ4_copyMatchExact,214
 ParseFloat(),214
 [section .comment],214
@@ -1774,6 +1775,7 @@ TextLayoutHitTestText(),144
 _glfwSetCursorX11,144
 package_global,144
 DataStoreFieldGetString,143
+HttpNewServiceWithCacheInternal,143
 meth_settimeout,143
 DataStoreSchedulerEnd,142
 FontGetDecorationPattern(),142
@@ -1795,6 +1797,7 @@ Particle_SetScale,138
 dmLogRegisterListener,138
 glfwGetWaylandDisplay,138
 glfwGetX11Display,138
+HttpNewServiceInternal,137
 HttpSetMethod,137
 notExist(),137
 glfwGetX11SelectionString,136
@@ -1806,7 +1809,6 @@ dataDeviceHandleLeave,134
 dataSourceHandleCancelled,134
 glfwGetEGLSurface,134
 glfwGetOSMesaContext,134
-HttpNewServiceWithCacheInternal,133
 ResourceTypeTTF,133
 ResourceChunkCacheCreate(),132
 destroyContextGLX,132
@@ -1896,7 +1898,6 @@ dmGamesysDDF,128
 dmStructDDF,128
 rmtp_Gui(),128
 rmtp_Resource(),128
-HttpNewServiceInternal,127
 TextLayoutRelease(),127
 _glfwIconifyWindowX11,127
 _glfwSetWindowResizableX11,127
@@ -2894,6 +2895,7 @@ btNodeOverlapCallback,29
 btOverlapCallback,29
 btPrimitiveManagerBase,29
 btTriangleCallback,29
+[LOAD #4 [RW]],28
 [section .gnu.hash],28
 [section .interp],28
 supported_digests,28
@@ -2908,10 +2910,8 @@ stbi__compute_huffman_codes(),19
 _CONTEXT_* (library),17
 inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
-[Unmapped],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
-[LOAD #4 [RW]],12
 [section .eh_frame_hdr],12
 _floor1.range_* (library),12
 b2_version,12
@@ -2932,6 +2932,7 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
+[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
 [section .tdata],4

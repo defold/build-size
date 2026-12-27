@@ -1,10 +1,10 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1055732,1042500
-dmGameSystem,769367,765215
+[__LINKEDIT],1055804,1042588
+dmGameSystem,769552,765400
 dmScript,681648,157012
-dmGameObject,423541,423389
+dmGameObject,423237,423085
 dmRender,209572,208660
-"_TEXT,_* (library)",202273,202273
+"_TEXT,_* (library)",202210,202210
 _lj_* (library),178891,178891
 dmGraphics,152667,151667
 dmGui,151934,150906
@@ -17,14 +17,14 @@ dmResource,72814,72694
 dmHashTable<>,69479,69479
 _GLOBAL_* (library),62860,62860
 _CULLING_* (library),58171,58171
-dmPhysics,54270,54150
+dmPhysics,54262,54150
 _dm_* (library),47660,47660
 dmParticle,45698,45514
 dmJson,39746,39746
 dmRig,33046,33022
 std,32920,32920
-[__TEXT],32046,32046
-_OUTLINED_* (library),30281,30281
+[__TEXT],31778,31778
+_OUTLINED_* (library),30244,30244
 _parse_* (library),27011,27011
 btCollisionWorld,26602,26590
 btConvexHullInternal,24846,24846
@@ -47,7 +47,7 @@ btGeneric6DofSpring2Constraint,16253,16253
 btConeTwistConstraint,16036,16036
 btConvexConvexAlgorithm,15386,15386
 NS,14834,13162
-[__DATA],14268,28
+[__DATA],14284,28
 _tdefl_* (library),13812,13812
 btQuantizedBvh,13577,13577
 dmSoundCodec,13004,12828
@@ -60,12 +60,12 @@ btIDebugDraw,11476,11476
 dmEasing,11187,11187
 dmHttpClient,11081,11065
 btHingeConstraint,11046,11046
-dmHttpService,10208,10200
 gjkepa2_impl,9947,9947
 _expr_* (library),9901,9901
 _dmPhysicsDDF_* (library),9819,9771
 btGeneric6DofConstraint,9785,9785
-dmHttpCache,9514,9514
+dmHttpService,9725,9725
+dmHttpCache,9501,9501
 _crc_* (library),9283,8255
 b2World,9054,9054
 btAxisSweep3Internal<>,8851,8851
@@ -102,8 +102,8 @@ _opt_* (library),5616,5616
 dmResourceMounts,5596,5596
 FontCreateLayoutVertices(),5578,5578
 _Register_* (library),5546,5446
-dmMessage,5511,5475
 dmLiveUpdate,5504,5456
+dmMessage,5430,5394
 dmDeviceAVAudio,5418,5418
 b2ContactSolver,5418,5418
 _meth_* (library),5330,5330
@@ -151,11 +151,11 @@ _hdr_* (library),3895,3895
 dmResourceProviderZip,3885,3757
 b2WheelJoint,3873,3873
 b2Body,3847,3847
+dmExtension,3709,3709
 btOptimizedBvh,3600,3600
 btGImpactQuantizedBvh,3578,3578
 dmSSLSocket,3546,3546
 btStridingMeshInterface,3540,3540
-dmExtension,3501,3501
 _fs_* (library),3423,3423
 btHashedSimplePairCache,3358,3358
 btTriangleMeshShape,3347,3347
@@ -354,6 +354,7 @@ FontVectorSlugAddFontGlyph(),924,924
 IsBoundaryPoint(),924,924
 TextLayoutInitializeObjectStyles(),907,907
 dmCrypt,882,882
+jc,881,881
 btGjkEpaPenetrationDepthSolver,879,879
 _LogInternal,877,877
 Glyph(),876,876
@@ -580,7 +581,6 @@ stbi__get16be(),360,360
 _ConfigFileGetInt,358,358
 dmStrTok(),357,357
 _ConfigFileGetFloat,356,356
-jc,354,354
 BoundsGlyph(),353,353
 GetGlyphUnpaddedBounds(),353,353
 dmEngineCreate(),352,352
@@ -709,11 +709,13 @@ dmTime,234,234
 dmGamesysDDF,233,233
 FontCollectionDestroy(),232,232
 TextLayoutReleaseObjects(),227,227
+_HttpStopServiceInternal,225,225
 rmtp_CollectionProxy(),225,225
 CurveTo(),224,224
 FontVectorPaintCache,223,223
 MoveTo(),223,223
 _dmExportedSymbols,223,223
+HttpService,222,222
 ResourceRegisterTypeCreatorDesc(),222,222
 -[AppDelegate appUpdate],221,221
 _dmHashBufferNoReverse32,221,221
@@ -748,7 +750,6 @@ _JobSystemGetWorkerCount,208,208
 _protected_* (library),208,208
 dmEngineGetResult(),207,207
 rmtp_Graphics(),207,207
-HttpService,206,206
 _dmNativeAppBootstrap,206,206
 FontDeleteEffectCache(),205,205
 PushTransform(),205,205
@@ -866,6 +867,7 @@ dmLiveUpdateDDF,156,156
 _DataStoreEventAdd,155,155
 _ctoknames,155,155
 btAlignedAllocDefault(),154,154
+_HttpNewServiceWithCacheInternal,153,153
 _HttpSetResponsePath,153,153
 _ContextRegistryGet,152,152
 btTripleCross(),152,152
@@ -880,7 +882,6 @@ _HttpSetProxy,146,146
 DeletePayloads(),145,145
 FontCollectionGetNamedStyleDecoration(),145,145
 FontGenInitialize(),145,145
-_HttpNewServiceWithCacheInternal,145,145
 _error_* (library),145,145
 TextLayoutRefreshObjectStyles(),144,144
 ResourceChunkCacheCreate(),143,143

@@ -1,7 +1,7 @@
 section,filesize
-.text,4415066
-.rodata,738384
-.eh_frame,560288
+.text,4415642
+.rodata,738448
+.eh_frame,560184
 .rela.dyn,251584
 .data,165832
 .eh_frame_hdr,103316
@@ -28,10 +28,10 @@ section,filesize
 .fini,77
 .fini_array,72
 .tdata,68
+[LOAD #4 [RW]],28
 [LOAD #3 [RX]],14
-[Unmapped],14
-[LOAD #4 [RW]],12
 [LOAD #5 [RW]],8
+[Unmapped],6
 .bss,0
 .relro_padding,0
 .tbss,0

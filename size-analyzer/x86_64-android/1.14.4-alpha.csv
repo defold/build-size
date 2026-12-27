@@ -1,18 +1,18 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,833374,1006488
+dmGameSystem,833688,1006888
 dmScript,702473,208080
 dmGraphics,368674,435880
 dmRender,235116,285256
 _mbedtls_* (library),230926,259021
 dmGameObject,189322,229447
-std,187491,214741
+std,187492,214742
 dmGui,157367,184347
 (anonymous namespace),138727,194200
 basist,123661,119931
 dmCrash,119344,15449
 dmSound,103887,110780
 dmHashTable<>,90577,102430
-[section .text],81707,81707
+[section .text],81712,81712
 _INSTANCES_* (library),69868,69965
 dmParticle,61804,70166
 dmResource,61687,75301
@@ -52,9 +52,9 @@ gjkepa2_impl,12593,13871
 _lib_* (library),12418,14757
 dmHttpClient,12030,14283
 dmNativeJoy,11520,36
-dmHttpService,11403,13327
 _internal_* (library),11202,11421
 dmEasing,11151,11319
+dmHttpService,11076,12654
 b2World,10876,11863
 dmArray<>,10627,13610
 dmHttpCache,10598,12114
@@ -127,8 +127,8 @@ btMinkowskiPenetrationDepthSolver,5395,6098
 _NodeDesc_* (library),5383,8229
 btVoronoiSimplexSolver,5360,6161
 FontVectorPaintAddGlyph(),5350,5436
-dmMessage,5221,6784
 CreateEffect(),5215,5313
+dmMessage,5179,6662
 _ff_* (library),5137,7421
 [section .got.plt],5136,5136
 _ffh_* (library),5124,6332
@@ -220,11 +220,11 @@ astc_helpers,3031,362
 _str_* (library),3027,3329
 dmNativeAndroidDispatchInput,3011,3064
 FontApplySpatialGradient(),2984,3163
+dmExtension,2965,4218
 btCollisionObject,2958,3948
 parse_floors,2953,2990
 [section .gcc_except_table],2948,2948
 HitTestLayoutClusters(),2943,3035
-dmExtension,2928,4084
 FontTextCurveCreate(),2901,3000
 _ccall_* (library),2896,2979
 btGeometryUtil,2893,3123
@@ -326,8 +326,8 @@ _calc_* (library),1733,2043
 bcwrite_proto,1730,1768
 dmResourceProviderFile,1719,2371
 _clib_* (library),1713,1867
+[section .bss],1708,0
 ConvertGlyphBitmap(),1705,1793
-[section .bss],1700,0
 dmImage,1690,1937
 gc_onestep,1689,1724
 _TextureImage_* (library),1676,2249
@@ -367,6 +367,7 @@ _Model_* (library),1467,2128
 dmNativeOpenWindow,1464,1507
 GetObjectPosition(),1457,1553
 FontColrGetGlyphBox(),1452,1545
+jc,1434,1642
 DebugDrawcallback,1432,1959
 btNullPairCache,1422,3089
 BlurVectorShadow(),1420,1478
@@ -442,8 +443,8 @@ TextLayoutGetObjectPositionLocal(),1074,1215
 b2Mat33,1071,1294
 InitCFF1Font(),1064,1110
 tokennames,1064,1099
-JobSystemDispatchCompleted(),1050,1133
 _RenderPrototypeDesc_* (library),1042,1964
+JobSystemDispatchCompleted(),1041,1124
 TextLayoutInitializeObjectStyles(),1040,1114
 dmHashReverse64Alloc(),1040,1106
 auxsort,1032,1064
@@ -527,7 +528,6 @@ b2CollideEdgeAndCircle(),870,984
 PutDone(),868,942
 PushCommand(),865,1079
 capsuleCapsuleDistance(),864,955
-jc,859,974
 b2CollidePolygonAndCircle(),857,977
 dmHashBuffer64,849,888
 ResourceChunkCacheEvictMemory(),848,928
@@ -546,7 +546,6 @@ _CameraDesc_* (library),812,1248
 TextLayout,809,897
 ProcessFinishedJobs(),807,890
 _push_* (library),806,843
-SelectAndPopJob(),801,891
 _CollectionInstanceDesc_* (library),801,1203
 _CollectionDesc_* (library),801,1176
 optget,800,855
@@ -578,6 +577,7 @@ _Bone_* (library),751,965
 FontColrInitialize(),749,814
 _handshake_* (library),749,792
 insertleaf(),741,805
+SelectAndPopJob(),737,827
 dmNativeAndroidHandleInput,735,786
 PushClipGlyph(),727,773
 lj_bcread,726,760
@@ -1028,10 +1028,10 @@ _256_* (library),280,582
 SetIntersectionSegmentBounds(),279,354
 dmNativeGetWindowParam,279,326
 dmNativeAndroidCreateJoystickDeviceGuid,277,341
+HttpService,276,366
 UnlinkFreePage(),276,340
 _sub_* (library),275,311
 dLineClosestApproach(),273,348
-HttpService,272,362
 process_input,272,310
 aes_info,272,305
 ffi_pairs,269,303
@@ -1151,6 +1151,7 @@ _AnimationSet_* (library),216,337
 _ListValue_* (library),216,337
 meth_getfamily,215,278
 setpath,215,247
+HttpStopServiceInternal,214,262
 onNativeWindowResized,214,260
 _randomize_* (library),214,256
 setjitmode,212,247
@@ -1283,6 +1284,7 @@ HttpSetProxy,148,185
 TextLayoutHitTestText(),147,237
 FontGetEffectCacheResourceSize(),147,224
 FontGenStartGlyphs(),147,223
+HttpNewServiceWithCacheInternal,147,203
 Particle_CreateContext,146,193
 DataStoreSchedulerEnd,146,192
 ContextRegistryGet,146,189
@@ -1299,7 +1301,6 @@ rmtp_Mesh(),146,254
 dmNativeAndroidPlatformOnInitWindow,145,205
 socket_shutdown,145,185
 package_global,144,183
-HttpNewServiceWithCacheInternal,143,199
 Particle_GenerateVertexData,143,195
 FontGetDecorationPattern(),142,262
 HttpSetMethod,142,180
@@ -2027,7 +2028,6 @@ TAG_LINK,16,61
 _RADIUS_* (library),16,96
 _PIVOT_* (library),16,94
 _vec3_* (library),16,45
-[LOAD #3 [RW]],16,0
 [section .fini_array],16,16
 _init_* (library),13,122
 ApplySpatialGradientFallback(),12,137
@@ -2298,12 +2298,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10127094
-[section .debug_loc],0,8577005
-[section .debug_line],0,3830892
-[section .debug_str],0,2885289
-[section .debug_ranges],0,1532192
-[section .debug_abbrev],0,617071
+[section .debug_info],0,10128268
+[section .debug_loc],0,8576351
+[section .debug_line],0,3831414
+[section .debug_str],0,2885533
+[section .debug_ranges],0,1532160
+[section .debug_abbrev],0,617271
 [section .symtab],0,28968
 [section .strtab],0,19204
 [ELF Headers],0,2304
@@ -2311,4 +2311,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,2
+[Unmapped],0,10

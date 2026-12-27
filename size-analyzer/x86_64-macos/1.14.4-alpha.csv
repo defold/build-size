@@ -1,12 +1,12 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1365004,1353036
-dmGameSystem,946847,940591
+[__LINKEDIT],1365039,1352927
+dmGameSystem,946989,940733
 dmScript,694386,169754
 dmRender,349679,348671
 _lj_* (library),291527,291527
-dmGameObject,241190,241174
+dmGameObject,241064,241048
 dmGui,211736,210688
-"_TEXT,_* (library)",187471,187471
+"_TEXT,_* (library)",187391,187391
 dmGraphics,181056,180032
 dmSound,142713,142417
 basist,137149,122285
@@ -41,8 +41,8 @@ _load_* (library),25285,25285
 btDiscreteDynamicsWorld,23701,23701
 _dmGameSystemDDF_* (library),23254,22810
 _cp_* (library),22289,22289
-[__TEXT],21403,21403
 btConeTwistConstraint,21020,21020
+[__TEXT],20811,20811
 btGeneric6DofSpring2Constraint,20737,20737
 btConvexConvexAlgorithm,18594,18594
 _dmRenderDDF_* (library),18137,17793
@@ -57,10 +57,10 @@ NS,14834,13162
 btHingeConstraint,14110,14110
 btGImpactCollisionAlgorithm,13681,13657
 _dmGraphics_* (library),12943,12823
-dmHttpService,12748,12740
 btIDebugDraw,12568,12568
 _dmGuiDDF_* (library),12545,12297
-dmHttpCache,12335,12335
+dmHttpService,12422,12422
+dmHttpCache,12319,12319
 dmArray<>,12273,12273
 btGeneric6DofConstraint,11981,11981
 dmHttpClient,11801,11785
@@ -106,9 +106,9 @@ btGImpactMeshShapePart,6313,6313
 TextLayoutLegacyCreateInternal(),6144,6144
 btBvhTriangleMeshShape,6084,6084
 btCompoundCompoundCollisionAlgorithm,6064,6064
-dmMessage,5939,5903
 _DATA_* (library),5920,5920
 btMinkowskiPenetrationDepthSolver,5884,4884
+dmMessage,5858,5814
 btCompoundCollisionAlgorithm,5785,5785
 InterpretCharString(),5768,5768
 btConvexPlaneCollisionAlgorithm,5734,5734
@@ -181,6 +181,7 @@ btHashedSimplePairCache,3712,3712
 dmSSLSocket,3704,3704
 btPrimitiveTriangle,3676,3676
 btCollisionObject,3661,3661
+dmExtension,3617,3617
 btStridingMeshInterface,3480,3480
 b2RopeJoint,3466,3466
 FindPolynomialRootPair(),3462,3462
@@ -188,7 +189,6 @@ _strscan_* (library),3452,3452
 btTypedConstraint,3451,2659
 b2PolygonShape,3417,3417
 b2Fixture,3413,3413
-dmExtension,3401,3401
 btTriangleMeshShape,3395,3395
 b2FrictionJoint,3359,3359
 _ogg_* (library),3323,3323
@@ -238,6 +238,7 @@ TextLayoutCompileStyleFragment(),2430,2430
 _s_* (library),2415,2415
 btGImpactShapeInterface,2408,2408
 _buffer_* (library),2384,2384
+jc,2372,2372
 btCapsuleShape,2369,2369
 btQuantizedBvhTree,2349,2349
 dmGameSystemDDF,2348,2348
@@ -279,7 +280,6 @@ Gradient(),1889,1889
 b2BlockAllocator,1863,1207
 _bcemit_* (library),1833,1833
 dmConditionVariable,1789,1789
-jc,1777,1777
 _compute_* (library),1774,1774
 Layout<>(),1742,1742
 TextLayoutInitializeObjectStyles(),1723,1723
@@ -730,6 +730,7 @@ FontTextCurveGetLength(),223,223
 FontDeleteEffectCache(),221,221
 _ZN10dmPlatform9NewWindowEv_* (library),220,220
 FindTable(),218,218
+_HttpStopServiceInternal,217,217
 _ZZN10dmPlatformL16BindANGLEContextEP9WindowEGLPvS2_* (library),217,217
 _getfd,215,215
 ApplySpatialGradientFallback(),214,214
@@ -826,6 +827,7 @@ _ResourceTypeOgg410,164,36
 _ResourceTypeWav412,164,36
 _ScriptTypesExt167,163,35
 _LiveUpdateExt311,162,34
+_HttpNewServiceWithCacheInternal,161,161
 _push_* (library),161,161
 _mad4sizes_* (library),161,161
 _mad3sizes_* (library),160,160
@@ -848,7 +850,6 @@ _g_* (library),151,127
 _HttpSetResponsePath,149,149
 FontCollectionGetNamedStyle(),147,147
 _CONTEXT_* (library),146,146
-_HttpNewServiceWithCacheInternal,145,145
 btOverlappingPairCache,145,145
 TextLayoutRefreshObjectStyles(),144,144
 ResourceChunkCacheCreate(),143,143
