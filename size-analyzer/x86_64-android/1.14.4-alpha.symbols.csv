@@ -691,7 +691,7 @@ symbol_path,vmsize,filesize
 [section .debug_line] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_line],0,64418
 [section .debug_line] ▸ engine/gui/src/gui.cpp ▸ [section .debug_line],0,64146
 [section .debug_line] ▸ lz4hc.c ▸ [section .debug_line],0,60200
-[section .debug_line] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_line],0,53922
+[section .debug_line] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_line],0,53920
 [section .debug_line] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_line],0,47543
 [section .debug_line] ▸ engine/dlib/src/zip/zip.c ▸ [section .debug_line],0,47044
 [section .debug_line] ▸ lz4.c ▸ [section .debug_line],0,42523
@@ -1359,11 +1359,11 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ [section .debug_str],0,164155
 [section .debug_str] ▸ basisu_transcoder.cpp ▸ [section .debug_str],0,123434
 [section .debug_str] ▸ cxa_demangle.cpp ▸ [section .debug_str],0,119851
-[section .debug_str] ▸ [section .debug_str] ▸ [section .debug_str],0,87343
+[section .debug_str] ▸ [section .debug_str] ▸ [section .debug_str],0,87337
 [section .debug_str] ▸ engine/render/src/render/render.cpp ▸ [section .debug_str],0,74511
-[section .debug_str] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_str],0,58159
+[section .debug_str] ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ [section .debug_str],0,58118
 [section .debug_str] ▸ string.cpp ▸ [section .debug_str],0,50361
-[section .debug_str] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_str],0,43779
+[section .debug_str] ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ [section .debug_str],0,43753
 [section .debug_str] ▸ engine/gamesys/src/gamesys/components/comp_gui.cpp ▸ [section .debug_str],0,43165
 [section .debug_str] ▸ engine/gui/src/gui.cpp ▸ [section .debug_str],0,40706
 [section .debug_str] ▸ engine/physics/src/physics/physics_3d.cpp ▸ [section .debug_str],0,40399
@@ -1512,7 +1512,7 @@ symbol_path,vmsize,filesize
 [section .debug_str] ▸ btBvhTriangleMeshShape.cpp ▸ [section .debug_str],0,3987
 [section .debug_str] ▸ engine/ddf/src/ddf/ddf.cpp ▸ [section .debug_str],0,3972
 [section .debug_str] ▸ engine/dlib/src/dlib/configfile.cpp ▸ [section .debug_str],0,3972
-[section .debug_str] ▸ engine/dlib/src/dlib/log.cpp ▸ [section .debug_str],0,3910
+[section .debug_str] ▸ engine/dlib/src/dlib/log.cpp ▸ [section .debug_str],0,3903
 [section .debug_str] ▸ engine/resource/src/providers/provider_archive.cpp ▸ [section .debug_str],0,3891
 [section .debug_str] ▸ lj_err.c ▸ [section .debug_str],0,3812
 [section .debug_str] ▸ engine/render/build/x86_64-android/render/font_ddf.cpp ▸ [section .debug_str],0,3810
@@ -22938,7 +22938,7 @@ dmGameObject ▸ [section .symtab] ▸ dmGameObject::ClearComponentWorldCallback
 dmGameObject ▸ [section .text] ▸ dmGameObject::ClearComponentWorldCallbacks(),18,18
 dmGameObject ▸ [section .eh_frame_hdr] ▸ dmGameObject::ClearComponentWorldCallbacks(),8,8
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_private.cpp ▸ dmGameSystem::GetRenderConstantCount(),44,137
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDrawElementsIndirect()::_scope3466,8,137
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDrawElementsIndirect()::_scope3468,8,137
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::PrepareComputePipeline(),0,64
 dmGraphics ▸ [section .eh_frame] ▸ dmGraphics::PrepareComputePipeline(),24,24
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::PrepareComputePipeline(),0,24
@@ -23384,7 +23384,7 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/components/box2d/comp_collision_obje
 dmGameSystem ▸ engine/gamesys/src/gamesys/resources/res_gamepad_map.cpp ▸ dmGameSystem::ResGamepadMapRecreate(),38,130
 dmGameSystem ▸ engine/gamesys/src/gamesys/scripts/script_font.cpp ▸ dmGameSystem::ScriptFontFinalize(),48,130
 dmGraphics ▸ engine/graphics/src/graphics.cpp ▸ dmGraphics::GetRegisteredAdaptersCount(),60,130
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDrawElements()::_scope3438,8,130
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDrawElements()::_scope3440,8,130
 dmGraphics ▸ [section .strtab] ▸ dmGraphics::SetCullFace(),0,65
 dmGraphics ▸ [section .eh_frame] ▸ dmGraphics::SetCullFace(),24,24
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::SetCullFace(),0,24
@@ -23570,7 +23570,7 @@ dmGraphics ▸ [section .eh_frame_hdr] ▸ dmGraphics::InvalidateGraphicsHandles
 dmGraphics ▸ [section .text] ▸ dmGraphics::InvalidateGraphicsHandles(),6,6
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLGetMaxElementsIndices(),35,128
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLGetMaxTextureSize(),39,128
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLNewStorageBuffer()::__dmLogOnce2524,1,128
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLNewStorageBuffer()::__dmLogOnce2526,1,128
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanGetMaxTextureSize(),39,128
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanGetStorageBufferSize(),35,128
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanNewStorageBuffer()::__dmLogOnce3286,1,128
@@ -25315,7 +25315,7 @@ dmGraphics ▸ [section .eh_frame] ▸ dmGraphics::NewContext(),24,24
 dmGraphics ▸ [section .symtab] ▸ dmGraphics::NewContext(),0,24
 dmGraphics ▸ [section .eh_frame_hdr] ▸ dmGraphics::NewContext(),8,8
 dmGraphics ▸ [section .text] ▸ dmGraphics::NewContext(),6,6
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDraw()::_scope3487,8,112
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDraw()::_scope3489,8,112
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanDraw()::_scope4819,8,112
 dmHID ▸ [section .strtab] ▸ dmHID::HideMouseCursor(),0,41
 dmHID ▸ [section .eh_frame] ▸ dmHID::HideMouseCursor(),24,24
@@ -26018,7 +26018,7 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/components/bullet3d/comp_collision_o
 dmGameSystemDDF ▸ engine/gamesys/build/x86_64-android/gamesys/label_ddf.pb.cc ▸ dmGameSystemDDF::LabelDesc::m_DDFDescriptor,32,105
 dmGameSystemDDF ▸ engine/gamesys/build/x86_64-android/gamesys/gamesys_ddf.pb.cc ▸ dmGameSystemDDF::PlaySound::m_DDFDescriptor,32,105
 dmGameSystemDDF ▸ engine/gamesys/build/x86_64-android/gamesys/gamesys_ddf.pb.cc ▸ dmGameSystemDDF::StopSound::m_DDFDescriptor,32,105
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetVertexBufferData()::_scope2688,8,105
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetVertexBufferData()::_scope2690,8,105
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanSetVertexBufferData()::_scope3838,8,105
 dmHttpClient ▸ [section .strtab] ▸ dmHttpClient::Delete(),0,38
 dmHttpClient ▸ [section .eh_frame] ▸ dmHttpClient::Delete(),24,24
@@ -26129,8 +26129,8 @@ dmGameSystem ▸ engine/gamesys/src/gamesys/resources/res_model_buffers.cpp ▸ 
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_collision_object.cpp ▸ dmGameSystem::PHYSICS_MAX_FIXED_TIMESTEPS,32,104
 dmGameSystemDDF ▸ engine/gamesys/build/x86_64-android/gamesys/gamesys_ddf.pb.cc ▸ dmGameSystemDDF::SetScale::m_DDFDescriptor,32,104
 dmGameSystemDDF ▸ engine/gamesys/build/x86_64-android/gamesys/tile_ddf.pb.cc ▸ dmGameSystemDDF::TileGrid::m_DDFDescriptor,32,104
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDispatchCompute()::_scope3512,8,104
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetIndexBufferData()::_scope2728,8,104
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLDispatchCompute()::_scope3514,8,104
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetIndexBufferData()::_scope2730,8,104
 dmGraphics ▸ engine/graphics/build/x86_64-android/graphics/graphics_ddf.cpp ▸ dmGraphics::TextureImage::m_DDFDescriptor,32,104
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::UpdateWindowSwapChain()::__dmLogOnce1573,1,104
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::UpdateWindowSwapChain()::__dmLogOnce1613,1,104
@@ -26631,7 +26631,7 @@ dmGameSystem ▸ [section .eh_frame] ▸ dmGameSystem::OnWindowIconify(),24,24
 dmGameSystem ▸ [section .symtab] ▸ dmGameSystem::OnWindowIconify(),0,24
 dmGameSystem ▸ [section .eh_frame_hdr] ▸ dmGameSystem::OnWindowIconify(),8,8
 dmGameSystem ▸ [section .text] ▸ dmGameSystem::OnWindowIconify(),5,5
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLClear()::_scope2320,8,98
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLClear()::_scope2322,8,98
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanClear()::_scope2955,8,98
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_default.cpp ▸ dmGraphics::g_validation_layer_ext,32,98
 dmHttpClient ▸ [section .strtab] ▸ dmHttpClient::HandleContent(),0,38
@@ -27132,7 +27132,7 @@ dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObjec
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/comp_label.cpp ▸ dmGameSystem::UpdateTransforms()::_scope486,8,92
 dmGameSystem ▸ engine/gamesys/src/gamesys/components/bullet3d/comp_collision_object_bullet3d.cpp ▸ dmGameSystem::g_ScriptBullet3DCollisionObjectEnabledCallback,8,92
 dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLFinalize(),33,92
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetVertexBufferSubData()::_scope2706,8,92
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetVertexBufferSubData()::_scope2708,8,92
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanSetVertexBufferSubData()::_scope3844,8,92
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan_device.cpp ▸ dmGraphics::g_vk_stencil_ops,32,92
 _TextureFormatAlternative_* (library) ▸ engine/graphics/build/x86_64-android/graphics/graphics_ddf.cpp ▸ dmGraphics_TextureFormatAlternative_compressor_preset_DEFAULT_VALUE,2,92
@@ -27236,7 +27236,7 @@ dmCrash ▸ [section .symtab] ▸ dmCrash::SetCrashFilename(),0,24
 dmCrash ▸ [section .eh_frame_hdr] ▸ dmCrash::SetCrashFilename(),8,8
 dmCrash ▸ [section .text] ▸ dmCrash::SetCrashFilename(),1,1
 dmGameObject ▸ engine/gameobject/src/gameobject/gameobject.cpp ▸ dmGameObject::InitCollection()::_scope2351,8,91
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetIndexBufferSubData()::_scope2780,8,91
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLSetIndexBufferSubData()::_scope2782,8,91
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanSetIndexBufferSubData()::_scope3885,8,91
 dmGraphics ▸ engine/graphics/src/graphics_vertices.cpp ▸ dmGraphics::g_SourceDataDefaultVectorOneAsW,16,91
 _TextureFormatAlternative_* (library) ▸ engine/graphics/build/x86_64-android/graphics/graphics_ddf.cpp ▸ dmGraphics_TextureFormatAlternative_compression_type_DEFAULT_VALUE,5,91
@@ -27328,7 +27328,7 @@ dmGameObject ▸ [section .symtab] ▸ dmGameObject::DispatchInput()::_scope3808
 dmGameObject ▸ [section .bss] ▸ dmGameObject::DispatchInput()::_scope3808,8,0
 _SetParent_* (library) ▸ engine/gameobject/build/x86_64-android/src/proto/gameobject/gameobject_ddf.cpp ▸ dmGameObjectDDF_SetParent_keep_world_transform_DEFAULT_VALUE,5,90
 _TextureSetAnimation_* (library) ▸ engine/gamesys/build/x86_64-android/gamesys/texture_set_ddf.pb.cc ▸ dmGameSystemDDF_TextureSetAnimation_flip_horizontal_DEFAULT_VALUE,5,90
-dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLFlip()::_scope2363,8,90
+dmGraphics ▸ engine/graphics/src/opengl/graphics_opengl.cpp ▸ dmGraphics::OpenGLFlip()::_scope2365,8,90
 dmGraphics ▸ engine/graphics/src/vulkan/graphics_vulkan.cpp ▸ dmGraphics::VulkanFlip()::_scope2839,8,90
 dmGraphics ▸ engine/graphics/src/graphics_vertices.cpp ▸ dmGraphics::g_SourceDataDefaultVectorEmpty,16,90
 _ShaderDesc_* (library) ▸ engine/graphics/build/x86_64-android/graphics/graphics_ddf.cpp ▸ dmGraphics_ShaderDesc_ResourceBinding_instance_name_DEFAULT_VALUE,2,90
@@ -28333,12 +28333,12 @@ __udivti3 ▸ [section .strtab] ▸ __udivti3,0,10
 __udivti3 ▸ [section .eh_frame_hdr] ▸ __udivti3,8,8
 __udivti3 ▸ [section .text] ▸ __udivti3,8,8
 basist ▸ basisu_transcoder.cpp ▸ basist::g_uastc_mode_cem,19,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2088,8,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2095,8,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2099,8,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2137,8,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2143,8,74
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrames()::_scope2594,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2093,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2100,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2104,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2142,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrame()::_scope2148,8,74
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::StepFrames()::_scope2599,8,74
 _GlyphBank_* (library) ▸ engine/font/build/x86_64-android/font/glyphbank_ddf.cpp ▸ dmFontDDF_GlyphBank_sdf_spread_DEFAULT_VALUE,5,74
 _CollectionDesc_* (library) ▸ engine/gameobject/build/x86_64-android/src/proto/gameobject/gameobject_ddf.cpp ▸ dmGameObjectDDF_CollectionDesc_name_DEFAULT_VALUE,2,74
 _SetParent_* (library) ▸ engine/gameobject/build/x86_64-android/src/proto/gameobject/gameobject_ddf.cpp ▸ dmGameObjectDDF_SetParent_parent_id_DEFAULT_VALUE,9,74
@@ -28572,7 +28572,7 @@ _GameObject_* (library) ▸ engine/gameobject/src/gameobject/comp_anim.cpp ▸ r
 _GameObject_* (library) ▸ engine/gameobject/src/gameobject/comp_script.cpp ▸ rmtp_GameObject_p,8,24
 basist ▸ basisu_transcoder.cpp ▸ basist::g_bc7_partition1,16,70
 basist ▸ basisu_transcoder.cpp ▸ basist::s_uastc4_to_bc1,16,70
-dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::Init()::_scope1398,8,70
+dmEngine ▸ engine/engine/src/engine.cpp ▸ dmEngine::Init()::_scope1403,8,70
 _GlyphBank_* (library) ▸ engine/font/build/x86_64-android/font/glyphbank_ddf.cpp ▸ dmFontDDF_GlyphBank_Glyph_width_DEFAULT_VALUE,5,70
 _GlyphBank_* (library) ▸ engine/font/build/x86_64-android/font/glyphbank_ddf.cpp ▸ dmFontDDF_GlyphBank_cache_width_DEFAULT_VALUE,5,70
 _GlyphBank_* (library) ▸ engine/font/build/x86_64-android/font/glyphbank_ddf.cpp ▸ dmFontDDF_GlyphBank_max_advance_DEFAULT_VALUE,5,70
@@ -29619,4 +29619,4 @@ vkCmdDraw ▸ engine/graphics/src/vulkan/graphics_vulkan_dynamic.cpp ▸ vkCmdDr
 [section .rela.plt] ▸ Source unavailable ▸ [section .rela.plt],24,24
 [section .eh_frame_hdr] ▸ Source unavailable ▸ [section .eh_frame_hdr],20,20
 [section .fini_array] ▸ Source unavailable ▸ [section .fini_array],16,16
-[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,10
+[Unmapped] ▸ Source unavailable ▸ [Unmapped],0,12
