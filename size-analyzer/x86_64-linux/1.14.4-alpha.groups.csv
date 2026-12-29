@@ -1,60 +1,60 @@
 groups,filesize
-dmGameSystem,718587
-[section .rodata],610340
-dmGraphics,292942
+dmGameSystem,714816
+[section .rodata],612484
+dmGraphics,298207
 _mbedtls_* (library),260655
-dmRender,212602
-dmGameObject,171415
-dmScript,152899
-dmGui,147275
+dmRender,213071
+dmGameObject,170930
+dmScript,152664
+dmGui,147667
 basist,137758
-dmSound,133086
-[section .text],100250
-dmHashTable<>,65935
-dmParticle,58846
+dmSound,132743
+[section .text],100393
+dmHashTable<>,72476
+dmParticle,61715
 _INSTANCES_* (library),58085
-dmResource,55124
-dmPhysics,52561
-dmRig,47539
+dmResource,56150
+dmPhysics,54103
 _cf_* (library),45413
 _asm_* (library),43625
-std,43258
 astc_helpers,42698
+std,41344
 _psa_* (library),38142
+dmRig,37160
 _mz_* (library),36565
 btConeTwistConstraint,33056
 btConvexHullInternal,30897
 btSequentialImpulseConstraintSolver,30781
-btCollisionWorld,28033
-dmInput,25854
+btCollisionWorld,28029
+dmInput,26150
 btHingeConstraint,25121
+dmEngine,24735
 btDiscreteDynamicsWorld,24441
-dmEngine,24129
 btGeneric6DofSpring2Constraint,23727
 _lua_* (library),22581
-_GLOBAL_* (library),22318
 _libnogg_* (library),22163
+_GLOBAL_* (library),21629
 btQuantizedBvh,21225
-dmDDF,18978
+dmDDF,18904
+dmHID,18509
 _load_* (library),18465
-dmJson,18021
 btAxisSweep3Internal<>,17776
+dmJson,17616
 _strfmt_* (library),16533
 btGImpactCollisionAlgorithm,15798
 btIDebugDraw,15491
 btGeneric6DofConstraint,15447
 _record_* (library),15253
-dmPlatform,14831
-dmObjectPool<>,14675
-dmHID,14480
+dmObjectPool<>,15140
+dmPlatform,15014
 _opt_* (library),13522
 _cdata_* (library),13232
 btRigidBody,13101
 _glfwDefaultMappings,12640
 btAlignedObjectArray<>,12609
 _lib_* (library),12537
+dmSoundCodec,12431
 _luaL_* (library),12408
-dmSoundCodec,12399
 btDbvt,12360
 b2World,11948
 gjkepa2_impl,11847
@@ -63,21 +63,21 @@ btSliderConstraint,11445
 dmEasing,11134
 dmHttpClient,11132
 _zip_* (library),10537
-[section .dynsym],10512
-dmHttpService,10292
-[section .rela.plt],10248
+[section .dynsym],10536
+dmHttpService,10318
+[section .rela.plt],10272
 dmCrash,10162
 _snap_* (library),10093
 btGjkPairDetector,9998
 [section .rela.dyn],9936
-RefreshObjectStyles(),9873
+RefreshObjectStyles(),9905
 btConvexConvexAlgorithm,9656
-FontCreateLayoutVertices(),9323
 dmSocket,9271
+FontCreateLayoutVertices(),9218
+dmHttpCache,9077
 btPolyhedralContactClipping,9076
+TextLayoutResolveMarkup(),9025
 _tinfl_* (library),9021
-dmHttpCache,8968
-TextLayoutResolveMarkup(),8944
 b2DynamicTree,8917
 parse_chunk,8766
 _T_* (library),8704
@@ -100,12 +100,11 @@ _tab_* (library),7447
 _parse_* (library),7422
 _get_* (library),7415
 _BC_* (library),7389
-dmConfigFile,7299
+dmConfigFile,7343
 basisu,7218
 _ctype_* (library),7126
 btConvexPlaneCollisionAlgorithm,6867
-dmArray<>,6867
-[section .plt],6848
+[section .plt],6864
 btPolyhedralConvexShape,6778
 btHashedOverlappingPairCache,6739
 _meta_* (library),6693
@@ -117,18 +116,18 @@ btVoronoiSimplexSolver,6440
 dmConnectionPool,6413
 _ShaderDesc_* (library),6392
 btConvexConcaveCollisionAlgorithm,6279
-[section .dynstr],6200
+[section .dynstr],6220
 _tdefl_* (library),6197
 btCompoundCompoundCollisionAlgorithm,6116
-dmResourceMounts,6062
+dmResourceMounts,6072
 b2RevoluteJoint,5999
 btDbvtBroadphase,5868
 _stream_* (library),5790
 btCompoundCollisionAlgorithm,5736
 _cconv_* (library),5665
+dmBuffer,5606
 _expr_* (library),5567
-dmBuffer,5536
-GenerateDistanceField(),5502
+GenerateDistanceField(),5518
 btBvhTriangleMeshShape,5498
 btConvexHullShape,5494
 _dispatch_* (library),5487
@@ -140,17 +139,17 @@ _NodeDesc_* (library),5292
 _simplify_* (library),5247
 _tls13_* (library),5231
 _glfwPollEventsX11,5191
+FontSDFGenerate(),5183
 InterpretCharString(),5172
-FontSDFGenerate(),5167
 b2WheelJoint,5124
 _Key_* (library),5120
 fold_func,5120
 b2GridShape,5080
 _ffh_* (library),4996
+dmMessage,4995
 btStridingMeshInterface,4969
 _string_* (library),4947
 CreateEffect(),4943
-dmMessage,4921
 _err_* (library),4858
 b2SeparationFunction,4850
 _ff_* (library),4842
@@ -164,23 +163,25 @@ btGeneric6DofSpringConstraint,4572
 _carith_* (library),4547
 b2Body,4542
 b2WeldJoint,4542
+dmArray<>,4521
 dmLiveUpdate,4504
 _process_* (library),4497
 parse_codebooks,4474
+FontVectorPaintAddGlyph(),4444
 btGjkEpaSolver2,4428
 _key_* (library),4375
 _GlyphBank_* (library),4325
 dmWindowState,4322
 b2PulleyJoint,4310
-FontVectorPaintAddGlyph(),4295
 _glfwInitWayland,4285
 dmSys,4268
 _residue_* (library),4212
+dmExtension,4197
 btGImpactQuantizedBvh,4125
 btGImpactMeshShape,4118
-TextLayoutLegacyCreateInternal(),4105
+TextLayoutLegacyCreateInternal(),4115
 _hdr_* (library),4090
-dmLog,4037
+dmLog,4042
 expr_binop,4026
 lex_scan,4022
 fold_hash,4008
@@ -191,12 +192,13 @@ _kfold_* (library),3903
 [section .data.rel.ro],3896
 _trace_* (library),3889
 _mul_* (library),3886
+ReverseHashContainer,3853
 TextLayoutGetGlyphRenderData(),3853
+DecodeGlyf(),3839
 btUniversalConstraint,3809
 btConvexHullComputer,3791
-DecodeGlyf(),3753
-ParseOpeningTag(),3681
 _MaterialDesc_* (library),3653
+ParseOpeningTag(),3652
 b2DistanceJoint,3607
 _buf_* (library),3596
 ProcessTrianglesAction,3582
@@ -204,27 +206,24 @@ btCollisionDispatcher,3580
 btGImpactCompoundShape,3569
 btHashMap<>,3567
 btContinuousConvexCollision,3560
-ReverseHashContainer,3505
 btSortedOverlappingPairCache,3486
 b2RopeJoint,3474
 _meth_* (library),3463
 _crt_* (library),3458
 dmResourceProviderZip,3456
-[section .got.plt],3440
+[section .got.plt],3448
 btPoint2PointConstraint,3436
-dmExtension,3427
 btHashedSimplePairCache,3419
 EncodeCurves(),3411
 _mm_* (library),3408
 dmResourceArchive,3402
-FontPackDecorationVertices(),3352
 b2Fixture,3351
-dmIntersection,3351
 _luaopen_* (library),3339
 _mpi_* (library),3331
 DataStoreRowCreateSoA,3326
 btTriangleMeshShape,3326
 _glfwChooseVideoMode,3322
+TextLayoutHitTestObject(),3316
 keysymtab,3312
 SphereTriangleDetector,3288
 btTriangleShape,3285
@@ -233,24 +232,23 @@ _vm_* (library),3251
 _entry_* (library),3201
 MarkupCreateInternal(),3180
 snap_usedef,3177
-[section .data],3166
+[section .data],3162
 InplaceSolverIslandCallback,3159
-TextLayoutHitTestObject(),3155
 _bit64_* (library),3145
 fs_finish,3124
 b2PolygonShape,3111
 FontApplySpatialGradient(),3105
 _Emitter_* (library),3105
+dmDeviceOpenAL,3099
 secp384r1_T,3096
 secp521r1_T,3096
 _str_* (library),3095
-dmDeviceOpenAL,3083
 parse_floors,3071
 trace_state,3048
 b2FrictionJoint,3017
+FontPackDecorationVertices(),3000
 _set_* (library),2963
 btQuantizedBvhTree,2957
-HitTestLayoutClusters(),2952
 asm_comp,2922
 _mac_* (library),2897
 gridRaycast<>(),2879
@@ -264,11 +262,10 @@ dmSysPosix,2814
 rec_varg,2814
 dmSSLSocket,2812
 b2Distance(),2811
-FontTextCurveCreate(),2763
+dmMemProfile,2781
+FontPrepareSpatialGradientBounds(),2770
 _x520_* (library),2760
-FontPrepareSpatialGradientBounds(),2738
 cploop_opt,2733
-FontPackGlyphVertices(),2727
 _optimize_* (library),2699
 _data_* (library),2688
 _Material_* (library),2669
@@ -276,6 +273,7 @@ btGhostObject,2667
 btCapsuleShape,2662
 _bcread_* (library),2649
 btTriangleShapeEx,2648
+PaintColor(),2627
 _glfwCreateContextEGL,2624
 btDefaultCollisionConfiguration,2622
 FontGetLayoutVertexMetrics(),2606
@@ -283,11 +281,13 @@ btManifoldResult,2577
 _decompress_* (library),2554
 _FontMap_* (library),2550
 createKeyTables,2548
+FontPackGlyphVertices(),2523
 _flush_* (library),2511
 _ffi_* (library),2499
 btBU_Simplex1to4,2485
 _file_* (library),2479
 _jpeg_* (library),2477
+HitTestLayoutClusters(),2475
 _x509_* (library),2463
 btConvexInternalShape,2438
 recff_func,2432
@@ -299,27 +299,26 @@ btHinge2Constraint,2392
 _resample_* (library),2388
 b2MouseJoint,2369
 b2Contact,2335
+TextLayoutInitializeDecorationGeometry(),2329
 _func_* (library),2327
 match,2318
 dmResourceProviderArchive,2307
 asm_bitshift,2303
-TextLayoutInitializeDecorationGeometry(),2301
 _clib_* (library),2294
 null.0,2280
 wayland.0,2280
 x11.0,2280
 FindPolynomialRootPair(),2276
+FontTextCurveCreate(),2268
 btVec3PointTriDist2(),2249
 bcwrite_proto,2247
 btCompoundCompoundLeafCallback,2245
 btPrimitiveTriangle,2241
 btCollisionObject,2240
-DataStoreQueryTryBegin,2233
+DataStoreQueryTryBegin,2238
 btCompoundLeafCallback,2208
 _cipher_* (library),2182
 b2BroadPhase,2167
-PaintColor(),2162
-FontTextCurveGetTransform(),2156
 _FontDesc_* (library),2151
 _find_* (library),2128
 crec_alloc,2128
@@ -345,10 +344,10 @@ FindBernsteinRoots(),1959
 btTransformUtil,1958
 _math_* (library),1952
 ValidateValue(),1931
+StoreStructRow(),1924
 _double_* (library),1924
 _idct_* (library),1921
 openJoystickDevice.part.0,1914
-StoreStructRow(),1908
 _shell_* (library),1888
 strscan_dec,1887
 dmCrypt,1881
@@ -361,11 +360,12 @@ _call_* (library),1871
 wayland_types,1864
 gc_onestep,1849
 btSdfCollisionShape,1838
+dmFileDescriptor,1836
 b2CollidePolygons(),1833
 _info_* (library),1830
 _LabelDesc_* (library),1824
-dmFileDescriptor,1822
 btConvexInternalAabbCachingShape,1817
+dmVMath,1792
 dmResourceProvider,1779
 _Mesh_* (library),1762
 createShellObjects,1754
@@ -373,10 +373,10 @@ asm_setupresult,1743
 btSphereTriangleCollisionAlgorithm,1740
 dmURI,1735
 InitCFF1Font(),1732
+DataStoreQueryCreate,1728
+TextLayoutCompileStyleFragment(),1721
 btDoSimplex3(),1714
 _loadf_* (library),1713
-DataStoreQueryCreate,1707
-TextLayoutCompileStyleFragment(),1705
 _global_* (library),1685
 GetChildValue(),1679
 _Matrix4_* (library),1676
@@ -384,12 +384,14 @@ _TextureImage_* (library),1671
 btBoxBoxCollisionAlgorithm,1667
 BlurVectorShadow(),1664
 serialize_get,1662
+dmIntersection,1659
 _VertexAttribute_* (library),1656
 btSphereShape,1652
 parseMapping,1651
 parse_body,1651
 _pointer_* (library),1648
 registryHandleGlobal,1645
+FontTextCurveGetTransform(),1632
 _TextureSet_* (library),1632
 b2Simplex,1617
 cpcparser,1616
@@ -397,14 +399,17 @@ asm_intarith,1598
 crec_copy,1594
 topdown(),1588
 btHingeAccumulatedAngleConstraint,1571
+RefreshDecorations(),1569
 FontResolveGlyphLayerRenderData(),1565
-RefreshDecorations(),1564
+dmHashUpdateBuffer64,1564
 btMatrix3x3,1563
 secp256r1_T,1560
-Layout<>(),1552
+Layout<>(),1559
 _CompiledStyle_* (library),1551
 b2ChainShape,1551
+dmHashUpdateBuffer32,1550
 _state_* (library),1544
+TextLayoutAdoptResolvedMarkup(),1542
 _luaJIT_* (library),1529
 DataStoreBlobLoad,1528
 btPairCachingGhostObject,1527
@@ -413,29 +418,25 @@ _glfwSetWindowIconX11,1516
 btUnionFind,1514
 gcm_mask,1499
 _reassoc_* (library),1495
-dmHashUpdateBuffer32,1492
-dmHashUpdateBuffer64,1490
 _lex_* (library),1488
 tcp_methods,1488
-NewTable(),1483
 DebugDrawcallback,1472
 _CollisionObjectDesc_* (library),1470
 dmZip,1470
 BlurBitmapChannel(),1469
+NewTable(),1467
 getSelectionString,1465
 _CollisionShape_* (library),1464
-TextLayoutAdoptResolvedMarkup(),1461
 b2ContactManager,1458
-Vectormath,1450
 _Model_* (library),1450
 FontCacheEffect(),1447
 asm_tvptr,1447
 _TileSet_* (library),1446
 ValidateLayout(),1434
 btAABB,1424
+Gradient(),1415
 FontOutlineMakeYMonotonic(),1400
 _glfwRefreshContextAttribs,1400
-Gradient(),1399
 _use_* (library),1392
 _glfwInputError,1391
 rec_upvalue,1388
@@ -458,6 +459,7 @@ MatchTable(),1321
 _RenderTargetDesc_* (library),1316
 SegmentsIntersect(),1314
 optset,1312
+dmTransform,1311
 _for_* (library),1304
 _name_* (library),1300
 _calc_* (library),1298
@@ -475,13 +477,14 @@ dmZlib,1253
 global_select,1251
 _bufput_* (library),1248
 _Gamepad_* (library),1240
+dmHashClone64,1240
+dmHashClone32,1238
 asm_fuseload,1234
 _rsassa_* (library),1227
 _SpriteDesc_* (library),1223
 glfwUpdateGamepadMappings,1221
-FontColrGetGlyphBox(),1217
+AddCurve(),1217
 cp_declarator,1215
-AddCurve(),1212
 _table_* (library),1212
 _normalize_* (library),1211
 func,1200
@@ -492,24 +495,23 @@ _serialize_* (library),1182
 b2BlockAllocator,1181
 _pk_* (library),1173
 udp_methods,1168
-dmHashClone64,1165
-dmHashClone32,1163
 _glfwPollMonitorsX11,1158
+SetRowField(),1155
 _glfwDetectJoystickConnectionLinux,1155
 _ModelDesc_* (library),1154
 _glfwTerminateJoysticksLinux,1154
-SetRowField(),1153
 _ContactPointResponse_* (library),1152
 ciphersuite_definitions,1152
 chooseGLXFBConfig,1149
-dmUtf8,1144
 ctype_preptype,1141
+dmHashBuffer32,1140
 dmPath,1130
 _PropertyDeclarations_* (library),1128
 zip_errlist,1128
 _obj_* (library),1126
 btTetrahedronShapeEx,1126
 b2Joint,1122
+FontColrGetGlyphBox(),1118
 btRayAabb(),1113
 _glfwCreateWindowWayland,1108
 _io_* (library),1106
@@ -519,7 +521,6 @@ recff_format,1100
 parse_residues,1098
 PublishRows(),1085
 _ssl_* (library),1076
-dmHashBuffer32,1076
 dmThread,1073
 ConvertGlyphBitmap(),1072
 FontVectorSlugAddFontGlyph(),1069
@@ -535,9 +536,9 @@ _add_* (library),1048
 auxsort,1048
 lex_longstring,1045
 StoreStoredValue(),1042
+dmUtf8,1041
 pointerHandleMotion,1039
 _opaque_* (library),1036
-dmTransform,1036
 dmHashFinal64,1035
 _RenderPrototypeDesc_* (library),1032
 _inverse_* (library),1024
@@ -545,7 +546,6 @@ DataStoreRowCreate,1022
 glfwWindowHint,1018
 b2Mat33,1017
 _activation_* (library),1016
-TextLayoutGetObjectPositionLocal(),1014
 dmHashFinal32,1013
 rec_for,1013
 ReleaseFieldValues(),1012
@@ -567,6 +567,7 @@ b2WorldManifold,980
 narrow_stripov,978
 _stripov_* (library),976
 dmMutex,976
+AddValueStrings(),975
 emit_rma,975
 _unused_* (library),968
 Paint(),967
@@ -574,10 +575,7 @@ btBridgedManifoldResult,967
 _Modifier_* (library),960
 _positioner_* (library),960
 dmRigDDF,960
-AddValueStrings(),959
-TransportUp(),959
 ExtendCubicAxisBounds(),956
-PushClipRectangle(),955
 cullPoints2(),948
 IsBoundaryPoint(),939
 _glfwInitVulkan,938
@@ -608,31 +606,34 @@ _HttpResponse_* (library),888
 _Reboot_* (library),888
 findValidMapping,888
 jc,886
+[section .gnu.version],878
 strscan_hex,877
-[section .gnu.version],876
 _prf_* (library),876
 resizeWindow,872
 btRotationalLimitMotor,869
 RemoveHeader(),867
 _verify_* (library),867
-BoundsRectangle(),864
 _glfwSetWindowMonitorWayland,864
 capsuleCapsuleDistance(),864
+JobSystemCreate,863
+AddPath(),862
 _cse_* (library),862
 chacha20_block,858
-AddPath(),857
 _crecord_* (library),856
 propagatemark,856
+dmHashBuffer64,855
 createFallbackEdge,854
+TextLayoutGetObjectPositionLocal(),851
 _profile_* (library),851
 _vmeta_* (library),850
+PushText(),844
 b2CollideEdgeAndCircle(),838
 intersectRectQuad2(),837
 QueriesConflict(),836
 SplitIntersectionSegment(),834
 handleEvents,833
 BuildDistanceIndex(),830
-PushText(),829
+AddLayoutStyle(),829
 StoreNativeReferences(),829
 FontGetOutlineBounds(),828
 b2CollidePolygonAndCircle(),828
@@ -640,13 +641,12 @@ keyboardHandleKeymap,827
 _is_* (library),826
 _intmin_* (library),825
 ResolveGlyphColorEffect(),824
-AddLayoutStyle(),822
 _Texture_* (library),821
+Append<>(),820
 GenerateGlyphs(),816
 _SoundDesc_* (library),810
 btBoxBoxDetector,810
 [section .init_array],808
-dmHashBuffer64,808
 _PlaySound_* (library),807
 FontGenerateVectorGlyph(),805
 RemoveRow(),804
@@ -654,7 +654,6 @@ dmRenderDDF,800
 optget,800
 _CameraDesc_* (library),797
 _CollectionInstanceDesc_* (library),797
-dmVMath,793
 _CollectionDesc_* (library),792
 _ComponentDesc_* (library),792
 _os_* (library),791
@@ -662,7 +661,6 @@ debug_localname,791
 ParseSize(),787
 pointerHandleButton,786
 parse_args,773
-JobSystemCreate,772
 _bit_* (library),772
 asm_fxstore,772
 ViewRowsOverlap(),768
@@ -679,22 +677,23 @@ btConcaveShape,756
 insertleaf(),755
 parse_assignment,751
 ProcessFinishedJobs(),750
+ResizeEffectCache(),747
 libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
 _glfwCreateContextOSMesa,735
 _zbuild_* (library),730
-[LOAD #2 [R]],728
 lj_bcread,728
 InitializeRowStorage(),725
 _glfwSetWindowFloatingX11,725
+RegisterSystem(),723
 ll_loadfunc,722
 _ContactPoint_* (library),720
 _EmitterKey_* (library),720
 _TextObjectClicked_* (library),720
 _TextObjectHovered_* (library),720
 _TextObjectUnhovered_* (library),720
-RegisterSystem(),718
+[LOAD #2 [R]],719
 _from_* (library),714
 _Iridescence_* (library),711
 _TextureTransform_* (library),711
@@ -704,7 +703,6 @@ _glfwMaximizeWindowX11,706
 expr_toreg,706
 setCursorImage,706
 DataStoreFieldGetMatrix4Batch,703
-ResizeEffectCache(),702
 ResetRow(),701
 _MeshDesc_* (library),701
 _SetCamera_* (library),701
@@ -725,12 +723,12 @@ PutDone(),691
 makeContextCurrentEGL,688
 crec_fill,687
 btClosestNotMeConvexResultCallback,685
-CloseCurveFrame(),683
 _glfwGetVideoModesX11,683
 emit_mrm,680
 FontOutlineBoundsQuadraticTo(),679
 FindCurveCrossingX(),678
-BoundsTransform(),676
+ResourceChunkCachePut(),677
+TransportUp(),677
 InitializeGlyphRenderData(),675
 _glfwInputMonitor,674
 bcemit_store,674
@@ -738,11 +736,11 @@ BuildSimpleContours(),673
 DataStoreFieldGetFloatBatch,673
 DataStoreFieldGetUInt32Batch,673
 ParseObjectDimension(),673
-ResourceChunkCachePut(),672
 _keyboard_* (library),672
 dmPhysicsDDF,672
 glfwSetInputMode,671
 GIM_ShapeRetriever,670
+ReserveTableArray<>(),669
 btTransform,667
 _glfwCreateWindowNull,666
 rec_itern,665
@@ -754,11 +752,11 @@ _classify_* (library),657
 bottomup(),655
 codebook_decode,654
 _Value_* (library),652
+BoundsGlyph(),651
 JobSystemDebugPrintJobs(),649
 b2ChainAndCircleContact,649
 b2ChainAndPolygonContact,649
 ra_left,649
-ReserveTableArray<>(),648
 _toreg_* (library),648
 JobSystemDestroy,647
 _tls12_* (library),647
@@ -766,6 +764,7 @@ ScheduleFunctions(),646
 _page_* (library),645
 poly1305_process,644
 PointVariableCurveDistanceSquaredFromRoots(),642
+PushCommand(),642
 _glfwChooseFBConfig,641
 DataStoreFieldGetVector3Batch,640
 _Mouse_* (library),640
@@ -777,10 +776,10 @@ glfwGetWindowAttrib,637
 dmConditionVariable,636
 DataStoreQueryDestroy,635
 FontTrueTypeGetGlyphIndex(),633
-PushCommand(),632
 _glfwGetWindowFrameSizeX11,632
 _glfwSetCursorModeX11,630
 _glfwSetVideoModeX11,629
+AppendOutline(),626
 FontDebug(),626
 _PlatformProfile_* (library),626
 parse_label,625
@@ -788,7 +787,6 @@ _MeshSet_* (library),624
 _RigAnimation_* (library),624
 _SetGridShapeHull_* (library),624
 _glfwCreateStandardCursorX11,624
-AppendOutline(),621
 _neg_* (library),618
 DataStoreFieldGetVector4Batch,616
 _bc_* (library),616
@@ -826,9 +824,10 @@ TrimRowStorage(),594
 _handshake_* (library),594
 _YCbCr_* (library),593
 _merge_* (library),593
-FontGetGlyphSDFMetricsTTF(),589
 JobSystemSetParent,587
 loop_undo,587
+FontGetGlyphSDFMetricsTTF(),585
+PushOutlineCommand(),585
 global_connect,585
 ResourceChunkCacheDebugChunks(),584
 gola_fixup,584
@@ -844,7 +843,6 @@ _seat_* (library),576
 _subsurface_* (library),576
 dmGameObjectDDF,576
 dmHashReverse64Alloc(),576
-PushOutlineCommand(),575
 xdgSurfaceHandleConfigure,575
 PushSegment(),574
 dmHashReverseErase32,574
@@ -861,10 +859,10 @@ _ffrecord_* (library),562
 _glfwPollPOSIX,561
 [section .dynamic],560
 rec_tsetm,560
-PushClipGlyph(),559
 _callback_* (library),559
 _comm_* (library),555
 btVec3PointSegmentDist2(),555
+CloseCurveFrame(),553
 _TextureFormatAlternative_* (library),552
 WriteField(),551
 ra_restore,551
@@ -876,8 +874,8 @@ _de_* (library),542
 b2EdgeSeparation(),542
 emit_loadk64,541
 JobSystemUpdate,538
+FontCollectionSetNamedStyleMarkup(),537
 _glfwPollJoystickLinux,537
-FontLoadFromMemoryTTF(),536
 btGImpactTriangleCallback,536
 Engine,535
 FreeJob(),534
@@ -888,7 +886,6 @@ dmHashRelease64,534
 _glfwSetWindowMonitorX11,531
 _cont_* (library),529
 _Struct_* (library),528
-FontCollectionSetNamedStyleMarkup(),527
 _loop_* (library),527
 _step3_* (library),527
 emit_loadu64,526
@@ -896,6 +893,7 @@ TextLayout,524
 _Vector3One_* (library),524
 _Vector4One_* (library),524
 bcread_fill,521
+DeleteTable(),520
 _ManifestHeader_* (library),519
 dmHashReverse64,519
 _array_* (library),518
@@ -909,6 +907,7 @@ _Vector4WOne_* (library),509
 _Volume_* (library),509
 FontPrepareTextArc,507
 TestInternalObjects(),507
+BoundsRectangle(),505
 JobGenerateGlyph(),505
 _CollisionResponse_* (library),504
 _GamepadMapEntry_* (library),504
@@ -919,7 +918,6 @@ _Sheen_* (library),504
 _Vector3_* (library),504
 _Vector4_* (library),504
 _grow_* (library),503
-Append<>(),502
 _glfwInitOSMesa,499
 ValidateField(),498
 _auth_* (library),498
@@ -932,7 +930,6 @@ dmHashInit32,495
 _crypt_* (library),494
 dmHashInit64,492
 readDataOfferAsString,491
-DeleteTable(),488
 _build_* (library),488
 PointCurveDistanceSquaredFromRoots(),487
 ParsePrivate(),486
@@ -961,8 +958,8 @@ _wm_* (library),480
 dmGuiDDF,480
 _glfwParseUriList,479
 FontGenUpdateGlyphs(),478
+PushClipRectangle(),478
 copy_slot,478
-BoundsGlyph(),475
 JobSystemCreateJob,475
 collect_fd,474
 RemoveTable(),472
@@ -992,22 +989,22 @@ _mem_* (library),456
 ProcessOneJob(),455
 fscope_end,455
 UnmatchTable(),452
+ValidateFieldNames(),448
 dmOpaqueHandleContainer<>,448
 RemoveBlob(),447
 recff_idmap,446
 removeleaf(),446
 createFallbackDecorations,445
 FieldsConflict(),442
+PushComposite(),442
 _PrimitiveType_* (library),440
 btDbvtTreeCollider,440
 snap_restoreval,439
-PushComposite(),437
 _SplinePoint_* (library),437
 ReleaseSlot(),435
 _glfwRestoreWindowX11,435
 _ZL17ResolveTypedFieldIL18DataStoreValueType8EE15DataStoreResultP16DataStoreContextmmPP14DataStoreTablePPKh,434
 strfmt_putquotedlen,434
-ValidateFieldNames(),432
 _GamepadModifier_* (library),432
 _HttpRequestProgress_* (library),432
 _ManifestFile_* (library),432
@@ -1038,9 +1035,11 @@ updateXdgSizeLimits,420
 GetSubroutine(),419
 ParseIndex(),419
 ConfigFileGetInt,418
+TextToCodePoints(),417
 mmap_probe,417
 FontGetDecorationFaceColors(),415
 _ConvexHull_* (library),414
+ReleaseStructRow(),413
 _lookup_* (library),413
 inputMethodInstantiateCallback,412
 GetOrCreateGroup(),411
@@ -1050,7 +1049,6 @@ asm_fuseahuref,410
 b2Timer,410
 DataStoreGroupRemove,409
 JobPostProcessGlyph(),408
-ReleaseStructRow(),408
 _AnimationTrack_* (library),408
 _CollectionFactoryDesc_* (library),408
 _ComponentPropertyDesc_* (library),408
@@ -1063,10 +1061,10 @@ _PackageOutput_* (library),408
 _PrototypeDesc_* (library),408
 _ScriptMessage_* (library),408
 _Transform_* (library),408
+FontLoadFromMemoryTTF(),407
 FontPackEffect(),407
 socket_recv,407
 terminate,406
-FontVectorPaintPackGlyph(),405
 _fff_* (library),405
 _glfwSetWindowMonitorNull,405
 _glfwWindowHoveredX11,405
@@ -1079,13 +1077,12 @@ _glfwInitNull,401
 searchpath,401
 socket_accept,400
 updateNormalHints,399
+FontVectorPaintPackGlyph(),398
 ValidateColumnBooleans(),397
 _glfwSetGammaRampX11,397
-TextToCodePoints(),396
 dmHashBufferNoReverse64,396
 ValidateRowValues(),394
 glfwInit,394
-ExtensionRegister,393
 ReadStoredValue(),393
 _glfwGetPhysicalDevicePresentationSupportX11,393
 FontTrueTypeGetGlyphOutline(),392
@@ -1094,12 +1091,12 @@ bcwrite_ktabk,391
 btSingleSweepCallback,391
 setContentAreaOpaque,391
 socket_read,391
+ExtensionRegister,390
 _struct_* (library),390
 socket_connect,390
 socket_send,390
 socket_write,390
 _PlayAnimation_* (library),389
-FontGetTextArcTransform,388
 FontGenDestroyJobData(),386
 _glfwGetGammaRampNull,386
 _sbufx_* (library),386
@@ -1121,10 +1118,10 @@ _glfwDestroyWindowX11,382
 asm_fusearef,382
 btSingleRayCallback,382
 jmp_patchval,382
+FontCreateEffectCache(),381
 recff_next,381
 DataStoreSchedulerEvent,380
 FontCreateGlyphBank(),380
-dmArrayUtil,380
 DataStoreBlobReset,379
 dmEngineCreate(),379
 FontGenerateGlyph(),378
@@ -1143,6 +1140,7 @@ newtab,370
 IndexGet(),367
 find_kinit,367
 ReadRowValue(),366
+FontCollectionSetNamedStyle(),365
 _glfwCreateNativeCursorX11,365
 gc_mark,365
 ReleaseRowValues(),364
@@ -1171,8 +1169,10 @@ meth_send,356
 BroadphaseAabbTester,355
 BroadphaseRayTester,355
 _glfwConnectWayland,355
+GetOrCreateNamedStyle(),354
 strscan_bin,354
 _sw_* (library),353
+PushClipGlyph(),352
 _constraints_* (library),352
 _glfwCreateInputContextX11,352
 destroyShellObjects,352
@@ -1180,15 +1180,14 @@ meth_setpeername,352
 JobThread(),351
 ra_rematk,351
 recff_setmetatable,351
-GetOrCreateNamedStyle(),349
 _glfwUpdateBufferScaleFromOutputsWayland,349
 btActivatingCollisionAlgorithm,349
 timeout_getretry,349
 cpparser,348
+dmArrayUtil,348
 rsa_unblind,348
 _glfwAddOutputWayland,347
 tcp_create,346
-FontCollectionSetNamedStyle(),345
 _glfwSetWindowDecoratedWayland,345
 b2ContactFilter,344
 recff_tonumber,344
@@ -1201,10 +1200,12 @@ vidmodeFromModeInfo.isra.0,340
 HttpService,339
 cpwriter,339
 btPointCollector,338
+BoundsTransform(),337
 stbi__get16be(),337
 IsScheduleBusy(),336
 _MorphWeightTrack_* (library),336
 dmHashBufferNoReverse32,336
+FontGetTextArcTransform,334
 glfwGetJoystickButtons,334
 ClipBox(),333
 GIM_TRIANGLE_CONTACT,333
@@ -1218,6 +1219,7 @@ EvaluateSegmentPoint(),324
 RecvTimeout(),324
 _glfwSetWindowMousePassthroughWayland,324
 meth_connect,324
+PushBounds(),323
 _check_* (library),323
 _SetGain_* (library),322
 matchbracketclass,322
@@ -1257,6 +1259,7 @@ _TextureProfile_* (library),312
 _TextureProfiles_* (library),312
 _Transmission_* (library),312
 _VelocityResponse_* (library),312
+Grow<>(),311
 asm_x87load,311
 ReadField(),310
 ConfigFileGetString,309
@@ -1267,8 +1270,8 @@ DataStoreStructGetField,308
 buf_grow,308
 ciphersuite_preference,308
 _glfwFocusWindowX11,307
-Grow<>(),306
 _start_* (library),304
+PushTransform(),303
 bcemit_INS,303
 DataStoreContext,302
 DataStoreEventRemove,302
@@ -1279,7 +1282,6 @@ SegmentSqrDistance(),300
 [section .shstrtab],300
 parse_modes,300
 DeleteStructStorage(),299
-FontCreateEffectCache(),299
 _malloc_* (library),299
 inputText,299
 _lightud_* (library),298
@@ -1299,7 +1301,6 @@ _glfwSetWindowPosX11,294
 auxiliar_tostring,294
 glfwCreateCursor,293
 glfwSetX11SelectionString,293
-PushTransform(),292
 _bufx_* (library),292
 TextLayoutLegacyCreateMarkup(),290
 close_state,290
@@ -1327,9 +1328,11 @@ Solid(),286
 ValueSize(),286
 inet_tryconnect,286
 btCollisionAlgorithm,285
+dmMemory,285
 expr_field,285
 waitForAnyEvent.isra.0,285
 DataStoreTableReset,284
+FontGenCreateJobData(),284
 glfwJoystickPresent,284
 AllocateSlot(),283
 resizestack,283
@@ -1345,11 +1348,10 @@ _DepthStencilFormat_* (library),280
 _EmitterType_* (library),280
 _HashAlgorithm_* (library),280
 _TextureUsageFlag_* (library),280
-ExtensionRegisterDesc,279
-FontGenCreateJobData(),279
 glfwGetVideoModes,279
 FindTable(),278
 gc_sweep,277
+ExtensionRegisterDesc,276
 b2CollideCircles(),276
 err_msgv,275
 rec_cat,275
@@ -1385,10 +1387,12 @@ _WindowResized_* (library),264
 _decoration_* (library),264
 b2GetPointStates(),264
 dmExportedSymbols,264
+FontCollectionAddFont(),263
 meth_setsockname,263
 FontTrueTypeGetFaceCount(),262
 _sub_* (library),262
 timeout_get,262
+ReserveSlots(),261
 _glfwSetWindowAspectRatioNull,261
 _glfwSetWindowSizeLimitsNull,261
 _glfwWindowMaximizedX11,261
@@ -1402,7 +1406,6 @@ FontPackGlyphFaceColors(),259
 ResourceChunkCacheDestroy(),259
 glfwGetInputMode,259
 pointerHandleLeave,259
-FontCollectionAddFont(),258
 FontOutlineBoundsMerge(),257
 MeasureOwnedValue(),257
 _char_* (library),257
@@ -1419,7 +1422,6 @@ dmModelDDF,256
 map_op1,256
 map_op2,256
 rescale_n,256
-ReserveSlots(),255
 bcemit_branch,255
 _glfwGetMonitorPosX11,253
 glfwGetInstanceProcAddress,253
@@ -1427,8 +1429,9 @@ matrixToEulerXYZ(),253
 recff_xpcall,253
 ResolveField(),252
 bcread_ktabk,252
+AlignedAlloc,250
 BoundsPaint(),250
-dmMemProfile,250
+FontUploadEffects(),249
 b2PulleyJointDef,249
 DataStoreRowRemove,248
 _glfwGetScancodeNameX11,248
@@ -1444,6 +1447,7 @@ GetChildName(),245
 glfwSetWindowSizeLimits,245
 ResourceChunkCacheVerify(),244
 auxiliar_checkgroup,244
+dmProfiler,244
 _glfwGetCursorPosX11,243
 AllocateData(),240
 GetStructFieldType(),240
@@ -1547,6 +1551,7 @@ handleAbsEvent,209
 surfaceHandleLeave,209
 FontGetDecorationEndGlyphs(),208
 HttpNewRequest,208
+Reserve<>(),208
 libdecorFrameInterface,208
 package_lib,208
 pointerListener,208
@@ -1562,7 +1567,6 @@ b2WheelJointDef,204
 btCollisionPairCallback,204
 crec_ct2irt,204
 setpath,204
-Reserve<>(),203
 _glfwGetWindowPosX11,203
 _glfwSetWindowSizeX11,203
 unlockPointer,203
@@ -1592,6 +1596,7 @@ finalize,199
 glfwSetJoystickCallback,199
 b2DistanceJointDef,198
 dataDeviceHandleDataOffer,198
+TextLayoutCreate(),197
 _glfwGetClipboardStringWayland,197
 _glfwSetClipboardStringX11,197
 glfwGetGLXWindow,197
@@ -1634,10 +1639,9 @@ _fail_* (library),188
 _glfwSetWindowDecoratedX11,188
 glfwSetWindowTitle,188
 DestroyRequest(),186
-FontGetTextArcFrame,186
-dmProfiler,186
 glfwGetError,186
 glfwGetGLXContext,186
+FontGetTextArcFrame,185
 TextLayoutDecorationRequiresGlyphSegments(),185
 dmLogUnregisterListener,185
 dmStrlCat(),185
@@ -1663,7 +1667,6 @@ _glfwSetWindowOpacityX11,177
 keyboardHandleEnter,177
 _supported_* (library),176
 meth_close,176
-FontUploadEffects(),175
 glfwSetWindowIcon,175
 glfwSetWindowMonitor,175
 UnlinkFreePage(),174
@@ -1682,13 +1685,13 @@ _finish_* (library),171
 _glfwCenterCursorInContentArea,171
 glfwGetKeyName,171
 GlyphBankGetGlyphIndex(),170
+TextLayoutCreateMarkup(),170
 _glfwStringInExtensionString,170
 b2RevoluteJointDef,170
 b2WeldJointDef,170
 Particle_NewPrototype,169
 glfwGetGammaRamp,169
 CompleteFunction(),168
-dmEngineInitialize(),168
 engine_main(),168
 JobSystemCancelJob,167
 _can_* (library),167
@@ -1699,6 +1702,7 @@ MarkupDestroy(),165
 btTripleCross(),165
 panic,165
 dmHashEnableReverseHash,164
+dmEngineInitialize(),163
 hash_dense,163
 meth_dirty,163
 MoveTo(),162
@@ -1732,7 +1736,6 @@ ra_spill,156
 ReadStructRow(),155
 ResourceRegisterTypeCreatorDesc(),155
 b2FrictionJointDef,155
-FontGetEffectCacheResourceSize(),154
 _glfwGetPhysicalDevicePresentationSupportWayland,154
 _setup_* (library),154
 glfwGetCursorPos,154
@@ -1744,6 +1747,7 @@ meth_getfd,152
 meth_getoption,152
 meth_setoption,152
 FindGlyph(),151
+FontGetEffectCacheResourceSize(),151
 _glfwGetWindowContentScaleWayland,151
 _glfwPlatformInitTimer,151
 _glfwGetRequiredInstanceExtensionsX11,150
@@ -1752,6 +1756,7 @@ HttpSetProxy,149
 HttpSetResponsePath,149
 createHiddenCursor,149
 glfwGetX11Monitor,149
+Calloc,148
 ContextRegistryGet,148
 noconflict,148
 recff_getfenv,148
@@ -1812,7 +1817,6 @@ glfwGetOSMesaContext,134
 ResourceTypeTTF,133
 ResourceChunkCacheCreate(),132
 destroyContextGLX,132
-dmMemory,132
 rmtp_Camera(),132
 rmtp_CollectionFactory(),132
 rmtp_CollectionProxy(),132
@@ -1854,7 +1858,6 @@ rmtp_GuiStaticTextures(),132
 rmtp_GuiTextures(),132
 rmtp_GuiVertexCount(),132
 rmtp_Label(),132
-rmtp_LuaMem(),132
 rmtp_LuaRefs(),132
 rmtp_Mesh(),132
 rmtp_MeshVertexCount(),132
@@ -1866,8 +1869,6 @@ rmtp_ModelVertexCount(),132
 rmtp_ModelVertexSize(),132
 rmtp_ParticleFx(),132
 rmtp_ParticleVertexCount(),132
-rmtp_ParticleVertexSize(),132
-rmtp_ParticleVertexSizeGPU(),132
 rmtp_ParticlesAlive(),132
 rmtp_RenderDispatchCount(),132
 rmtp_ScriptCount(),132
@@ -1890,7 +1891,6 @@ _glfwInputJoystickHat,131
 recursedeletenode(),131
 dmHashIsReverseHashEnabled,130
 glfwGetEGLContext,130
-rmtp_GuiDynamicTexturesSizeMb(),130
 outputHandleGeometry,129
 profile_signal,129
 auxiliar_add2group,128
@@ -1920,6 +1920,7 @@ DataStoreQueryEnd,124
 ProcessFunction(),124
 ReleasePayload(),124
 FindAttribute(),123
+MemoryScopeBegin,123
 _glfwPostEmptyEventWayland,123
 socket_ioerror,123
 InputActionIsGamepadConnected,122
@@ -1969,11 +1970,13 @@ InputActionGetId,117
 _glfwFreeMonitor,117
 libdecorFrameHandleCommit,117
 recff_getmetatable,117
+MemoryScopeBeginHandle,116
 _type_* (library),116
 dmStrlCpy(),116
 _glfwIsVisualTransparentX11,115
 HttpRequest,114
 glfwGetMonitorPhysicalSize,114
+FontReadFaceMetricsTTF(),113
 LineTo(),113
 bcread_error,113
 glfwGetPrimaryMonitor,113
@@ -2021,8 +2024,10 @@ DataStoreFieldSetVector3,102
 Particle_GetMaterial,102
 Particle_GetTileSource,102
 Particle_SetMaterial,102
+Particle_SetRenderConstant,102
 Particle_SetTileSource,102
 _glfwPollEventsWayland,102
+Alloc,99
 DataStoreFieldSetMatrix4,99
 _fold_* (library),99
 _glfwSetClipboardStringNull,99
@@ -2035,6 +2040,7 @@ btRotationalLimitMotor2,98
 extensionSupportedGLX,98
 glfwSetJoystickUserPointer,98
 FontCollectionGetNamedStyleDecoration(),97
+Realloc,97
 _glfwFramebufferTransparentX11,97
 extensionSupportedEGL,97
 glfwSetMonitorCallback,97
@@ -2083,7 +2089,9 @@ FontCollectionGetNamedStyle(),91
 Particle_GenerateVertexData,91
 _glfwGetRequiredInstanceExtensionsWayland,91
 glfwGetWindowOpacity,91
+AlignedFree,90
 ContextRegistrySet,90
+Free,90
 getProcAddressGLX,90
 glfwGetFramebufferSize,90
 glfwGetMonitorContentScale,90
@@ -2152,11 +2160,9 @@ ra_alloc1,83
 _exit_* (library),82
 DataStoreFieldGetNumber,81
 DataStoreFieldGetVector4,81
-FontDestroyTTF(),81
 _glfwGetMonitorContentScaleX11,81
 _glfwGetWindowContentScaleX11,81
 _glfwPollMonitorsNull,81
-dmEngineFinalize(),81
 glfwGetMonitorName,81
 glfwRawMouseMotionSupported,81
 DataStoreFieldGetBoolean,80
@@ -2187,8 +2193,8 @@ ExtensionAppParamsInitialize,76
 FontColrPaintGlyph(),76
 JobPostProcessSentinelGlyph(),76
 b2CollideEdgeAndPolygon(),76
+dmEngineFinalize(),76
 DataStoreFunctionAdd,75
-FontTextCurveGetBounds(),75
 GlyphBankDestroy(),75
 _glfwGetMonitorContentScaleWayland,75
 _glfwGetVideoModeWayland,75
@@ -2224,12 +2230,14 @@ secp521r1_n,72
 secp521r1_p,72
 CProfileSample,71
 ConfigFileRegisterExtension,71
+MemoryScopeEnd,71
 _glfwCreateCursorX11,71
 btAlignedAllocSetCustom(),71
 btAlignedAllocSetCustomAligned(),71
 dataSourceHandleTarget,71
 DataStoreTag,70
 FontGetPath(),70
+MemoryScopeGetCurrent,70
 bcreg_reserve,70
 buffer_init,70
 dmFixedMemAllocatorInit(),70
@@ -2239,10 +2247,12 @@ ExtensionAppParamsFinalize,69
 ExtensionParamsFinalize,69
 FontGetGlyphChannelCount(),69
 FontGetPathHash(),69
+FontOpenFaceTTF(),69
 GlyphBankGetScaleFromSize(),69
 _glfwDestroyCursorX11,69
 isSelectionEvent,69
 ExtensionParamsGetFloat,68
+FontDestroyTTF(),68
 FontGetType(),68
 FreeGlyphTTF(),68
 HttpSetChunkedTransfer,68
@@ -2334,7 +2344,6 @@ _glfwInputWindowCloseRequest,61
 _glfwTerminateVulkan,61
 _glfwWaitEventsTimeoutWayland,61
 errorHandler,61
-Particle_SetRenderConstant,60
 [section .eh_frame],60
 _ZN12dmGameSystemL21PHYSICS_* (library),60
 _frame_* (library),60
@@ -2352,6 +2361,7 @@ _xpcall_* (library),59
 inet_optfamily,59
 inet_optsocktype,59
 swapBuffersGLX,59
+ProfileRegisterProfiler(),58
 ResourceCreateResource(),58
 ResourceTypeReset(),58
 btConstraintSolver,58
@@ -2417,6 +2427,7 @@ _stop_* (library),52
 DataStoreTypeAlignment(),51
 DataStoreTypeSize(),51
 FontGlyphGenParams,51
+FontTextCurveGetBounds(),51
 FontTrueTypeGetScaleFromSize(),51
 _glfwGetClipboardStringX11,51
 _glfwGetKeyScancodeNull,51
@@ -2496,7 +2507,6 @@ MarkupCreateStyleFragment(),42
 _glfwCreateWindowSurfaceNull,42
 _glfwPlatformLoadModule,42
 CompareViewIndices(),41
-GetAscentTTF(),41
 GetDescentTTF(),41
 GetLineGapTTF(),41
 HttpResponseGetData,41
@@ -2535,6 +2545,7 @@ HttpResponseGetRangeEnd,40
 HttpResponseGetRangeStart,40
 HttpResponseGetStatusCode,40
 JobSystemGetWorkerCount,40
+MemoryScopeIsEnabled,40
 ResourceChunkCacheCanFit(),40
 ResourceChunkCacheGetNumChunks(),40
 _glfwGetEGLNativeWindowWayland,40
@@ -2554,6 +2565,7 @@ libdecorFrameHandleClose,40
 FontCollectionSetColorEmojiEnabled(),39
 FontGetScaleFromSize(),39
 HttpResponseGetEvent,39
+NativeRealloc(),39
 _glfwFramebufferTransparentNull,39
 _glfwFramebufferTransparentWayland,39
 _glfwSetWindowDecoratedNull,39
@@ -2567,6 +2579,7 @@ _glfwWindowMaximizedWayland,39
 _glfwWindowVisibleNull,39
 _glfwWindowVisibleWayland,39
 recff_assert,39
+GetAscentTTF(),38
 GetGlyphTTF(),38
 GlyphBankGetAscent(),38
 GlyphBankGetDescent(),38
@@ -2580,12 +2593,13 @@ _glfwRawMouseMotionSupportedWayland,38
 timeout_init,38
 ExtensionAppParamsGetUserData,37
 ExtensionParamsGetUserData,37
+FontCloseFaceTTF(),37
 FontCollectionSetFallbackCallback(),37
 FontGetColrTTF(),37
 FontGetGlyphBoxTTF(),37
+FontGetGlyphIndexTTF(),37
+FontGetScaleFromSizeTTF(),37
 FontTextCurveRetain(),37
-GetGlyphIndexTTF(),37
-GetScaleFromSizeTTF(),37
 Particle_GetVertexBufferSize,37
 WindowTriggerCloseCallback,37
 _glfwGetFramebufferSizeX11,37
@@ -2623,7 +2637,6 @@ btSetCustomEnterProfileZoneFunc(),36
 btSetCustomLeaveProfileZoneFunc(),36
 DataStoreQueryGetRowCount,35
 FontTrueTypeGetOutlineType(),35
-GetResourceSizeTTF(),35
 _convert_* (library),35
 _glfwGetEGLNativeDisplayNull,35
 _glfwGetEGLNativeWindowNull,35
@@ -2641,6 +2654,7 @@ FontGetGlyphByIndex(),34
 FontGetGlyphIndex(),34
 FontGetLineGap(),34
 InputIterateActions,34
+ProfileCreatePropertyU32(),34
 ProfileFrameEnd(),34
 ProfileLogText(),34
 ProfileRegisterPropertyBool(),34
@@ -2682,6 +2696,7 @@ GetOutlineBox(),33
 MarkupGetSpans(),33
 MarkupGetStyleNodes(),33
 MarkupGetText(),33
+MemoryScopeRegister,33
 Particle_CreateInstance,33
 Particle_DeletePrototype,33
 Particle_DestroyContext,33
@@ -2696,7 +2711,6 @@ Particle_StartInstance,33
 Particle_StopInstance,33
 Particle_Update,33
 Particle_WriteAttributeToScratchBuffer,33
-ProfileUnregisterProfiler(),33
 ResourceDescriptorGetPrevResource(),33
 ResourceDescriptorGetResource(),33
 ResourceDescriptorGetType(),33
@@ -2718,8 +2732,6 @@ ResourceTypeSetDestroyFn(),33
 ResourceTypeSetPostCreateFn(),33
 ResourceTypeSetPreloadFn(),33
 ResourceTypeSetRecreateFn(),33
-TextLayoutCreate(),33
-TextLayoutCreateMarkup(),33
 TextLayoutGetGlyphs(),33
 TextLayoutGetLines(),33
 TextLayoutGetParagraphs(),33
@@ -2804,6 +2816,7 @@ ExtensionAppParamsGetAppExitCode,32
 FontCollectionGetLayoutType(),32
 FontCollectionGetNamedStyleRevision(),32
 FontTrueTypeGetColr(),32
+GetResourceSizeTTF(),32
 GlyphBankGetLineGap(),32
 MarkupGetSource(),32
 Particle_GetContextMaxParticleCount,32
@@ -2876,8 +2889,9 @@ ProfilePropertySetF64(),29
 ProfilePropertySetS32(),29
 ProfilePropertySetS64(),29
 ProfilePropertySetU32(),29
+ProfilePropertySetU32Batch(),29
 ProfilePropertySetU64(),29
-ProfileRegisterProfiler(),29
+ProfileUnregisterProfiler(),29
 ProfilerExt,29
 b2RayCastCallback,29
 b2Shape,29
@@ -2895,7 +2909,6 @@ btNodeOverlapCallback,29
 btOverlapCallback,29
 btPrimitiveManagerBase,29
 btTriangleCallback,29
-[LOAD #4 [RW]],28
 [section .gnu.hash],28
 [section .interp],28
 supported_digests,28
@@ -2912,11 +2925,13 @@ inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
+[LOAD #4 [RW]],12
 [section .eh_frame_hdr],12
 _floor1.range_* (library),12
 b2_version,12
 inet_optsocktype.optvalue,12
 stbi__process_marker(),11
+[Unmapped],10
 _depth_* (library),9
 stateMap.0,9
 [LOAD #5 [RW]],8
@@ -2932,7 +2947,6 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
-[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
 [section .tdata],4
@@ -2983,10 +2997,10 @@ ATTRIBUTE_WIDTH,0
 ATTRIBUTE_X,0
 ATTRIBUTE_Y,0
 ComponentTypeAnim65,0
-ComponentTypeGui4227,0
+ComponentTypeGui4231,0
 ComponentTypeLight237,0
 ComponentTypeMesh1201,0
-ComponentTypeParticleFX1250,0
+ComponentTypeParticleFX1248,0
 ComponentTypeScript66,0
 ComponentTypeSound700,0
 ComponentTypeTileMap1065,0
@@ -3003,9 +3017,9 @@ RT2,0
 RT3,0
 ResourceTypeAnim35,0
 ResourceTypeAnimationSet103,0
-ResourceTypeCollection387,0
+ResourceTypeCollection388,0
 ResourceTypeFont1307,0
-ResourceTypeGameObject237,0
+ResourceTypeGameObject244,0
 ResourceTypeGui452,0
 ResourceTypeGuiScript158,0
 ResourceTypeLight281,0
