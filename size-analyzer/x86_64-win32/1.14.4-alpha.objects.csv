@@ -2,7 +2,7 @@ objects,filesize
 engine.rc.res,411536
 [Unattributed .pdata],346624
 basisu_transcoder.cpp.obj,240004
-[Unattributed .text],234375
+[Unattributed .text],234749
 vector_algorithms.obj,209650
 input.obj,192520
 output.obj,158927
@@ -12,8 +12,8 @@ gui.cpp.obj,100333
 undname.obj,97546
 lz4hc.c.obj,95077
 zip.c.obj,93024
-render.cpp.obj,90922
 particle.cpp.obj,90066
+render.cpp.obj,85399
 comp_gui.cpp.obj,79263
 lz4.c.obj,78552
 culling_instances.spc.embed.cpp.obj,70208
@@ -26,22 +26,21 @@ rig.cpp.obj,52508
 psa_crypto.c.obj,51651
 graphics.cpp.obj,50771
 text_layout.cpp.obj,48633
-comp_sprite.cpp.obj,47559
 gui_script.cpp.obj,47059
 physics_3d.cpp.obj,45567
 btCollisionWorld.cpp.obj,44079
+[Unattributed .rdata],42076
 btConvexHullComputer.cpp.obj,42062
-[Unattributed .rdata],42055
+input.cpp.obj,41363
 btSequentialImpulseConstraintSolver.cpp.obj,41312
 script_bullet3d_world.cpp.obj,41148
 lj_parse.c.obj,41134
-input.cpp.obj,40773
 script_vmath.cpp.obj,40745
 script_box2d_joint_v2.cpp.obj,40690
 btDiscreteDynamicsWorld.cpp.obj,40506
 ssl_tls.c.obj,39953
 script_resource.cpp.obj,39475
-render_script.cpp.obj,38172
+render_script.cpp.obj,38174
 resource_preloader.cpp.obj,37220
 sound.cpp.obj,37018
 btConeTwistConstraint.cpp.obj,36960
@@ -58,7 +57,9 @@ data_field.cpp.obj,30461
 bignum.c.obj,30259
 ssl_tls13_client.c.obj,29579
 ssl_msg.c.obj,28992
+comp_sprite.cpp.obj,28758
 font_truetype.cpp.obj,28601
+comp_sprite_render.cpp.obj,27501
 font_sdf.cpp.obj,27388
 lj_crecord.c.obj,27171
 fontmap.cpp.obj,27140
@@ -79,7 +80,7 @@ lj_cparse.c.obj,23650
 btHingeConstraint.cpp.obj,23350
 decode.c.obj,23230
 btGImpactQuantizedBvh.cpp.obj,22997
-comp_label.cpp.obj,22956
+comp_label.cpp.obj,22960
 [Unattributed .reloc],22016
 btGjkEpa2.cpp.obj,21783
 comp_particlefx.cpp.obj,21646
@@ -133,11 +134,12 @@ btDbvtBroadphase.cpp.obj,13377
 lj_api.c.obj,13167
 btSliderConstraint.cpp.obj,13070
 rig_ddf.cpp.obj,13054
+component_render.cpp.obj,12917
 x509.c.obj,12825
 b2ContactSolver.cpp.obj,12768
 btHeightfieldTerrainShape.cpp.obj,12753
 text_curve.cpp.obj,12690
-comp_collision_object_bullet3d.cpp.obj,12570
+comp_collision_object_bullet3d.cpp.obj,12586
 btBoxBoxDetector.cpp.obj,12565
 comp_model_pbr.cpp.obj,12544
 comp_collection_proxy.cpp.obj,12526
@@ -156,9 +158,9 @@ setup.c.obj,12065
 script_model.cpp.obj,11924
 comp_sound.cpp.obj,11870
 lib_ffi.c.obj,11679
+gamesys_private.cpp.obj,11634
 [Headers and other bytes],11592
 buffer.cpp.obj,11545
-gamesys_private.cpp.obj,11407
 bignum_core.c.obj,11390
 winapi_thunks.obj,11355
 lj_gc.c.obj,11283
@@ -171,12 +173,12 @@ btCompoundCompoundCollisionAlgorithm.cpp.obj,11087
 script_box2d_fixture_v2.cpp.obj,10990
 configfile.cpp.obj,10907
 text_layout_legacy.cpp.obj,10817
-component_render.cpp.obj,10764
 lj_alloc.c.obj,10612
 btConvexPolyhedron.cpp.obj,10587
 btCompoundShape.cpp.obj,10554
 comp_script.cpp.obj,10399
 wsetlocale.obj,10360
+renderitem.cpp.obj,10347
 btOverlappingPairCache.cpp.obj,10334
 res_material.cpp.obj,10293
 socket_win32.cpp.obj,10226
@@ -189,23 +191,22 @@ graphics_ddf.cpp.obj,9787
 platform_window_glfw3.cpp.obj,9782
 gameobject_script_util.cpp.obj,9681
 hid_gamepad_driver_platform.cpp.obj,9598
+gamesys.cpp.obj,9578
 comp_collision_object.cpp.obj,9541
 strtod.obj,9515
-gamesys.cpp.obj,9485
 lj_trace.c.obj,9427
 connection_pool.cpp.obj,9393
 lj_err.c.obj,9383
 pow.obj,9315
 gameobject_props.cpp.obj,9241
 wcsftime.obj,9220
-renderitem.cpp.obj,9193
 glyph_vertex.cpp.obj,9157
 font_outline.cpp.obj,9152
 render_frame_queue.cpp.obj,9068
 camera.cpp.obj,8781
 b2PrismaticJoint.cpp.obj,8750
 lj_ctype.c.obj,8693
-constant.cpp.obj,8632
+constant.cpp.obj,8655
 message.cpp.obj,8580
 btGImpactShape.cpp.obj,8527
 sys_win32.cpp.obj,8492
@@ -252,8 +253,8 @@ win32_init.obj,7120
 res_render_target.cpp.obj,7112
 box2d_defold_debug_draw.cpp.obj,7109
 device_wasapi.cpp.obj,7100
+comp_private.cpp.obj,7059
 lj_tab.c.obj,7046
-comp_private.cpp.obj,6994
 graphics_transcoder_basisu.cpp.obj,6974
 lib_io.c.obj,6942
 win32_joystick.obj,6938
@@ -287,6 +288,7 @@ btConvexShape.cpp.obj,6242
 decoder_wav.cpp.obj,6240
 render_graphics_service.cpp.obj,6224
 dmengine_release.exp,6174
+render_frame_storage.cpp.obj,6160
 script_collection_factory.cpp.obj,6150
 sslsocket_mbedtls.cpp.obj,6149
 graphics_vertices.cpp.obj,6135
@@ -309,9 +311,9 @@ argv_wildcards.obj,5664
 SphereTriangleDetector.cpp.obj,5659
 lib_debug.c.obj,5658
 b2WheelJoint.cpp.obj,5639
+resource_chunk_cache.cpp.obj,5569
 md.c.obj,5562
 render_script_camera.cpp.obj,5538
-resource_chunk_cache.cpp.obj,5535
 btSdfCollisionShape.cpp.obj,5470
 font_ttf.cpp.obj,5457
 extension.cpp.obj,5432
@@ -341,7 +343,6 @@ script_tilemap.cpp.obj,5135
 lj_carith.c.obj,5132
 script_bullet3d.cpp.obj,5129
 btGhostObject.cpp.obj,5127
-render_frame_storage.cpp.obj,5114
 b2Body.cpp.obj,5097
 glyph_gen.cpp.obj,5087
 font_effect.cpp.obj,5081
@@ -367,7 +368,6 @@ script_sound.cpp.obj,4445
 init.obj,4435
 btStridingMeshInterface.cpp.obj,4434
 ccm.c.obj,4398
-component_render_state.cpp.obj,4386
 script_compute.cpp.obj,4345
 btBvhTriangleMeshShape.cpp.obj,4342
 cvt.obj,4333
@@ -388,13 +388,14 @@ atox.obj,4134
 options.c.obj,4133
 log_256_lead_tail_table.obj,4128
 log10_256_lead_tail_table.obj,4120
-render_command.cpp.obj,4114
+render_command.cpp.obj,4118
 gamesys_resource.cpp.obj,4107
 gamesys_ddf.pb.cc.obj,4096
 write.obj,4091
 b2CollidePolygon.cpp.obj,4089
 btDefaultCollisionConfiguration.cpp.obj,4074
 res_mesh.cpp.obj,4071
+component_render_state.cpp.obj,4070
 ecdsa.c.obj,4070
 lj_lib.c.obj,4059
 btContinuousConvexCollision.cpp.obj,4029
@@ -445,12 +446,12 @@ asn1write.c.obj,3309
 crash.cpp.obj,3290
 btCapsuleShape.cpp.obj,3289
 debug.c.obj,3262
+gamesys_context.cpp.obj,3248
 mbrtowc.obj,3241
 ddf_loadcontext.cpp.obj,3236
 res_sound_data.cpp.obj,3228
 pkcs5.c.obj,3227
 lj_opt_loop.c.obj,3221
-gamesys_context.cpp.obj,3211
 md5.c.obj,3208
 script_font.cpp.obj,3178
 btManifoldResult.cpp.obj,3158

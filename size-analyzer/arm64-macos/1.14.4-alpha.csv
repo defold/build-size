@@ -1,12 +1,12 @@
 symbol_group_name,vmsize,filesize
-[__LINKEDIT],1055444,1051892
-dmGameSystem,776852,774252
+[__LINKEDIT],1066190,1053310
+dmGameSystem,782259,779659
 dmScript,683296,158660
-dmGameObject,426304,426288
+dmGameObject,430800,430784
 _lj_* (library),267346,267346
-dmRender,216203,215207
-"_TEXT,_* (library)",214526,214526
-dmGraphics,158625,157513
+dmRender,219388,218392
+"_TEXT,_* (library)",214655,214655
+dmGraphics,158726,157614
 dmGui,153948,152912
 dmMemProfile,138984,2664
 dmCrash,117053,10369
@@ -14,34 +14,34 @@ basist,114841,99986
 dmSound,110935,110743
 MTL,110381,99677
 dmHID,92682,92670
-dmResource,75994,75994
-dmHashTable<>,72507,72507
-_GLOBAL_* (library),61741,61741
+dmResource,75995,75995
+dmHashTable<>,71085,71085
+_GLOBAL_* (library),61844,61844
 _CULLING_* (library),58171,58171
 dmPhysics,55402,55266
-_dm_* (library),48420,48420
+_dm_* (library),48428,48428
 dmParticle,47540,47356
 dmJson,39566,39566
 _recff_* (library),37211,37211
 dmPlatform,36861,36693
-std,34096,34096
 dmRig,31554,31530
-_OUTLINED_* (library),30529,30529
+_OUTLINED_* (library),30825,30825
+std,30612,30612
 _parse_* (library),27027,27027
 btCollisionWorld,26602,26590
-_ZNSt3_* (library),26444,26444
-[__TEXT],25458,25458
+_ZNSt3_* (library),25491,25491
 _fold_* (library),25199,25199
 btConvexHullInternal,24846,24846
 dmDDF,24231,24167
-dmEngine,23420,23404
-dmInput,23258,22226
+dmEngine,23424,23408
+[__TEXT],23285,23285
+dmInput,23118,22086
 _dmGameSystemDDF_* (library),23078,22634
 _libnogg_* (library),22888,22888
 _load_* (library),22392,22392
 btSequentialImpulseConstraintSolver,21824,21824
 _asm_* (library),20044,20044
-dmObjectPool<>,19354,19354
+dmObjectPool<>,19386,19386
 _cp_* (library),19113,19113
 btDiscreteDynamicsWorld,19078,19078
 _objc_* (library),18737,18737
@@ -50,7 +50,7 @@ _dmRigDDF_* (library),16399,16207
 btGeneric6DofSpring2Constraint,16253,16253
 btConeTwistConstraint,16036,16036
 btConvexConvexAlgorithm,15386,15386
-[__DATA],15040,12
+[__DATA],15072,12
 NS,14834,13162
 _tdefl_* (library),13828,13828
 _rec_* (library),13787,13787
@@ -74,8 +74,8 @@ _crc_* (library),9279,8255
 b2World,9054,9054
 btAxisSweep3Internal<>,8851,8851
 _DATA_* (library),8832,8832
+__MergedGlobals,8660,4440
 dmResourceMounts,8641,8641
-__MergedGlobals,8628,4376
 _create_* (library),8477,8477
 dmSocket,8439,8439
 _dmGameObjectDDF_* (library),8354,8254
@@ -377,9 +377,9 @@ btGjkEpaPenetrationDepthSolver,879,879
 dmTransform,877,877
 Glyph(),876,876
 btBoxBoxDetector,873,873
+dmHttpDDF,869,869
 _LogInternal,865,865
 CA,865,761
-dmHttpDDF,861,861
 _dmMeshDDF_* (library),861,841
 ConvertGlyphBitmap(),857,857
 _DataStoreSchedulerBegin,857,857
@@ -429,7 +429,6 @@ ProcessFinishedJobs(),672,672
 PushText(),672,672
 ParseObjectDimension(),671,671
 BuildSimpleContours(),662,662
-_Components_* (library),648,648
 _de_* (library),647,639
 b2CollideEdgeAndCircle(),639,639
 PointVariableCurveDistanceSquaredFromRoots(),634,634
@@ -437,6 +436,7 @@ dmPPrint,633,633
 b2PolygonAndCircleContact,628,628
 FontTrueTypeGetGlyphIndex(),627,627
 ResourceChunkCachePut(),627,627
+_Components_* (library),624,624
 BuildDistanceIndex(),617,617
 _check_* (library),617,617
 b2EdgeAndPolygonContact,616,616

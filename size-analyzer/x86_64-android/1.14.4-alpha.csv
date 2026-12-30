@@ -1,19 +1,19 @@
 symbol_group_name,vmsize,filesize
-dmGameSystem,825998,999716
+dmGameSystem,833647,1008881
 dmScript,699698,205347
-dmGraphics,374086,442971
-dmRender,234504,286617
+dmGraphics,374102,442987
+dmRender,237355,290358
 _mbedtls_* (library),230926,259021
 dmGameObject,189852,230072
-std,188670,215746
+std,182859,209255
 dmGui,155553,182700
 dmMemProfile,138737,3801
 (anonymous namespace),138727,194200
 basist,123645,119915
 dmCrash,119344,15449
 dmSound,103878,111084
-dmHashTable<>,98246,110099
-[section .text],81771,81771
+dmHashTable<>,97521,109226
+[section .text],81873,81873
 _INSTANCES_* (library),69868,69965
 dmResource,63063,78497
 dmParticle,61190,69265
@@ -24,14 +24,14 @@ btCollisionWorld,30610,38976
 btConvexHullInternal,30424,31901
 btConeTwistConstraint,30127,31829
 btSequentialImpulseConstraintSolver,29805,33563
-dmEngine,29296,33842
-dmInput,28481,29966
-_GLOBAL_* (library),27055,32695
+dmEngine,29301,33847
+dmInput,27980,29465
+_GLOBAL_* (library),27110,32812
 _lua_* (library),26938,30557
 btDiscreteDynamicsWorld,25213,29104
 _load_* (library),23452,23629
 libunwind,23347,25261
-dmObjectPool<>,23046,25886
+dmObjectPool<>,23093,25933
 _libnogg_* (library),22372,23701
 dmDDF,22220,28330
 _psa_* (library),20345,23725
@@ -251,7 +251,7 @@ TextLayoutInitializeDecorationGeometry(),2628,2709
 _FontMap_* (library),2622,4323
 b2MouseJoint,2616,3849
 b2FindMaxSeparation(),2533,2623
-[section .rela.dyn],2496,2496
+[section .rela.dyn],2520,2520
 dmNativeAndroidUpdateJoystick,2479,2533
 _ccallback_* (library),2470,2691
 _cdata_* (library),2448,2717
@@ -302,8 +302,8 @@ serialize_put,1953,1991
 b2TimeOfImpact(),1952,2023
 _global_* (library),1951,2183
 dmSysPosix,1930,2830
+[section .bss],1904,0
 btPerturbedContactResult,1904,2105
-[section .bss],1896,0
 TextLayoutCompileStyleFragment(),1890,2035
 dmHashFinal64,1882,1920
 _double_* (library),1877,1959
@@ -540,12 +540,12 @@ _SoundDesc_* (library),827,1387
 FontGetOutlineBounds(),817,892
 _CameraDesc_* (library),812,1248
 TextLayout,809,897
+[section .init_array],808,808
 ProcessFinishedJobs(),807,890
 _push_* (library),806,843
 _CollectionInstanceDesc_* (library),801,1203
 _CollectionDesc_* (library),801,1176
 optget,800,855
-[section .init_array],800,800
 btHeightfieldTerrainShape,799,908
 CancelJobInternal(),799,866
 _ComponentDesc_* (library),796,1078
@@ -616,11 +616,11 @@ socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
 _Value_* (library),654,884
 touchById,653,687
+[LOAD #1 [RX]],653,653
 AppendOutline(),652,730
 FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
 RemoveTable(),648,725
-[LOAD #1 [RX]],645,645
 TransportUp(),642,709
 DataStoreCreate,635,736
 b2GridAndPolygonContact,634,1027
@@ -1648,7 +1648,6 @@ stbi__jbias,64,105
 dmEngineDDF,64,200
 rescale_e,64,98
 _bad_* (library),64,150
-[LOAD #3 [RW]],64,0
 g_AppCommands,64,38
 dmNativeAndroidPlatformAcquireAuxContext,63,128
 dmNativeAndroidPlatformQueryAuxContext,63,126
@@ -1718,6 +1717,7 @@ secp384r1_b,48,84
 secp384r1_n,48,84
 secp384r1_p,48,84
 io_init,48,80
+[LOAD #3 [RW]],48,0
 HttpResponseGetBytesTotal,47,97
 dmNativeAndroidEndFrame,47,95
 MarkupCreateStyleFragment(),46,127
@@ -2305,17 +2305,17 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10304972
-[section .debug_loc],0,8627199
-[section .debug_line],0,3845606
-[section .debug_str],0,2898080
-[section .debug_ranges],0,1559072
-[section .debug_abbrev],0,623713
-[section .symtab],0,29016
-[section .strtab],0,19234
+[section .debug_info],0,10327270
+[section .debug_loc],0,8635308
+[section .debug_line],0,3849718
+[section .debug_str],0,2903993
+[section .debug_ranges],0,1560880
+[section .debug_abbrev],0,625557
+[section .symtab],0,29040
+[section .strtab],0,19257
 [ELF Headers],0,2304
 [section .shstrtab],0,389
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,15
+[Unmapped],0,4

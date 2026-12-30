@@ -1,16 +1,16 @@
 groups,filesize
-dmGameSystem,714816
-[section .rodata],612484
+dmGameSystem,720772
+[section .rodata],613392
 dmGraphics,298207
 _mbedtls_* (library),260655
-dmRender,213071
+dmRender,215863
 dmGameObject,170930
 dmScript,152664
 dmGui,147667
 basist,137758
 dmSound,132743
-[section .text],100393
-dmHashTable<>,72476
+[section .text],100415
+dmHashTable<>,72199
 dmParticle,61715
 _INSTANCES_* (library),58085
 dmResource,56150
@@ -18,22 +18,22 @@ dmPhysics,54103
 _cf_* (library),45413
 _asm_* (library),43625
 astc_helpers,42698
-std,41344
 _psa_* (library),38142
 dmRig,37160
+std,36669
 _mz_* (library),36565
 btConeTwistConstraint,33056
 btConvexHullInternal,30897
 btSequentialImpulseConstraintSolver,30781
 btCollisionWorld,28029
-dmInput,26150
+dmInput,25489
 btHingeConstraint,25121
-dmEngine,24735
+dmEngine,24740
 btDiscreteDynamicsWorld,24441
 btGeneric6DofSpring2Constraint,23727
 _lua_* (library),22581
 _libnogg_* (library),22163
-_GLOBAL_* (library),21629
+_GLOBAL_* (library),21665
 btQuantizedBvh,21225
 dmDDF,18904
 dmHID,18509
@@ -45,7 +45,7 @@ btGImpactCollisionAlgorithm,15798
 btIDebugDraw,15491
 btGeneric6DofConstraint,15447
 _record_* (library),15253
-dmObjectPool<>,15140
+dmObjectPool<>,15198
 dmPlatform,15014
 _opt_* (library),13522
 _cdata_* (library),13232
@@ -69,7 +69,7 @@ dmHttpService,10318
 dmCrash,10162
 _snap_* (library),10093
 btGjkPairDetector,9998
-[section .rela.dyn],9936
+[section .rela.dyn],9984
 RefreshObjectStyles(),9905
 btConvexConvexAlgorithm,9656
 dmSocket,9271
@@ -644,9 +644,9 @@ ResolveGlyphColorEffect(),824
 _Texture_* (library),821
 Append<>(),820
 GenerateGlyphs(),816
+[section .init_array],816
 _SoundDesc_* (library),810
 btBoxBoxDetector,810
-[section .init_array],808
 _PlaySound_* (library),807
 FontGenerateVectorGlyph(),805
 RemoveRow(),804
@@ -681,6 +681,7 @@ ResizeEffectCache(),747
 libdecorFrameHandleConfigure,746
 _Bone_* (library),744
 glfwCreateWindow,738
+[LOAD #2 [R]],735
 _glfwCreateContextOSMesa,735
 _zbuild_* (library),730
 lj_bcread,728
@@ -693,7 +694,6 @@ _EmitterKey_* (library),720
 _TextObjectClicked_* (library),720
 _TextObjectHovered_* (library),720
 _TextObjectUnhovered_* (library),720
-[LOAD #2 [R]],719
 _from_* (library),714
 _Iridescence_* (library),711
 _TextureTransform_* (library),711
@@ -2138,6 +2138,7 @@ glfwSetWindowPosCallback,89
 glfwSetWindowRefreshCallback,89
 glfwSetWindowSizeCallback,89
 glfwVulkanSupported,89
+[section .got],88
 _glfwGetWindowFrameSizeWayland,88
 DataStoreFieldGetVector3,87
 HttpPushRequest,87
@@ -2166,7 +2167,6 @@ _glfwPollMonitorsNull,81
 glfwGetMonitorName,81
 glfwRawMouseMotionSupported,81
 DataStoreFieldGetBoolean,80
-[section .got],80
 _glfwGrabErrorHandlerX11,80
 _x25519_* (library),80
 dmHttpDDF,80
@@ -2925,16 +2925,13 @@ inet_optfamily.optvalue,16
 [LOAD #3 [RX]],14
 [section .fini],13
 ApplySpatialGradientFallback(),12
-[LOAD #4 [RW]],12
 [section .eh_frame_hdr],12
 _floor1.range_* (library),12
 b2_version,12
 inet_optsocktype.optvalue,12
 stbi__process_marker(),11
-[Unmapped],10
 _depth_* (library),9
 stateMap.0,9
-[LOAD #5 [RW]],8
 [section .fini_array],8
 _h2l_* (library),8
 _l2h_* (library),8
@@ -2947,8 +2944,10 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
+[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
+[LOAD #4 [RW]],4
 [section .tdata],4
 _custom_* (library),4
 _interruptible_* (library),4
@@ -3052,6 +3051,7 @@ VALUE_RADIAL,0
 VALUE_REVERSE,0
 VALUE_SOLID,0
 VALUE_SPAN,0
+[LOAD #5 [RW]],0
 [section .bss],0
 [section .relro_padding],0
 [section .tbss],0

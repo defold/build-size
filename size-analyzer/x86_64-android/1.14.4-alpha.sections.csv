@@ -1,19 +1,19 @@
 sections,vmsize,filesize
-.debug_info,0,10305036
-.debug_loc,0,8627263
-.text,3911245,3911309
-.debug_line,0,3845670
-.debug_str,0,2898144
-.debug_ranges,0,1559136
+.debug_info,0,10327334
+.debug_loc,0,8635372
+.text,3913117,3913181
+.debug_line,0,3849782
+.debug_str,0,2904057
+.debug_ranges,0,1560944
 .bss,846284,0
-.strtab,0,758419
-.debug_abbrev,0,623777
-.rodata,600787,600851
-.eh_frame,499652,499716
-.symtab,0,387376
-.rela.dyn,217848,217912
+.strtab,0,759618
+.debug_abbrev,0,625621
+.rodata,601779,601843
+.eh_frame,500324,500388
+.symtab,0,387856
+.rela.dyn,217872,217936
 .data,163648,163712
-.eh_frame_hdr,84036,84100
+.eh_frame_hdr,84196,84260
 .data.rel.ro,56784,56848
 .dynstr,30015,30079
 .dynsym,28800,28864
@@ -24,8 +24,8 @@ sections,vmsize,filesize
 .got.plt,5160,5224
 .gcc_except_table,2948,3012
 .gnu.version,2400,2464
-.init_array,800,864
-[LOAD #1 [RX]],645,645
+.init_array,808,872
+[LOAD #1 [RX]],653,653
 .dynamic,544,608
 .got,448,512
 .shstrtab,0,453
@@ -37,5 +37,5 @@ sections,vmsize,filesize
 .debug_aranges,0,112
 .note.gnu.build-id,32,96
 .fini_array,16,80
-[LOAD #3 [RW]],64,0
-[Unmapped],0,15
+[LOAD #3 [RW]],48,0
+[Unmapped],0,4

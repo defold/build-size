@@ -1,33 +1,33 @@
 symbol_group_name,vmsize,filesize
 dmScript,666497,180610
-dmGameSystem,651116,859741
-[section .rodata],429593,429593
-dmGraphics,310601,413209
-dmRender,182777,243190
+dmGameSystem,655920,866405
+[section .rodata],430565,430565
+dmGraphics,310617,413225
+dmRender,185405,246732
 _mbedtls_* (library),176054,214457
-dmGameObject,150498,200391
+dmGameObject,150498,200410
 dmMemProfile,138780,3992
 dmGui,124392,160469
 dmCrash,112182,11767
 basist,112036,110297
-std,109046,157782
+std,105166,153190
 dmSound,102236,112703
-[section .rel.dyn],80680,80680
-[section .ARM.exidx],70352,70352
+[section .rel.dyn],80672,80672
+[section .ARM.exidx],70536,70536
 _INSTANCES_* (library),69868,69949
-dmHashTable<>,68220,83427
+dmHashTable<>,67812,82841
 dmParticle,51721,61849
-dmResource,48720,66520
+dmResource,48720,66514
 (anonymous namespace),45236,103849
 dmPhysics,42932,62387
 dmRig,33980,40467
 _cf_* (library),33356,43233
 btConvexHullInternal,32348,34121
-_GLOBAL_* (library),28872,37085
-dmEngine,22910,28828
-dmInput,22197,24146
+_GLOBAL_* (library),28892,37191
+dmEngine,22914,28788
+dmInput,21953,23870
 _lua_* (library),20934,25465
-[section .ARM.extab],20828,20828
+[section .ARM.extab],20844,20844
 btSequentialImpulseConstraintSolver,20760,25174
 btCollisionWorld,19893,29083
 _load_* (library),18068,18837
@@ -167,9 +167,9 @@ dmNativeAndroidDispatchInput,3120,3293
 init_gl,3112,3296
 btStridingMeshInterface,3100,3555
 _key_* (library),3081,3630
-dmArray<>,3068,6268
+dmArray<>,3068,6261
 _tdefl_* (library),3063,3524
-[section .got],3060,3060
+[section .got],3052,3052
 _residue_* (library),2972,3298
 btMiniSDF,2968,3208
 b2WeldJoint,2960,3835
@@ -228,8 +228,8 @@ SphereTriangleDetector,2152,2834
 FontPackGlyphVertices(),2120,2276
 InplaceSolverIslandCallback,2112,2679
 FontGetGlyphTTF(),2072,2259
+[section .bss],2036,0
 expr_table,2032,2123
-[section .bss],2028,0
 dmResourceArchive,2012,2843
 gridRaycast<>(),1984,2316
 btSubsimplexConvexCast,1964,2469
@@ -637,10 +637,10 @@ DataStoreSchedulerEvent,408,480
 ConfigFileGetFloat,408,475
 cpluaopen,408,450
 DeleteBlobPool(),404,492
+[section .init_array],404,404
 _RenderTargetDesc_* (library),404,1146
 dmNativeAndroidGetSafeAreaInsets,400,481
 lj_parse,400,441
-[section .init_array],400,400
 operator new(),398,640
 ResourceChunkCacheEvictPathHash(),396,502
 cp_errmsg,396,454
@@ -661,7 +661,6 @@ TextToCodePoints(),376,460
 TextLayoutSetObjectStyle(),372,464
 JobSystemCreateJob,372,439
 mbrtoc32,372,472
-[LOAD #1 [RX]],369,369
 _malloc_* (library),368,545
 _SpriteDesc_* (library),365,943
 Engine,364,537
@@ -680,6 +679,7 @@ dmNativeParseGLVersion,356,427
 PushComposite(),356,425
 collect_fd,356,415
 fscope_end,356,399
+[LOAD #1 [RX]],353,353
 unwind_phase2(),352,475
 FontCreateEffectCache(),352,553
 dmNativeAndroidInitializeJoystickAxes,352,438
@@ -1555,7 +1555,7 @@ b2CollideEdgeAndPolygon(),52,176
 dmFixedMemAllocatorInit(),52,153
 dmEngineService,52,1030
 btConvexCast,52,574
-dmEngineFinalize(),52,135
+dmEngineFinalize(),52,134
 dmNativeGetWindowRefreshRate,52,129
 ComponentTypeParticleFX,52,124
 dmNativeGetProcAddress,52,123
@@ -2332,18 +2332,18 @@ g_PendingResize,1,32
 supported_init,1,31
 g_AppResumed,1,29
 disableCcd,1,27
-[section .debug_info],0,9584408
-[section .debug_loc],0,5380811
-[section .debug_line],0,3971179
-[section .debug_str],0,2893910
-[section .debug_ranges],0,1729688
-[section .debug_abbrev],0,636127
-[section .debug_frame],0,416204
-[section .symtab],0,43456
-[section .strtab],0,19381
+[section .debug_info],0,9602675
+[section .debug_loc],0,5382838
+[section .debug_line],0,3975134
+[section .debug_str],0,2899838
+[section .debug_ranges],0,1731016
+[section .debug_abbrev],0,637943
+[section .debug_frame],0,416816
+[section .symtab],0,43472
+[section .strtab],0,19404
 [ELF Headers],0,1440
 [section .shstrtab],0,383
 [section .comment],0,191
 [section .ARM.attributes],0,60
 [section .debug_aranges],0,32
-[Unmapped],0,8
+[Unmapped],0,5
