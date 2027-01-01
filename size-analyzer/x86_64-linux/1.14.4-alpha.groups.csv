@@ -9,7 +9,7 @@ dmScript,152664
 dmGui,147667
 basist,137758
 dmSound,132743
-[section .text],100415
+[section .text],100406
 dmHashTable<>,72199
 dmParticle,61715
 _INSTANCES_* (library),58085
@@ -278,7 +278,7 @@ _glfwCreateContextEGL,2624
 btDefaultCollisionConfiguration,2622
 FontGetLayoutVertexMetrics(),2606
 btManifoldResult,2577
-_decompress_* (library),2554
+_decompress_* (library),2563
 _FontMap_* (library),2550
 createKeyTables,2548
 FontPackGlyphVertices(),2523
@@ -1536,13 +1536,13 @@ _StopParticleFX_* (library),216
 glfwGetTime,216
 _barrier_* (library),215
 HttpStopServiceInternal,214
-LZ4_copyMatchExact,214
 ParseFloat(),214
 [section .comment],214
 stbi__get8(),214
 DataStoreListGetValue,213
 DataStoreSchedulerUpdate,212
 err_argmsg,211
+LZ4_copyMatchExact,210
 destroyContextEGL,210
 dmEngineGetResult(),210
 meth_setfd,210
@@ -2930,6 +2930,7 @@ _floor1.range_* (library),12
 b2_version,12
 inet_optsocktype.optvalue,12
 stbi__process_marker(),11
+[Unmapped],10
 _depth_* (library),9
 stateMap.0,9
 [section .fini_array],8
@@ -2944,7 +2945,6 @@ _sha512_* (library),8
 b2Vec2_zero,8
 mpi_one,8
 stbi__check_png_header(),8
-[Unmapped],6
 _label_* (library),6
 _serialized_* (library),5
 [LOAD #4 [RW]],4

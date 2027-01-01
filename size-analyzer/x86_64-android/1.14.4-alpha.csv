@@ -13,7 +13,7 @@ basist,123645,119915
 dmCrash,119344,15449
 dmSound,103878,111084
 dmHashTable<>,97521,109226
-[section .text],81873,81873
+[section .text],81886,81886
 _INSTANCES_* (library),69868,69965
 dmResource,63063,78497
 dmParticle,61190,69265
@@ -67,7 +67,7 @@ btDbvt,9831,11360
 dmSocket,9677,12105
 TextLayoutResolveMarkup(),9671,9786
 _create_* (library),9624,9699
-[section .hash],9608,9608
+[section .hash],9616,9616
 _compress_* (library),9512,9603
 btPolyhedralContactClipping,9359,10076
 btAxisSweep3Internal<>,9342,11344
@@ -116,7 +116,7 @@ dmDeviceOpenSL,6182,7191
 _tls13_* (library),6108,6723
 _cconv_* (library),5973,6252
 FontSDFGenerate(),5962,6061
-[section .gnu.hash],5928,5928
+[section .gnu.hash],5932,5932
 [section .dynstr],5895,5895
 btDbvtBroadphase,5882,7418
 GenerateDistanceField(),5743,5855
@@ -203,17 +203,17 @@ btPoint2PointConstraint,3359,4586
 fs_finish,3345,3379
 btTriangleShape,3305,4560
 _mpi_* (library),3246,3648
+_decompress_* (library),3184,3228
 _tdefl_* (library),3172,3681
 _Emitter_* (library),3163,4620
 _optimize_* (library),3161,3214
-_decompress_* (library),3123,3167
 DataStoreQueryTryBegin,3114,3161
-dmNativeAndroidDiscoverJoysticks,3103,3160
 secp384r1_T,3096,3132
 secp521r1_T,3096,3132
 btHinge2Constraint,3093,3364
 btUniversalConstraint,3089,3374
 FindPolynomialRootPair(),3080,3141
+dmNativeAndroidDiscoverJoysticks,3074,3131
 btTriangleMeshShape,3065,4540
 dmSSLSocket,3055,3495
 PaintColor(),3033,3092
@@ -262,7 +262,7 @@ btConvexInternalShape,2419,3491
 _file_* (library),2416,2606
 _stream_* (library),2406,2708
 _x509_* (library),2405,2502
-[section .gnu.version],2400,2400
+[section .gnu.version],2402,2402
 btTypedConstraint,2368,2654
 btGjkEpaSolver2,2362,2605
 btPrimitiveTriangle,2362,2635
@@ -302,8 +302,9 @@ serialize_put,1953,1991
 b2TimeOfImpact(),1952,2023
 _global_* (library),1951,2183
 dmSysPosix,1930,2830
-[section .bss],1904,0
 btPerturbedContactResult,1904,2105
+[section .bss],1900,0
+_com_* (library),1891,2741
 TextLayoutCompileStyleFragment(),1890,2035
 dmHashFinal64,1882,1920
 _double_* (library),1877,1959
@@ -318,7 +319,6 @@ btDoSimplex3(),1781,1845
 btSphereSphereCollisionAlgorithm,1774,3113
 _Mesh_* (library),1764,2072
 RefreshDecorations(),1758,1819
-_com_* (library),1749,2508
 basisu,1745,2183
 b2BlockAllocator,1738,1612
 _Matrix4_* (library),1736,2695
@@ -605,6 +605,7 @@ lex_number,685,720
 JobSystemDestroy,684,725
 GIM_ShapeRetriever,683,1458
 _YCbCr_* (library),682,748
+[LOAD #1 [RX]],676,676
 _ctx_* (library),675,1074
 JobSystemUpdate,671,759
 _toreg_* (library),669,713
@@ -616,7 +617,6 @@ socket_gaistrerror,658,701
 FontGenUpdateGlyphs(),654,720
 _Value_* (library),654,884
 touchById,653,687
-[LOAD #1 [RX]],653,653
 AppendOutline(),652,730
 FindCurveCrossingX(),649,716
 FontOutlineBoundsQuadraticTo(),648,746
@@ -1208,6 +1208,7 @@ _GamepadModifier_* (library),192,327
 _HashDigest_* (library),192,323
 _RayCastMissed_* (library),192,323
 _Exit_* (library),192,303
+dmNativeOSOpenWindow,191,236
 ResourceRegisterTypeCreatorDesc(),190,315
 Particle_SetScale,190,232
 __lttf2,189,350
@@ -1225,7 +1226,6 @@ dmNativeOSGetJoystickParam,182,233
 socket_ioerror,182,221
 stbi__get8(),181,237
 FindTable(),181,230
-dmNativeOSOpenWindow,181,226
 lex_more,180,213
 FontDeleteEffectCache(),178,246
 dmNativeAcquireAndroidWindow,176,229
@@ -1314,6 +1314,7 @@ Particle_GenerateVertexData,143,195
 FontGetDecorationPattern(),142,262
 HttpSetMethod,142,180
 rmtp_Gui(),142,247
+dmNativeOSPollEvents,141,186
 _multiply_* (library),141,184
 dmNativeInputKey,140,181
 HttpSetURL,140,175
@@ -1438,7 +1439,6 @@ dmNativeSetWindowSize,104,150
 meth_shutdown.methods,104,150
 profile_state,104,38
 Particle_WriteAttributeToScratchBuffer,103,166
-dmNativeOSPollEvents,103,148
 FontCollectionSetNamedStyleDecoration(),102,214
 ReadList(),102,152
 FontCollectionGetNamedStyleDecoration(),101,185
@@ -1717,7 +1717,6 @@ secp384r1_b,48,84
 secp384r1_n,48,84
 secp384r1_p,48,84
 io_init,48,80
-[LOAD #3 [RW]],48,0
 HttpResponseGetBytesTotal,47,97
 dmNativeAndroidEndFrame,47,95
 MarkupCreateStyleFragment(),46,127
@@ -1954,6 +1953,7 @@ dec64table,32,67
 inc32table,32,67
 cause,32,66
 last4,32,62
+[LOAD #3 [RW]],32,0
 [section .note.gnu.build-id],32,32
 priority,30,63
 _tls12_* (library),26,141
@@ -2266,6 +2266,7 @@ _custom_* (library),4,54
 gContactBreakingThreshold,4,54
 b2velocityThresholdOverride,4,52
 gNumSplitImpulseRecoveries,4,51
+g_JoystickDiscoveryPending,4,51
 gActualSATPairTests,4,49
 g_SpecialKeyActive,4,47
 gDeactivationTime,4,46
@@ -2305,12 +2306,12 @@ g_PendingResize,1,40
 supported_init,1,39
 g_AppResumed,1,37
 disableCcd,1,35
-[section .debug_info],0,10327270
-[section .debug_loc],0,8635308
-[section .debug_line],0,3849718
-[section .debug_str],0,2903993
-[section .debug_ranges],0,1560880
-[section .debug_abbrev],0,625557
+[section .debug_info],0,10327959
+[section .debug_loc],0,8648371
+[section .debug_line],0,3852119
+[section .debug_str],0,2904743
+[section .debug_ranges],0,1554640
+[section .debug_abbrev],0,625523
 [section .symtab],0,29040
 [section .strtab],0,19257
 [ELF Headers],0,2304
@@ -2318,4 +2319,4 @@ disableCcd,1,35
 [section .comment],0,191
 [section .debug_frame],0,96
 [section .debug_aranges],0,48
-[Unmapped],0,4
+[Unmapped],0,9
